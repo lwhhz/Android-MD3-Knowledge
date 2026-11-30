@@ -2,23 +2,23 @@
   "_note": "官方示例仓库索引，不镜像源码。由 .github/workflows/sync-samples.yml 每周更新 commit 与统计。",
   "repository": "android/compose-samples",
   "url": "https://github.com/android/compose-samples",
-  "checked_on": "2026-11-16",
+  "checked_on": "2026-11-25",
   "commit": {
-    "sha": "09aae2013b3e5897f9679e2b7539f505f4f6f7f6",
-    "date": "2026-11-16T11:05:13Z",
-    "message": "Bump peter-evans/create-pull-request from 8.1.1 to 8.1.3 (#1741)"
+    "sha": "c7a01f04dcd2010935a1e11bec3da5c59f55f6a2",
+    "date": "2026-11-25T16:27:46Z",
+    "message": "🤖 Update Dependencies (#1743)"
   },
   "totals": {
     "files": 1017,
     "kotlin_files": 364,
-    "approx_bytes": 111451780
+    "approx_bytes": 111452089
   },
   "samples": [
     {
       "name": "Jetcaster",
       "files": 341,
       "kotlin_files": 155,
-      "approx_kb": 7873,
+      "approx_kb": 7874,
       "focus": "多模块架构，designsystem 独立模块",
       "theme_path": "Jetcaster/core/designsystem/src/main/java/com/example/jetcaster/designsystem/theme/"
     },
