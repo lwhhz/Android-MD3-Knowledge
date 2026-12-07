@@ -64,13 +64,14 @@ Claims marked `⚠️ 推断` are inference, not official guidance — do not pr
 | Version numbers, API stability | `00-Metadata/version-tracking.md` → `00-Metadata/sources.yaml` |
 | Design value vs Compose value | `03-Android-Compose/implementation-deltas.md` |
 
-## Current snapshot (checked 2026-12-07)
+## Version discipline (never hard-code numbers)
 
-| Object | Version | Status |
-|---|---|---|
-| Compose core (ui / foundation / runtime / animation) | 1.13.1 | Stable (2026-12-02) |
-| `androidx.compose.material3` | 1.5.0 / 1.6.0-alpha02 | Stable / Alpha |
-| `compose-bom` | 2026.12.00 | Stable line (material3 1.5.0 + Compose 1.13.1) |
-| `material3-a2ui` | 1.0.0-alpha03 | Alpha — **not** in the stable BOM; alpha BOM only |
+Version numbers move on a monthly cadence. **Do not store them in this file and do not guess them** — read the current values from `00-Metadata/version-tracking.md`, section「当前快照」, before stating any version. That page carries the checked date, the primary source and the change for every entry.
 
-Rules that follow from the snapshot: 1.5.0 is stable, so alpha-line behaviour (letterSpacing fixes, `Shapes.full/none`, ripple focus-ring flag, `ButtonGroupMenuState.Saver`) must **not** be presented as 1.5.0 behaviour. `material3-a2ui` needs the alpha BOM or an explicit `1.0.0-alpha03` dependency.
+Rules that hold regardless of the current version:
+
+- **Name the line, not just the number.** Two lines ship in parallel (stable and pre-release). Behaviour that only exists in a pre-release artifact — e.g. the typography `letterSpacing` corrections, `Shapes.full` / `Shapes.none`, the ripple `BorderRenderer` focus-ring flag, `ButtonGroupMenuState.Saver` — must never be described as stable behaviour. Grouped list: `03-Android-Compose/compose-1-13.md` §8.
+- **Artifact existence ≠ GA.** A newer artifact on Google Maven, or a newer alpha BOM, does not make a feature stable; only the official release-notes version table decides that.
+- **`material3-a2ui` is not in the stable BOM.** It ships with the alpha BOM or an explicit artifact version; never imply it comes for free with the stable BOM.
+- **A BOM bump is a separate change** — see `07-Development-Rules/compose-coding-rules.md` rule V4.
+- **Unverifiable → say so.** If the current status cannot be read from a primary source right now, say that instead of filling in a plausible number.

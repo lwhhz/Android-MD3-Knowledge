@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-07 — v2.6.2 AI 指令去掉硬编码版本号
+
+- `AI-INSTRUCTIONS.md` 的 `Current snapshot` 版本表替换为 `Version discipline`：不再存具体版本号，改为读 `00-Metadata/version-tracking.md` 的「当前快照」；保留五条不随版本漂移的规则（区分 stable / pre-release 线、artifact 存在 ≠ GA、a2ui 不在稳定 BOM、BOM 升级独立变更、查不到就说明查不到）。
+- 至此版本事实只存一处（version-tracking），README 与 AI 指令都只做指针。
+
 ## 2026-12-07 — v2.6.1 README 版本段改为快照链接
 
 - README「当前版本」不再硬编码版本号，只指向 `00-Metadata/version-tracking.md` 的「当前快照」，避免发版后两处不一致；同时补三条读法（查状态 / 查依据 / 换 BOM 前先读 V4）。
