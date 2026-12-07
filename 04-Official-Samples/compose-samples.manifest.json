@@ -2,23 +2,23 @@
   "_note": "官方示例仓库索引，不镜像源码。由 .github/workflows/sync-samples.yml 每周更新 commit 与统计。",
   "repository": "android/compose-samples",
   "url": "https://github.com/android/compose-samples",
-  "checked_on": "2026-11-25",
+  "checked_on": "2026-12-04",
   "commit": {
-    "sha": "c7a01f04dcd2010935a1e11bec3da5c59f55f6a2",
-    "date": "2026-11-25T16:27:46Z",
-    "message": "🤖 Update Dependencies (#1743)"
+    "sha": "924e1b5587f54f1a8b48c39aee0f30c2f503f97d",
+    "date": "2026-12-04T08:33:01Z",
+    "message": "🤖 Update Dependencies (#1747)"
   },
   "totals": {
-    "files": 1017,
-    "kotlin_files": 364,
-    "approx_bytes": 111452089
+    "files": 1016,
+    "kotlin_files": 363,
+    "approx_bytes": 111450608
   },
   "samples": [
     {
       "name": "Jetcaster",
       "files": 341,
       "kotlin_files": 155,
-      "approx_kb": 7874,
+      "approx_kb": 7873,
       "focus": "多模块架构，designsystem 独立模块",
       "theme_path": "Jetcaster/core/designsystem/src/main/java/com/example/jetcaster/designsystem/theme/"
     },
@@ -40,9 +40,9 @@
     },
     {
       "name": "JetNews",
-      "files": 133,
-      "kotlin_files": 60,
-      "approx_kb": 9472,
+      "files": 132,
+      "kotlin_files": 59,
+      "approx_kb": 9469,
       "focus": "含 Glance 小组件",
       "theme_path": "JetNews/app/src/main/java/com/example/jetnews/ui/theme/"
     },

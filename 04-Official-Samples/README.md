@@ -21,10 +21,10 @@
 | 项 | 值 |
 |---|---|
 | 仓库 | `android/compose-samples` |
-| Commit | `c7a01f04dcd2010935a1e11bec3da5c59f55f6a2` |
-| 提交日期 | 2026-11-25 |
-| 提交说明 | 🤖 Update Dependencies (#1743) |
-| 文件总数 | 1017（Kotlin 文件 364） |
+| Commit | `924e1b5587f54f1a8b48c39aee0f30c2f503f97d` |
+| 提交日期 | 2026-12-04 |
+| 提交说明 | 🤖 Update Dependencies (#1747) |
+| 文件总数 | 1016（Kotlin 文件 363） |
 | 体积 | 约 106MB（以图片资源为主） |
 
 机器可读版本见 `compose-samples.manifest.json`。
@@ -36,7 +36,7 @@
 | **Jetcaster** | 341 | 155 | 7.7MB | `Jetcaster/core/designsystem/src/main/java/com/example/jetcaster/designsystem/theme/` |
 | **Jetchat** | 166 | 43 | 23.2MB | `Jetchat/app/src/main/java/com/example/compose/jetchat/theme/` |
 | **Jetsnack** | 149 | 52 | 31.9MB | `Jetsnack/app/src/main/java/com/example/jetsnack/ui/theme/` |
-| **JetNews** | 133 | 60 | 9.2MB | `JetNews/app/src/main/java/com/example/jetnews/ui/theme/` |
+| **JetNews** | 132 | 59 | 9.2MB | `JetNews/app/src/main/java/com/example/jetnews/ui/theme/` |
 | **Reply** | 106 | 27 | 21.5MB | `Reply/app/src/main/java/com/example/reply/ui/theme/` |
 | **JetLagged** | 74 | 27 | 0.9MB | `JetLagged/app/src/main/java/com/example/jetlagged/ui/theme/` |
 <!-- END GENERATED -->
