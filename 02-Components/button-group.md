@@ -83,6 +83,8 @@
 5. 紧凑窗口用更小更窄的按钮保证全组放得下；大窗口用更大更宽的按钮填空间。
 6. 跨断点**保持视觉层级**：主动作在任何断点都是最大/最宽/最显眼的。
 7. trailing 端的按钮可在小断点**收进 overflow 菜单**、大断点恢复显示；overflow 菜单放组的 trailing 末端。
+
+> **Compose 侧补充（material3 1.6.0-alpha02，2026-12-07 核验）**：新增 `ButtonGroupMenuState.Saver`，修复 overflow 菜单状态在配置变更（旋转、深浅色切换）后丢失。依赖 overflow 菜单时用 `rememberSaveable(saver = ButtonGroupMenuState.Saver)` 保存；1.5.0 稳定线没有这个 Saver。
 8. 组外的按钮不受组行为影响。
 
 ## 无障碍（Accessibility 页）

@@ -18,7 +18,7 @@
 
 | 目录 | 状态 | 说明 |
 |---|---|---|
-| `00-Metadata/` | ✅ 可用 | 来源索引、版本快照、术语表、**站点覆盖映射（385 页，2026-11-22 复核）**、站点变更清单、博客索引 |
+| `00-Metadata/` | ✅ 可用 | 来源索引、版本快照、术语表、**站点覆盖映射（385 页；2026-12-01 复核无增减）**、站点变更清单、博客索引、**全站文本基线** |
 | `01-Foundations/` | ✅ 可用 | **16 篇**基础系统：色彩 / 字体 / 形状 / 层级 / 动效 / 间距 / 图标 / 布局 / 交互状态 / 内容设计 / 无障碍 / 令牌 / 原则 / 手表 / XR / **桌面（2026-11 新增）** |
 | `02-Components/` | ✅ 可用 | **35 篇**；官方 37 个组件全覆盖（含 Expressive 新增：Split Button / FAB Menu / Loading Indicator / Button Group / **Scroll Fields**） |
 | `03-Android-Compose/` | ✅ 可用 | **11 篇**实现指南 + 平台对照，代码为主（新增 **Compose 1.13 迁移**、**A2UI**） |
@@ -61,6 +61,8 @@ Material Design 官网是 Angular 应用，正文需 JS 渲染——直接 `curl
 
 2026-11-22 复核：sitemap 增至 **385 页**（新增 Scroll fields 4 页、Desktop 4 页、2 篇博客），已重爬全站并与 11-16 抓取做逐页文本比对，变更清单见 `00-Metadata/site-changes-2026-11-22.md`。
 
+2026-12-01 再复核：sitemap 仍为 **385 页**（无新增/删除），全站 innerText 基线（385 页、约 217 万字符）存档于 `00-Metadata/site-baseline-2026-12-01/`，供下一轮做文本级 diff。
+
 本库中所有数值型结论都标注了核验日期与核验方式；**未能在官方页面目视确认的，都写明了「⚠️ 推断」或「待人工确认」**——请保持这个习惯，不要把次级来源的转述改写成「Material 规定」。
 
-尚未核实的部分集中在 `00-Metadata/version-tracking.md` 的「待核验清单」。**Expressive 组件按用户约定跟进官方 Maven 最新版本**（执行口径见 version-tracking.md 的 2026-11-16 追加节）。2026-11-18 Material3 1.5.0 与 Compose 1.13 转 stable 后，最新线已回到稳定版（BOM 2026.11.01）。
+尚未核实的部分集中在 `00-Metadata/version-tracking.md` 的「待核验清单」。**Expressive 组件按用户约定跟进官方 Maven 最新版本**（执行口径见 version-tracking.md 的 2026-11-16 追加节）。2026-12-02 官方又发一版：Compose 核心 **1.13.1**（补丁）、material3 **1.6.0-alpha02**；稳定线 BOM 为 **2026.12.00**（material3 1.5.0 + Compose 1.13.1），预发布线 `compose-bom-alpha:2026.12.00` → material3 1.6.0-alpha02。

@@ -74,6 +74,12 @@ Box(Modifier.clip(RoundedCornerShape(48.dp)))      // extra extra large
 
 另外，material3 提供了 **`MaterialShapes`**（可做 shape morph 的那套命名形状，即上文「35 个形状」的 Compose 实现），它和 `Shapes` 不是一回事：`Shapes` 是主题里的五档圆角，`MaterialShapes` 是用于 morph 的形状库。Web 端目前没有对应实现。
 
+### 1.6.0-alpha02 起 full / none 可覆盖（alpha 线，2026-12-07 核验）
+
+- 新增 `Shapes.full`、`Shapes.none` 与 `ShapeDefaults.Full`、`ShapeDefaults.None`，让 `CornerFull` / `CornerNone` 两个令牌**能通过 `MaterialTheme.shapes` 覆盖**——此前 `Shapes` 只有五档，full / none 只能就地写。
+- 同时修复 `Shapes.copy()` 把 `largeIncreased`、`extraLargeIncreased`、`extraExtraLarge` 重置为默认值的 bug（1.5.0 上仍存在，复制主题时要留意）。
+- 边界不变：这**没有**把十档都塞进 `Shapes`，0 / 20 / 32 / 48 仍无主题槽位，「就地写 + 注明档位名」的规则继续有效。
+
 ## 已验证的组件默认值
 
 | 组件 | 形状 |

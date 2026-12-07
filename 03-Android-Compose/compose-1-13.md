@@ -1,23 +1,23 @@
 # Compose 1.13 与 Material3 1.5.0 迁移
 
 - 官方来源：[Compose 11 月发布博客](https://developer.android.com/blog/posts/jetpack-compose-november-2026-release) ｜ [compose-ui release notes](https://developer.android.com/jetpack/androidx/releases/compose-ui) ｜ [compose-material3 release notes](https://developer.android.com/jetpack/androidx/releases/compose-material3) ｜ [文本字段迁移指南](https://developer.android.com/develop/ui/compose/text/migrate-state-based)
-- 核验日期：2026-11-22
+- 核验日期：2026-11-22 初版；2026-12-07 更新版本事实（1.13.1 / 1.6.0-alpha02）
 - 核验方式：官方 release notes 版本表与正文条目、官方博客全文、BOM POM 解析
-- 适用范围：从 **Compose 1.12.x / Material3 1.4.x** 升到 **Compose 1.13.0 + Material3 1.5.0**
+- 适用范围：从 **Compose 1.12.x / Material3 1.4.x** 升到 **Compose 1.13.x + Material3 1.5.0**
 
 ## 版本事实（三方一致）
 
 | 对象 | 版本 | 状态 | 依据 |
 |---|---|---|---|
-| Compose 核心（ui / foundation / runtime / animation） | **1.13.0** | Stable（2026-11-18） | compose-ui 版本表 |
+| Compose 核心（ui / foundation / runtime / animation） | **1.13.1** | Stable（2026-12-02；1.13.0 为 2026-11-18） | compose-ui 版本表 |
 | `androidx.compose.material3` | **1.5.0** | Stable（2026-11-18） | material3 版本表 + 正文条目 |
-| `compose-bom` | **2026.11.01** | Stable 线 | BOM POM |
-| 下一轮预发布 | Compose 1.14.0-alpha01 / material3 1.6.0-alpha01 | Alpha | 同上 |
+| `compose-bom` | **2026.12.00** | Stable 线（material3 1.5.0 + Compose 1.13.1） | BOM POM（2026-12-07 解析） |
+| 下一轮预发布 | Compose 1.14.0-alpha02 / material3 1.6.0-alpha02 | Alpha（2026-12-02） | 同上 |
 
 **升级前提**：Kotlin **2.2+**、compileSdk **37.1**（官方博客原文）。BOM 一行升级：
 
 ```kotlin
-implementation(platform("androidx.compose:compose-bom:2026.11.01"))
+implementation(platform("androidx.compose:compose-bom:2026.12.00"))
 ```
 
 ## 一、文本字段：value-based → state-based（最大的迁移面）
@@ -132,7 +132,7 @@ TextField(
 ## 升级检查清单
 
 1. Kotlin ≥ 2.2、compileSdk ≥ 37.1；AGP 按项目现状（库内实测 9.4.1 可用）。
-2. BOM 升 2026.11.01，确认 material3=1.5.0、Compose=1.13.0。
+2. BOM 升 2026.12.00，确认 material3=1.5.0、Compose=1.13.1；若同时采用预发布线，注意 1.6.0-alpha02 起字阶 letterSpacing 已对齐规范（见第八节）。
 3. 全仓搜索 `BasicTextField(`、`TextField(value`、`VisualTransformation`、`FlowRow`/`FlowColumn`、`constraintlayout-compose`、`Slider(value`。
 4. 主题里 `LocalMotionScheme` 改 `MaterialTheme.motionScheme`；检查 `MaterialTheme` 自定义用法是否依赖旧的多 CompositionLocal。
 5. 底部面板锚点逻辑（`PartiallyExpanded`）显式化。
@@ -146,8 +146,28 @@ TextField(
 4. 以为 value-based M3 `TextField` 在 1.5.0 已弃用——届时只是「建议迁移」，1.6.0-alpha01 才弃用。
 5. 以为 1.5.0 全量转正——LoadingIndicator / MaterialShapes 仍是 experimental，`@OptIn` 不能删。
 
+## 八、1.13.1 与 Material3 1.6.0-alpha02 增量（2026-12-02 发布，2026-12-07 核验）
+
+**1.13.1（补丁，Stable）**：release notes 正文只写“Version 1.13.1 contains these commits”，未见 API Changes 条目；`compose-bom:2026.12.00` 已把 ui / foundation / runtime / animation 统一切到 1.13.1。按补丁处理，无需改代码。
+
+**material3 1.6.0-alpha02（Alpha，非生产）**，对已有代码有感知度的条目：
+
+| 类别 | 变更 |
+|---|---|
+| 字阶 | 修正 5 个样式的 `letterSpacing` 对齐 M3 规范：`displayLarge` -0.25、`titleMedium` 0.15、`bodyMedium` 0.25、`displayLargeEmphasized` -0.25、`bodyLargeEmphasized` 0.5；保留旧值需 `copy(letterSpacing = ...)` |
+| 形状 | 新增 `Shapes.full` / `Shapes.none` / `ShapeDefaults.Full` / `ShapeDefaults.None`；修复 `Shapes.copy()` 重置 increased 三档 |
+| 焦点环 | 新增 `ComposeMaterial3RippleFlags.isBorderRendererFocusRingEnabled`（默认关闭），inset 焦点环迁移 `BorderRenderer` |
+| 按钮组 | 新增 `ButtonGroupMenuState.Saver`，修复 overflow 菜单状态在配置变更后丢失 |
+| 文本框 | 修复 prefix / suffix / placeholder 初次为 null 或被切换时不显示 |
+| 无障碍 | 修复 TimePicker 时/分选择器缺 `selectableGroup` 与遍历语义 |
+| 性能 | expressive `ListItem` / `SegmentedListItem` |
+
+**口径提醒**：以上属预发布线，稳定线 1.5.0 上**这些行为都不存在**——不要把 alpha02 的修复写成「1.5.0 的行为」。
+
 ## 来源
 
+- [Compose Material3 release notes — Version 1.6.0-alpha02（2026-12-02）](https://developer.android.com/jetpack/androidx/releases/compose-material3)
+- [Compose UI release notes — Version 1.13.1（2026-12-02）](https://developer.android.com/jetpack/androidx/releases/compose-ui)
 - [What's new in the Jetpack Compose November '26 release](https://developer.android.com/blog/posts/jetpack-compose-november-2026-release)（2026-11-18）
 - [Compose UI release notes](https://developer.android.com/jetpack/androidx/releases/compose-ui) ｜ [Compose Material3 release notes](https://developer.android.com/jetpack/androidx/releases/compose-material3)
 - [Migrate to state-based text fields](https://developer.android.com/develop/ui/compose/text/migrate-state-based)

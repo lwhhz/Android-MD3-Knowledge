@@ -70,7 +70,7 @@
 
 ## Compose 实现
 
-依赖：Compose Material3 **1.5.0**（稳定版）起提供；走 Compose BOM 时用 **2026.11.01** 或更高。
+依赖：Compose Material3 **1.5.0**（稳定版）起提供；走 Compose BOM 时用 **2026.12.00** 或更高（2026-12-07 更新；旧值 2026.11.01）。
 
 ```kotlin
 // 结构示意：真实签名以 1.5.0 API reference 为准（本页未逐参数核对）

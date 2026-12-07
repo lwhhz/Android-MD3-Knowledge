@@ -1,5 +1,28 @@
 # Changelog
 
+## 2026-12-07 — v2.5 版本口径更新（Compose 1.13.1 / material3 1.6.0-alpha02）+ alpha02 API 回写
+
+**版本事实（一手来源：官方 release notes 版本表 + Google Maven，2026-12-02 发布）**
+
+- Compose 核心 **1.13.1** Stable（补丁；1.13.0 为 11-18）；material3 **1.5.0** Stable 不变，alpha 线进到 **1.6.0-alpha02**；`compose-bom:2026.12.00` 为稳定线（material3 1.5.0 + Compose 1.13.1）。
+- 周边：Wear Compose 1.7.2 / 1.8.0-alpha05；`material3-a2ui` 1.0.0-alpha03；Jetpack XR Compose 1.0.0-rc01 与 `xr.compose.material3` 1.0.0-alpha18 未变。
+- 回写：`00-Metadata/version-tracking.md`（2026-12-07 快照 + 核验通道两行）、`README.md`、`07-Development-Rules/compose-coding-rules.md`、`03-Android-Compose/compose-1-13.md`（新增第八节）、`00-Metadata/sources.yaml`。
+
+**material3 1.6.0-alpha02 的 API 回写（alpha 线，不是 1.5.0 的行为）**
+
+- **字阶 letterSpacing 修正**：`displayLarge` -0.2→-0.25、`titleMedium` 0.2→0.15、`bodyMedium` 0.2→0.25、`displayLargeEmphasized` -0.25、`bodyLargeEmphasized` 0.5。此前的「通行值 vs Compose 实现值」tracking 分歧由此闭合，写进 `05-Design-Tokens/typography.json` 的新键 `letterSpacing_fix_1_6_0_alpha02`。
+- **形状**：`Shapes.full` / `Shapes.none` / `ShapeDefaults.Full` / `ShapeDefaults.None`，`CornerFull` / `CornerNone` 可经 `MaterialTheme.shapes` 覆盖；修复 `Shapes.copy()` 重置 increased 三档（`01-Foundations/shape-system.md`）。
+- **焦点环**：`ComposeMaterial3RippleFlags.isBorderRendererFocusRingEnabled`（默认关闭），inset 焦点环迁 `BorderRenderer`；负 inset 按 `0.dp` 处理（`01-Foundations/interaction-states.md`）。
+- **按钮组**：`ButtonGroupMenuState.Saver`，修复 overflow 菜单状态在配置变更后丢失（`02-Components/button-group.md`）。
+- 未回写：文本框 prefix/suffix/placeholder 修复、TimePicker 无障碍修复、List/ListItem 性能项——纯缺陷修复，不对应设计规则。
+
+**站点**：`m3.material.io` sitemap 仍为 **385 页**（2026-12-07 实测），与 2026-12-01 基线一致；本轮**未做**全站内容级 diff。
+
+**边界与仍待核验**
+
+- `HorizontalFloatingToolbar` 两重载、`expressiveDarkColorScheme()` 不存在——均在 1.6.0-alpha02 sources jar 上复验过；按用户要求继续等官方 API Reference 目视确认，两项在待核验清单里保持未勾选。
+- 示例工程（PrismGallery / ExpressiveJournal）依赖未升级（用户决定），BOM 2026.12.00 只在文档层生效。
+
 ## 2026-11-22 — v2.4 版本口径更新（1.5.0 GA）+ 全站复核 + 新组件/桌面/A2UI
 
 **版本口径（一手来源：release notes 版本表 + 正文条目 + Google Maven）**

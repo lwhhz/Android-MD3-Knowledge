@@ -207,6 +207,13 @@ Navigation bar、Navigation drawer、Navigation rail、Tabs 用 **active indicat
 4. Hover 用**低强调**淡入淡出；Focused 用**高强调**；Pressed **高强调**且可带高度变化（按钮、卡片）或 ripple；Dragged **低强调**且可带高度变化（列表项、chip、卡片）。
 5. 40dp 的 layer 不等于 48dp 的点击区：视觉小、热区大，两者不要混为一谈。
 
+### 焦点环：从透明度层迁到 BorderRenderer（1.6.0-alpha02，2026-12-07 核验）
+
+- material3 ripple 引入 `ComposeMaterial3RippleFlags.isBorderRendererFocusRingEnabled`，**默认关闭**，作为把 inset 焦点环迁移到 `BorderRenderer` 绘制的开关；1.5.0 稳定线没有这个 flag。
+- 官方同时写明约束：`RippleNodeConfiguration.FocusConfiguration.InsetRing` 与 `RippleThemeConfiguration.Focus.InsetRing` 的**负 inset 不受支持，按 `0.dp` 处理**。
+- 修复项：hover 项失焦后 inset 焦点环仍残留；`InsetRing` / `None` 配置会清掉已激活的 state layer。
+- 与上文「Focused 用高强调」不冲突：变的是绘制通道，不是状态语义。
+
 ### 例外：哪些组件不继承状态
 
 | 状态 | 会继承的组件（原文列举） | 不继承的组件（原文列举） |

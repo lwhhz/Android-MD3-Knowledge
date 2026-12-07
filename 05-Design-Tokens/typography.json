@@ -1,10 +1,23 @@
 {
-  "_note": "Baseline 15 档数值为 M3 通行值，官网数值表未取到（图片/折叠模块）。2026-11-16 补充：从 Google Maven 的 material3-1.5.0-rc01-sources.jar 中 TypeScaleTokens.kt 取得 15 档 baseline 与 15 档 emphasized 的 Compose 实现值（一手来源，见 compose_values）；与下方通行值在 letterSpacing 上有细微差异（-0.2 vs -0.25、0.2 vs 0.25），两者并存不互相覆盖——官网通行值供设计对照，compose_values 供实现对照。",
+  "_note": "Baseline 15 档数值为 M3 通行值，官网数值表未取到（图片/折叠模块）。2026-11-16 补充：从 Google Maven 的 material3-1.5.0-rc01-sources.jar 中 TypeScaleTokens.kt 取得 15 档 baseline 与 15 档 emphasized 的 Compose 实现值（一手来源，见 compose_values）；与下方通行值在 letterSpacing 上有细微差异（-0.2 vs -0.25、0.2 vs 0.25），两者并存不互相覆盖——官网通行值供设计对照，compose_values 供实现对照。2026-12-07 更新：官方已在 material3 1.6.0-alpha02 修正该差异（见 letterSpacing_fix_1_6_0_alpha02），1.5.0 及更早仍是旧值。",
   "source": "https://m3.material.io/styles/typography/type-scale-tokens",
   "compose_source": "https://dl.google.com/dl/android/maven2/androidx/compose/material3/material3/1.5.0/material3-1.5.0-sources.jar（TypeScaleTokens.kt）",
   "compose_verified_on": "2026-11-22（material3 1.5.0 sources jar 逐档核对：30 档全部一致）",
+  "letterSpacing_fix_1_6_0_alpha02": {
+    "_note": "官方 material3 1.6.0-alpha02（2026-12-02 发布）修正 Typography 中 5 个样式的 letterSpacing，使其与 M3 字阶规范一致；1.5.0 及更早版本仍为旧值，要保留旧值需显式 copy(letterSpacing = ...)。这解决了本文件此前「通行值 vs Compose 实现值」在 tracking 上的分歧——差异源于实现偏差，不是规范有两套。",
+    "source": "https://developer.android.com/jetpack/androidx/releases/compose-material3（Version 1.6.0-alpha02 / December 02, 2026 / API Changes）",
+    "checked_on": "2026-12-07",
+    "status": "Alpha 线（非生产）；稳定线 1.5.0 未包含",
+    "changes": {
+      "displayLarge": { "from": -0.2, "to": -0.25 },
+      "titleMedium": { "from": 0.2, "to": 0.15 },
+      "bodyMedium": { "from": 0.2, "to": 0.25 },
+      "displayLargeEmphasized": { "to": -0.25 },
+      "bodyLargeEmphasized": { "to": 0.5 }
+    }
+  },
   "checked_on": "2026-11-14",
-  "updated_on": "2026-11-22",
+  "updated_on": "2026-12-07",
   "verified": "structure_and_compose_values",
   "unit": "sp",
   "scale_structure": {
