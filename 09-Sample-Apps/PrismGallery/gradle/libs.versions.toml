@@ -2,13 +2,13 @@
 # - agp 9.4.1：material3-android-1.5.0.aar 的 aar-metadata 要求 minAndroidGradlePluginVersion=9.1.0；
 #   本机 ~/.gradle/caches 已有 9.4.1（知识库 version-tracking.md 的「本机编译环境实证」亦为 9.4.1）
 # - kotlin 2.3.21：Compose 1.13 要求 Kotlin 2.2+（官方 2026-11 博客），本机缓存已有 2.3.21
-# - composeBom 2026.11.01：knowledge-base/03-Android-Compose/compose-1-13.md「版本事实」表，Stable 线
+# - composeBom 2026.12.00：knowledge-base/03-Android-Compose/compose-1-13.md「版本事实」表，Stable 线（2026-12-07 升级；material3 1.5.0 + Compose 1.13.1）
 # - 其余 androidx 版本取自 dl.google.com maven-metadata.xml 的 stable 尾部（2026-11-23 查询）
 # - coil 3.6.3：repo1.maven.org coil3/coil-compose maven-metadata.xml 最新 stable（2026-11-23 查询）
 [versions]
 agp = "9.4.1"
 kotlin = "2.3.21"
-composeBom = "2026.11.01"
+composeBom = "2026.12.00"
 coreKtx = "1.19.1"
 activityCompose = "1.13.0"
 lifecycle = "2.11.1"

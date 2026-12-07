@@ -201,6 +201,8 @@ Chrome 启动模板（2026-12-01 实测可用）：
 - [ ] `expressiveDarkColorScheme()` 是否存在 —— **2026-11-23 源码实证：不存在**。`material3-android-1.5.0-sources.jar` 的 `ColorScheme.kt` 全量搜索只有 `expressiveLightColorScheme()`（:1172），没有深色对应物。待核验：是官方尚未提供，还是深色走 `darkColorScheme()` 即视为 expressive 默认；在官方补齐前，知识库不得写「expressive 深色主题」这类表述。**2026-12-07 复验（1.6.0-alpha02 sources jar）**：`ColorScheme.kt` 仍只有 `expressiveLightColorScheme()`，无深色对应物；同样保持未勾选，待官方 API reference 确认
 - [x] `spatial dialog` 等 XR 能力在 Compose 中的落地时间 —— **已落地**（2026-11-22）：`androidx.xr.compose.spatial.SpatialDialog` / `SpatialPanel` / `Orbiter` 已在 Jetpack XR Compose 1.0.0-rc01 中，官方有 Spatial dialogs 指南；XR 专用 M3 组件（`SpatialNavigationRail`、`SpatialBasicAlertDialog` 等）在 `androidx.xr.compose.material3`，仍 experimental，需 `@OptIn(ExperimentalMaterial3XrApi::class)`
 
+- [ ] `androidx.compose.material3:material3-common`（1.0.0-alpha01）的定位 —— **2026-12-07 发现**：只出现在 `compose-bom-alpha:2026.12.00` 的 POM 里（`material3-common=1.0.0-alpha01`），稳定线 BOM 与知识库正文均未收录。待核验：它是 material3 的新基础模块还是内部拆分产物、与 `material3` / `material3-ripple` 的关系、稳定线何时吸收。
+- [ ] 稳定线 BOM 的桌面 artifact 与 Android 线版本错位 —— **2026-12-07 发现**：`compose-bom:2026.12.00` 中 `material3-desktop=1.3.2`、`material3-window-size-class-desktop=1.3.2`、`material3-adaptive-navigation-suite-desktop=1.3.2`、`adaptive-*-desktop=1.0.0`、`animation-desktop=1.7.0`、`foundation-desktop=1.7.0`，而 Android 侧为 1.5.0 / 1.3.0 / 1.13.1。待核验：是桌面构件滞后发布，还是该 BOM 只对 Android 线承诺版本一致（官方说明在哪）；是否影响 Compose Multiplatform 场景的选版。
 ### 2026-11-16 追加：Expressive 组件「跟进最新」而非「等 stable」
 
 用户约定（2026-11-16）：**Expressive 组件不等待 stable 发布，直接跟进官方 Maven 上的最新版本**。执行口径：

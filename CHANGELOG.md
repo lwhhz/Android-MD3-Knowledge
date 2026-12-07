@@ -1,5 +1,23 @@
 # Changelog
 
+## 2026-12-07 — v2.5.1 示例工程同步 BOM 2026.12.00 + 补充两项待核验
+
+**示例工程（用户决定升级）**
+
+- `09-Sample-Apps/PrismGallery`：`libs.versions.toml` 的 `composeBom` 2026.11.01 → **2026.12.00**（material3 仍 1.5.0、Compose 1.13.0 → 1.13.1），未改源码；README 版本表与来源注释同步更新。
+- 构建验证：`:app:assembleDebug` **BUILD SUCCESSFUL in 1m 37s**（Gradle 9.8.1 / AGP 9.4.1 / JDK 21；5 executed / 31 up-to-date）。
+- 注：本机 `./gradlew` 脚本在含中文的路径上会拼出 `D;\...` 而报 `Unable to access jarfile`，改用 `java -cp gradle/wrapper/gradle-wrapper.jar org.gradle.wrapper.GradleWrapperMain :app:assembleDebug` 可正常构建。
+- `09-Sample-Apps/ExpressiveJournal` 是 HTML 文章站（无 Gradle 工程），不涉及依赖升级。
+
+**文档**
+
+- `README.md` 快速开始补第 6 步：推送前 `git fetch && git rebase origin/main`——远端 `sync-samples.yml` Action 会直推 `04-Official-Samples/` 索引，直接 push 会被拒。
+- `00-Metadata/version-tracking.md` 待核验清单新增两项：① `material3-common`（1.0.0-alpha01，只出现在 alpha BOM）的定位；② 稳定线 BOM 桌面 artifact 与 Android 线版本错位（material3-desktop 1.3.2、adaptive-desktop 1.0.0、animation/foundation-desktop 1.7.0 vs Android 侧 1.5.0/1.3.0/1.13.1）。
+
+**推送**
+
+- v2.5 的 4 个提交首次推送被拒（远端 Action 新提交），已 rebase 到 `47c2cc6` 后推送成功；本地与 `origin/main` 同点。
+
 ## 2026-12-07 — v2.5 版本口径更新（Compose 1.13.1 / material3 1.6.0-alpha02）+ alpha02 API 回写
 
 **版本事实（一手来源：官方 release notes 版本表 + Google Maven，2026-12-02 发布）**

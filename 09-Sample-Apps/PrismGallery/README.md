@@ -85,7 +85,7 @@ Coil 直接用 content:// 加载缩略图；删除用 DocumentsContract.deleteDo
 | Kotlin | 2.3.21 | Compose 1.13 要求 Kotlin 2.2+（官方 2026-11 发布博客，见 `03-Android-Compose/compose-1-13.md`） |
 | compileSdk | 37 + minor 2 | `ui-android-1.13.0.aar` 元数据 `minCompileSdk=37 / minCompileMinorSdk=1` |
 | minSdk | 26 | 用到 `java.time` 与 SAF 的稳定行为 |
-| compose-bom | 2026.11.01 | 知识库稳定线（`03-Android-Compose/compose-1-13.md`）→ material3 **1.5.0**、Compose **1.13.0** |
+| compose-bom | 2026.12.00 | 知识库稳定线（`03-Android-Compose/compose-1-13.md`）→ material3 **1.5.0**、Compose **1.13.1**（2026-12-07 升级；旧值 2026.11.01） |
 | navigation-compose | 2.10.2 | dl.google.com maven-metadata 稳定版尾部（2026-11-23 查询） |
 | lifecycle-*-compose | 2.11.1 | 同上 |
 | coil3 | 3.6.3 | repo1.maven.org `coil3/coil-compose` 最新稳定版（2026-11-23 查询） |
@@ -116,6 +116,8 @@ echo "sdk.dir=<你的 Android SDK 路径>" > local.properties
 # 5) 单元测试（DateGroups 的纯函数）
 ./gradlew :app:testDebugUnitTest
 ```
+
+> **本次验证（2026-12-07，BOM 2026.12.00）**：`:app:assembleDebug` 通过——Gradle 9.8.1 / AGP 9.4.1 / JDK 21，`BUILD SUCCESSFUL in 1m 37s`（5 executed / 31 up-to-date）。BOM 从 2026.11.01 升到 2026.12.00（material3 仍 1.5.0、Compose 1.13.0 → 1.13.1），未改动任何源码。
 
 首次运行：点「选择文件夹」→ 系统选择器里挑 `DCIM` 或 `Pictures` → 允许 → 照片出现。
 

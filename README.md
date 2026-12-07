@@ -13,6 +13,7 @@
 3. 按下表查对应层，不要跳层。
 4. 通过 `接入教程.md` 上传 GitHub 并接入 ChatGPT / Claude / Gemini。
 5. 更新时记录检查日期、官方来源、版本状态和变化。
+6. 推送前先 `git fetch && git rebase origin/main`——远端有 GitHub Action 会自动提交 `04-Official-Samples/` 索引，直接 push 会被拒。
 
 ## 内容状态
 
