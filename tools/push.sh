@@ -46,10 +46,24 @@ pick_ip() {
   return 1
 }
 
-IP="$(pick_ip)" || {
-  echo "没有可用 IP。设置 REMOTE_IP=<ip>，或改用代理后重试。" >&2
+ATTEMPTS="${PROBE_ATTEMPTS:-3}"
+WAIT_SECS="${PROBE_WAIT:-15}"
+IP=""
+for ((i = 1; i <= ATTEMPTS; i++)); do
+  echo "探测轮次 $i/$ATTEMPTS" >&2
+  if IP="$(pick_ip)"; then
+    break
+  fi
+  IP=""
+  if (( i < ATTEMPTS )); then
+    echo "没有可用 IP，${WAIT_SECS}s 后重试（本机 GitHub 出口时通时断）" >&2
+    sleep "$WAIT_SECS"
+  fi
+done
+if [[ -z "$IP" ]]; then
+  echo "探测 $ATTEMPTS 轮仍无可用 IP。设置 REMOTE_IP=<ip>，或改用代理后重试。" >&2
   exit 1
-}
+fi
 echo "入口 IP: $IP"
 if [[ "${1:-}" == "--check" ]]; then
   exit 0
