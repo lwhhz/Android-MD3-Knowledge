@@ -30,10 +30,12 @@
 | Jetpack XR Compose | 1.0.0-rc01 | RC | Google Maven |
 | `androidx.xr.compose.material3` | 1.0.0-alpha18 | Alpha | Google Maven group-index |
 | `material3-a2ui` | 1.0.0-alpha03 | Alpha | Google Maven |
-| `material3.adaptive`（含 adaptive-navigation3） | 1.4.0-alpha03 | Alpha | Google Maven |
+| `material3.adaptive`（含 adaptive-navigation3） | 稳定线 1.3.0（BOM 2026.12.00）/ 最新 1.4.0-alpha03 | Stable / Alpha | BOM POM + Google Maven |
 | `androidx.navigation3`（runtime / ui） | 1.3.0-alpha06 | Alpha | Google Maven |
 
 **构建要求**：BOM 2026.12.00 仍是 Kotlin 2.2+、compileSdk 37.1（1.13.0 起的要求，1.13.1 未改）。
+
+**BOM 归属（2026-12-07 逐条解析两个 POM）**：稳定线 `compose-bom:2026.12.00` **不含** `material3-a2ui`；该 artifact 只在 `compose-bom-alpha:2026.12.00` 中（=1.0.0-alpha03）。
 
 **与 11-22 快照的差异**：① Compose 核心 1.13.0 → **1.13.1**（补丁，2026-12-02）；② material3 alpha 线 1.6.0-alpha01 → **1.6.0-alpha02**，含 5 处字阶 letterSpacing 修正、`Shapes.full/none`、ripple 焦点环 flag、`ButtonGroupMenuState.Saver`；③ 稳定线 BOM 2026.11.01 → **2026.12.00**（material3 仍 1.5.0）；④ Wear 1.8.0-alpha04 → alpha05、`material3-a2ui` alpha02 → alpha03，XR 无变化。
 

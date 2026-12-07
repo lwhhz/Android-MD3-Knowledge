@@ -16,7 +16,9 @@
 - **按钮组**：`ButtonGroupMenuState.Saver`，修复 overflow 菜单状态在配置变更后丢失（`02-Components/button-group.md`）。
 - 未回写：文本框 prefix/suffix/placeholder 修复、TimePicker 无障碍修复、List/ListItem 性能项——纯缺陷修复，不对应设计规则。
 
-**站点**：`m3.material.io` sitemap 仍为 **385 页**（2026-12-07 实测），与 2026-12-01 基线一致；本轮**未做**全站内容级 diff。
+**BOM 归属核实（2026-12-07）**：解析 `compose-bom:2026.12.00` 与 `compose-bom-alpha:2026.12.00` 的 POM 逐条比对——稳定线**不含** `material3-a2ui`，它只在 alpha BOM（=1.0.0-alpha03）。据此修正 `03-Android-Compose/a2ui.md` 原「BOM 2026.11.01 即可拿到 a2ui」的说法，改为 alpha BOM 或显式版本二选一；同时把 `material3.adaptive` 的稳定线（1.3.0）与最新 alpha（1.4.0-alpha03）在快照里分开记。
+
+**站点**：`m3.material.io` sitemap 仍为 **385 页**（2026-12-07 实测），与 2026-12-01 基线一致；本轮**未做**全站内容级 diff（用户决定不跑 CDP 重抓）。
 
 **边界与仍待核验**
 

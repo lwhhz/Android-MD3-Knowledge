@@ -2,9 +2,9 @@
 
 - 官方文档：[A2UI renderer for Jetpack Compose](https://developer.android.com/develop/ui/compose/agentic) ｜ [Render A2UI surfaces](https://developer.android.com/develop/ui/compose/agentic/render-surfaces) ｜ [Create and customize component catalogs](https://developer.android.com/develop/ui/compose/agentic/manage-catalogs)
 - API：`androidx.compose.material3.a2ui.A2uiSurface`、`A2uiSurfaceModel`、`A2uiSurfaceDefaults`；运行时在 `androidx.a2ui.compose`
-- 核验日期：2026-11-22
+- 核验日期：2026-11-22；2026-12-07 补版本与 BOM 归属核实
 - 核验方式：官方文档页全文（developer.android.com），版本来自 Google Maven 与 Compose Material3 release notes
-- 状态：**Alpha**。`material3-a2ui` 最新 `1.0.0-alpha02`（Maven）；release notes 版本表列「Material3 A2UI 1.0 / 1.0.0-alpha01」。API 仍在演进，**不用于生产**
+- 状态：**Alpha**。`material3-a2ui` 最新 **`1.0.0-alpha03`**（Google Maven，lastUpdated 20261202）；**仅存在于 alpha 系 BOM**，稳定线 BOM 不含。API 仍在演进，**不用于生产**
 
 ## 一句话结论
 
@@ -72,8 +72,10 @@ fun AgentSurface(model: A2uiSurfaceModel) {
 
 ## 与 M3 / Compose 的关系
 
-- 走 **Compose Material3 1.5.0**（BOM 2026.11.01）即可拿到 `material3-a2ui` 的 Basic Catalog；
-- 但 A2UI 不是 M3 规范的一部分：它是**协议 + 渲染器**，M3 只是官方提供的一套 catalog 实现。
+- **`material3-a2ui` 不在稳定线 BOM 里**（2026-12-07 解析 `compose-bom:2026.12.00` 的 POM 逐条比对，无此 artifact）；
+  它只出现在 **`compose-bom-alpha:2026.12.00`** 中：`androidx.compose.material3:material3-a2ui=1.0.0-alpha03`。此前「BOM 2026.11.01 即可拿到 a2ui」的说法已作废。
+- 接入二选一：① 用 alpha BOM `platform("androidx.compose:compose-bom-alpha:2026.12.00")`，但整套 Compose 都会被拉到 alpha 线（ui / foundation / runtime 1.14.0-alpha02、material3 1.6.0-alpha02）；② 稳定 BOM + 显式写 `implementation("androidx.compose.material3:material3-a2ui:1.0.0-alpha03")`——会打破「BOM 内 artifact 不写版本号」的约定，需在依赖处注释原因。
+- A2UI 不是 M3 规范的一部分：它是**协议 + 渲染器**，M3 只是官方提供的一套 catalog 实现。
 - 主题跟 app 的 `MaterialTheme` 一致；自定义设计系统需要自己写 catalog。
 
 ## 风险与边界
