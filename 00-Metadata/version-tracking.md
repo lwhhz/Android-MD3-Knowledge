@@ -179,6 +179,10 @@ Chrome 启动模板（2026-12-01 实测可用）：
 
 另注：Chrome 136+ 起，用**默认 profile** 启动 `--remote-debugging-port` 不再生效，必须用 `--user-data-dir` 指定独立目录，或在 `chrome://inspect/#remote-debugging` 勾选授权（后者才能带上登录态）。
 
+### 其它本机环境坑（2026-12-07 记录）
+
+1. **`github.com` 的 DNS 在本机被污染**：解析到 `20.247.166.64`（TCP 443 不可达，21s 超时），而 `api.github.com` 正常（200 / 0.28s），`git fetch` / `git push` 因此报 `Failed to connect to github.com:443`。绕过：先用 `curl --resolve` 逐 IP 探测，再用 git 2.56 支持的 `-c http.curloptResolve="github.com:443:<IP>"` 执行 fetch/push。2026-12-07 实测可用 IP：`140.82.112.3` / `140.82.113.3` / `140.82.114.3` / `140.82.121.3`（均返回 200），不可用：`20.205.243.166`。**属临时措施**，未改系统 hosts、未改 git 全局配置。
+2. **`gradlew` 在含中文的路径下不可用**：MSYS 版脚本把 `D:\` 拼成 `D;`，报 `Unable to access jarfile .../gradle-wrapper.jar`。绕过：`java -cp gradle/wrapper/gradle-wrapper.jar org.gradle.wrapper.GradleWrapperMain <tasks>`（2026-12-07 用它跑通 PrismGallery 的 `:app:assembleDebug`）；项目放在纯 ASCII 路径时 `./gradlew` 正常。
 **结论写法约定**：版本表能读到 → 可直接写「官方版本表显示 X（日期）」；只有次级来源 → 写「据 X（日期），待人工确认」。
 
 ## 待核验清单

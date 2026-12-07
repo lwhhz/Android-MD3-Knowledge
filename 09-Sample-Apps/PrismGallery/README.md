@@ -83,7 +83,7 @@ Coil 直接用 content:// 加载缩略图；删除用 DocumentsContract.deleteDo
 | Gradle | 9.8.1（wrapper） | AGP 9.4.1 要求 Gradle ≥ 9.6.0（构建实测报错信息） |
 | AGP | 9.4.1 | `material3-android-1.5.0.aar` 的 `aar-metadata.properties`：`minAndroidGradlePluginVersion=9.1.0`；本机缓存已有 9.4.1 |
 | Kotlin | 2.3.21 | Compose 1.13 要求 Kotlin 2.2+（官方 2026-11 发布博客，见 `03-Android-Compose/compose-1-13.md`） |
-| compileSdk | 37 + minor 2 | `ui-android-1.13.0.aar` 元数据 `minCompileSdk=37 / minCompileMinorSdk=1` |
+| compileSdk | 37 + minor 2 | `ui-android-1.13.1.aar` 元数据 `minCompileSdk=37 / minCompileMinorSdk=1`（2026-12-07 核对；`1.13.0` 同值） |
 | minSdk | 26 | 用到 `java.time` 与 SAF 的稳定行为 |
 | compose-bom | 2026.12.00 | 知识库稳定线（`03-Android-Compose/compose-1-13.md`）→ material3 **1.5.0**、Compose **1.13.1**（2026-12-07 升级；旧值 2026.11.01） |
 | navigation-compose | 2.10.2 | dl.google.com maven-metadata 稳定版尾部（2026-11-23 查询） |

@@ -67,3 +67,5 @@ Material Design 官网是 Angular 应用，正文需 JS 渲染——直接 `curl
 本库中所有数值型结论都标注了核验日期与核验方式；**未能在官方页面目视确认的，都写明了「⚠️ 推断」或「待人工确认」**——请保持这个习惯，不要把次级来源的转述改写成「Material 规定」。
 
 尚未核实的部分集中在 `00-Metadata/version-tracking.md` 的「待核验清单」。**Expressive 组件按用户约定跟进官方 Maven 最新版本**（执行口径见 version-tracking.md 的 2026-11-16 追加节）。2026-12-02 官方又发一版：Compose 核心 **1.13.1**（补丁）、material3 **1.6.0-alpha02**；稳定线 BOM 为 **2026.12.00**（material3 1.5.0 + Compose 1.13.1），预发布线 `compose-bom-alpha:2026.12.00` → material3 1.6.0-alpha02。
+
+> **本机环境提示（2026-12-07）**：`github.com` 的 DNS 在本机会解析到不可达 IP，`git push` 需临时用 `-c http.curloptResolve="github.com:443:<IP>"` 指定 IP；`gradlew` 在含中文的路径下会失败，需改用 `java -cp gradle/wrapper/gradle-wrapper.jar org.gradle.wrapper.GradleWrapperMain`。两条的细节与实测值见 `00-Metadata/version-tracking.md` 的「其它本机环境坑」。

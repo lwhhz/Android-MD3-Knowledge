@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-07 — v2.5.2 记录本机环境坑 + 复核 compileSdk 依据
+
+- `00-Metadata/version-tracking.md` 新增「其它本机环境坑」：① `github.com` DNS 污染与 `-c http.curloptResolve="github.com:443:<IP>"` 绕过口径（含 2026-12-07 实测可用/不可用 IP）；② `gradlew` 在含中文路径下失败与 `java -cp gradle/wrapper/gradle-wrapper.jar org.gradle.wrapper.GradleWrapperMain` 替代。
+- `README.md`「重要前提」加一行本机环境提示，细节指向 version-tracking。
+- `09-Sample-Apps/PrismGallery/README.md`：compileSdk 依据从 `ui-android-1.13.0.aar` 改为 `ui-android-1.13.1.aar`（实测 `minCompileSdk=37` / `minCompileMinorSdk=1` / `minAndroidGradlePluginVersion=9.1.0`，与 1.13.0 完全同值，故 37+2 的结论不变）。
+
 ## 2026-12-07 — v2.5.1 示例工程同步 BOM 2026.12.00 + 补充两项待核验
 
 **示例工程（用户决定升级）**
