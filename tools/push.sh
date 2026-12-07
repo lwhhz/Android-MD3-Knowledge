@@ -79,17 +79,49 @@ if [[ -z "$TOKEN" ]]; then
 fi
 export GITHUB_TOKEN="$TOKEN"
 
+if ! git diff --quiet || ! git diff --cached --quiet; then
+  echo "工作区有未提交改动，请先 commit 或 stash 再推送。" >&2
+  exit 1
+fi
+
 HELPER='!f() { echo username=x-access-token; echo "password=$GITHUB_TOKEN"; }; f'
 GIT=(git -c "http.curloptResolve=github.com:443:$IP" -c "credential.helper=$HELPER")
 
-echo "-> fetch"
-"${GIT[@]}" fetch origin
+REMOTE_ATTEMPTS="${REMOTE_ATTEMPTS:-3}"
 
-echo "-> rebase origin/$BRANCH"
-git rebase "origin/$BRANCH"
+remote_sync() {
+  local attempt ip
+  for ((attempt = 1; attempt <= REMOTE_ATTEMPTS; attempt++)); do
+    if ! ip="$(pick_ip)"; then
+      echo "第 $attempt 次：没有可用 IP，${WAIT_SECS}s 后重试" >&2
+      sleep "$WAIT_SECS"
+      continue
+    fi
+    echo "第 $attempt 次：入口 IP $ip" >&2
+    GIT=(git -c "http.curloptResolve=github.com:443:$ip" -c "credential.helper=$HELPER")
+    if "${GIT[@]}" fetch origin; then
+      if git rebase "origin/$BRANCH"; then
+        if "${GIT[@]}" push origin "$BRANCH"; then
+          return 0
+        fi
+      else
+        echo "rebase 冲突：解决后重新运行本脚本。" >&2
+        git rebase --abort >/dev/null 2>&1 || true
+        return 1
+      fi
+    fi
+    echo "第 $attempt 次失败（本机 GitHub 出口时通时断），${WAIT_SECS}s 后重试" >&2
+    if (( attempt < REMOTE_ATTEMPTS )); then
+      sleep "$WAIT_SECS"
+    fi
+  done
+  return 1
+}
 
-echo "-> push"
-"${GIT[@]}" push origin "$BRANCH"
+if ! remote_sync; then
+  echo "推送失败：重试 $REMOTE_ATTEMPTS 轮仍无法完成，见上方输出。" >&2
+  exit 1
+fi
 
 echo "-> 完成"
 git status -sb
