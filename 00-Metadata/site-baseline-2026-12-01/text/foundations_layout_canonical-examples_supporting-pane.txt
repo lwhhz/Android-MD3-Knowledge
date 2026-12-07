@@ -1,0 +1,115 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Canonical layout examples
+Canonical layout examples are designs for common screen layouts across all breakpoints
+Overview
+Feed
+List-detail
+Supporting pane
+On this page
+Canonical layout examples
+Usage
+Dividing space
+Across breakpoints
+link
+Copy link
+The supporting pane layout organizes content into primary and secondary areas.
+The primary area contains the main content and occupies the majority of the space. The secondary area contains supporting content.
+Key use cases for supporting pane layouts include:
+Productivity
+Document editing and commenting
+Content and media browsing
+Supporting pane layouts organize content into primary and secondary areas
+link
+Copy link
+Usage
+link
+Copy link
+Use the supporting pane layout when the secondary content is only meaningful in relation to the primary content.
+For content with a parent-child relationship, use a list-detail layout instead.
+Supporting panes provide contextual info for the primary area
+link
+Copy link
+Dividing space
+link
+Copy link
+The window is divided between a focus pane and a supporting pane.
+Depending on the breakpoint, the supporting pane may appear below or beside the focus pane.
+Supporting panes can appear beside or below the primary area
+link
+Copy link
+Supporting pane placement
+Pane width
+Breakpoint
+Below
+Flexible
+Compact or Medium
+Leading or trailing
+Fixed (360 dp)
+Expanded
+link
+Copy link
+Across breakpoints
+link
+Copy link
+Compact
+The supporting pane should appear below the focus pane.
+A bottom sheet can be useful for keeping focus on the primary pane while providing access to supporting information.
+Bottom sheets can provide supporting information in compact windows
+link
+Copy link
+Medium
+The supporting pane should appear below the focus pane.
+Supporting panes appear below the focus pane in medium windows
+link
+Copy link
+Expanded
+The supporting pane should appear on the leading or trailing side of the focus pane.
+link
+Copy link
+Supporting panes appear beside the focus pane in expanded windows
+arrow_left_alt
+Previous
+Canonical examples: List-detail
+Up next
+arrow_right_alt
+Usability: Overview
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

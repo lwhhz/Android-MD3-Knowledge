@@ -1,0 +1,100 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Scroll fields
+Scroll fields select different units of measurement
+Resources
+android
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+Scroll fields
+Use cases
+Interaction & style
+Keyboard navigation
+link
+Copy link
+Use cases
+link
+Copy link
+People should be able to use assistive technology to:
+Select or enter values and units of measurement
+Enter measurement selection manually using input fields
+link
+Copy link
+Interaction & style
+link
+Copy link
+Include both swipe & text input options
+Any scroll field needs a way to also input text with a keyboard, like a toggle button next to the scroll fields, or a separate text field.
+Material's scroll time picker has a built-in button that toggles to an input time picker. Consider using a similar pattern.
+pause
+Scroll fields are always paired with an input toggle in time pickers to allow text input
+link
+Copy link
+Targets
+Targets for inactive values need to maintain a minimum height of 48dp, which stretches outside the container by default.
+All inactive values present should have a minimum 48dp height
+link
+Copy link
+Keyboard navigation
+link
+Copy link
+Keys
+Actions
+Tab
+Focus lands on scroll field
+Space or Enter
+Activates the scroll field
+Up / Down
+Selects option above or below in scroll field’s list
+arrow_left_alt
+Previous
+Scroll fields: Guidelines
+Up next
+arrow_right_alt
+Search: Overview
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

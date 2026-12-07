@@ -1,0 +1,112 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Design for desktop
+Create desktop experiences with adaptive layouts and multiple inputs
+Overview
+Layout
+Components
+Interaction
+On this page
+Design for desktop
+Adapt components for desktop experiences
+link
+Copy link
+Adapt components for desktop experiences
+Components like navigation rails, menus, side sheets, dialogs, and carousels are optimized for larger screens and desktop inputs.
+link
+Copy link
+Don’t overstretch components
+While full-width buttons and text fields work well on mobile, they can feel imprecise on large screens. On desktop, maintain default component widths and padding, and don’t stretch these components to fill the pane.
+link
+Copy link
+Use navigation rails
+If a mobile app uses a navigation bar, switch to a navigation rail at medium breakpoints and above.
+At extra-large breakpoints, consider expanding the navigation rail by default to improve label readability.
+pause
+Use navigation rails at medium breakpoints and above, and consider expanding them by default at extra-large breakpoints
+link
+Copy link
+Replace bottom sheets
+On mobile, bottom sheets are easy to reach, and their attachment to the device edge and scrim creates an immersive view.
+However, on desktop, bottom sheets often require excessive cursor travel and can obstruct primary content. For an improved desktop experience, consider replacing bottom sheets with:
+Context menus
+Side sheets
+Dialogs
+If using a bottom sheet on desktop, it must be detached from the bottom edge of the window.
+Bottom sheets provide an easy-to-reach view on mobile devices
+link
+Copy link
+Context menus
+Use right-click context menus when replacing bottom sheets triggered by press-and-hold or overflow actions on mobile.
+Replace press-and-hold bottom sheets with right-click context menus on desktop
+link
+Copy link
+Side sheets
+Use a side sheet with no scrim to show complex tools or configuration panels on desktop without obstructing the main content.
+On desktop, use side sheets to display tools or configuration panels alongside the main content
+link
+Copy link
+Dialogs
+Use a dialog when replacing modal bottom sheets that require a decision, since attention on desktop is focused higher on the screen.
+On desktop, use a dialog to keep important decisions in the person's line of sight
+link
+Copy link
+Ensure carousels work with desktop inputs
+For better cursor and keyboard interaction control, carousels can display direct targets for navigation when hovered.
+Only hero carousels have built-in next and previous actions. If adding these buttons to other carousels, they should appear when the carousel is hovered or focused.
+Consider adding a Show all button near the carousel to give people a persistent way to view all items.
+pause
+When hovered, a multi-browse carousel can show next and previous buttons
+link
+Copy link
+Hero and full-screen carousels can also include pagination dots for quicker navigation.
+A hero-centered carousel can show dot pagination
+link
+Copy link
+Scrolling carousels on desktop
+People can use a mouse wheel to scroll vertical hero carousels, or hold Shift to scroll horizontal carousels. On touchpad, people can scroll using a two-finger swipe. A single-pointer alternative is also required.
+arrow_left_alt
+Previous
+Desktop: Layout
+Up next
+arrow_right_alt
+Desktop: Interaction
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

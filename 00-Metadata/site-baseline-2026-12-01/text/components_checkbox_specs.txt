@@ -1,0 +1,153 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Checkbox
+Checkboxes let users select one or more items from a list, or turn an item on or off
+Resources
+android
+flutter
++2
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+Checkbox
+Tokens & specs
+Checkbox
+Color
+States
+Measurements
+link
+Copy link
+Tokens & specs
+Browse the component elements, attributes, tokens, and their values.
+link
+Copy link
+Checkbox
+arrow_drop_down
+search
+visibility
+grid_view
+expand_all
+Token
+Light, Default
+arrow_drop_down
+folder
+Enabled
+keyboard_arrow_down
+folder
+Disabled
+keyboard_arrow_down
+folder
+Hovered
+keyboard_arrow_down
+folder
+Focused
+keyboard_arrow_down
+folder
+Pressed (ripple)
+keyboard_arrow_down
+link
+Copy link
+Checkbox
+link
+Copy link
+Container
+Icon
+link
+Copy link
+Color
+link
+Copy link
+Color values are implemented through design tokens. For design, this means working with color values that correspond with tokens. For implementation, a color value will be a token that references a value. Learn more about design tokens
+link
+Copy link
+Checkbox
+State-layer
+Icon
+link
+Copy link
+Adjacent text label color
+Use the color role on surface for adjacent text labels. This remains the same even if interacting with the label or component.
+The text color remains the same regardless if the checkbox is selected or not
+link
+Copy link
+States
+link
+Copy link
+States are visual representations used to communicate the status of a component or interactive element. Learn more about interaction states
+link
+Copy link
+Enabled
+Disabled
+Hovered
+Focused
+Pressed
+link
+Copy link
+Measurements
+link
+Copy link
+link
+Copy link
+Attribute	Value
+Container size
+18dp
+Container corner shape
+2dp
+Icon size
+18dp
+Icon alignment
+Center-aligned
+Target size
+48dp
+State-layer size	40dp
+arrow_left_alt
+Previous
+Checkbox: Overview
+Up next
+arrow_right_alt
+Checkbox: Guidelines
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

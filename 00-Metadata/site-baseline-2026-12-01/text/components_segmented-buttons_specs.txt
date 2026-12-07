@@ -1,0 +1,172 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Segmented buttons
+Segmented buttons help people select options, switch views, or sort elements
+Resources
+android
+flutter
+android
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+Segmented buttons
+Tokens and specs
+Color
+States
+Measurements
+link
+Copy link
+star
+Note: Segmented buttons are no longer recommended in the Material 3 expressive update. For those who have updated, use the connected button group instead, which has mostly the same functionality but with an updated visual design.
+link
+Copy link
+Container
+Icon (optional for unselected state)
+Label text
+link
+Copy link
+Tokens and specs
+link
+Copy link
+Browse the component elements, attributes, tokens, and their values. Learn more about design tokens
+link
+Copy link
+Segmented button - Outlined
+arrow_drop_down
+search
+visibility
+grid_view
+expand_all
+Token
+Light, Default
+arrow_drop_down
+folder
+Enabled
+keyboard_arrow_down
+folder
+Disabled
+keyboard_arrow_down
+folder
+Hovered
+keyboard_arrow_down
+folder
+Focused
+keyboard_arrow_down
+folder
+Pressed (ripple)
+keyboard_arrow_down
+link
+Copy link
+Color
+Color values are implemented through design tokens. For design, this means working with color values that correspond with tokens. For implementation, a color value will be a token that references a value. Learn more about design tokens
+link
+Copy link
+Segmented button color roles used for light and dark schemes:
+On surface
+Outline
+Secondary container
+On secondary container
+link
+Copy link
+States
+States are visual representations used to communicate the status of a component or interactive element.  Learn more about interaction states
+link
+Copy link
+Unselected
+link
+Copy link
+Unselected button states:
+Enabled
+Disabled
+Hovered
+Focused
+Pressed
+link
+Copy link
+Selected
+link
+Copy link
+Selected button states:
+Selected
+Hovered on selected
+Focused on selected
+Pressed on selected
+link
+Copy link
+Measurements
+link
+Copy link
+Padding and container size
+Target size
+link
+Copy link
+Attribute	Value
+Container width
+Dynamic based on labels
+Segment width	Container width / total segments (Example: 1/3)
+Height
+40dp
+Outline width	1dp
+Label alignment
+Center
+Left/right padding
+Min 12dp
+Padding between elements
+8dp
+Target size	48dp
+link
+Copy link
+Density
+Density can be used in denser UIs where space is limited. Density is only applied to the height.
+Each step down in density removes 4dp from the height
+arrow_left_alt
+Previous
+Segmented buttons: Overview
+Up next
+arrow_right_alt
+Segmented buttons: Guidelines
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

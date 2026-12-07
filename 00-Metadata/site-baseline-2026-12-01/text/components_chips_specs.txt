@@ -1,0 +1,325 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Chips
+Chips help people enter information, make selections, filter content, or trigger actions
+Resources
+android
+flutter
++2
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+Chips
+Tokens & specs
+Assist chip
+Filter chip
+Input chip
+Suggestion chip
+link
+Copy link
+Tokens & specs
+Select a component variant below to see its elements, attributes, tokens, and values.
+link
+Copy link
+search
+visibility
+grid_view
+Token
+Value
+link
+Copy link
+Assist chip
+link
+Copy link
+Container
+Label text
+Leading icon
+link
+Copy link
+Assist chip color
+Color values are implemented through design tokens. For design, this means working with color values that correspond with tokens. For implementation, a color value will be a token that references a value. Learn more about design tokens
+link
+Copy link
+Assist chip color roles used for light and dark themes:
+Surface container low (optional)
+On surface
+Outline
+Primary
+link
+Copy link
+Assist chip states
+States are visual representations used to communicate the status of a component or interactive element. Learn more about interaction states
+link
+Copy link
+Selected and unselected assist chip states:
+Enabled
+Disabled
+Hovered
+Focused
+Pressed
+Dragged
+link
+Copy link
+Assist chip measurements
+link
+Copy link
+Assist chip padding and size measurements
+link
+Copy link
+Attribute
+Value
+Height
+32dp
+Shape
+8dp corner radius
+Icon size
+18dp
+Vertical label text alignment
+Center-aligned
+Horizontal label text alignment
+Start-aligned
+Left/right padding
+16dp
+Left/right padding with icon
+8dp
+Padding between elements
+8dp
+link
+Copy link
+Filter chip
+link
+Copy link
+Container
+Label text
+Leading icon
+Trailing icon
+link
+Copy link
+Filter chip color
+Color values are implemented through design tokens. For design, this means working with color values that correspond with tokens. For implementation, a color value will be a token that references a value. Learn more about design tokens
+link
+Copy link
+Filter chip color roles used for light and dark themes:
+On surface variant
+On secondary container
+Secondary container
+Outline variant
+Surface container low (optional)
+link
+Copy link
+Filter chip states
+States are visual representations used to communicate the status of a component or interactive element. Learn more about interaction states
+link
+Copy link
+Selected and unselected filter chip states:
+Enabled
+Disabled
+Hovered
+Focused
+Pressed
+Dragged
+link
+Copy link
+Filter chip measurements
+link
+Copy link
+Filter chip padding and size measurements
+link
+Copy link
+Attribute
+Value
+Container height
+32dp
+Container shape
+8dp corner radius
+Icon size
+18dp
+Vertical label text alignment
+Center-aligned
+Horizontal label text alignment
+Start-aligned
+Left/right padding
+16dp
+Left/right padding with icon
+8dp
+Padding between elements
+8dp
+link
+Copy link
+Input chip
+link
+Copy link
+Container
+Label text
+Trailing icon
+Leading icon
+link
+Copy link
+Input chip color
+Color values are implemented through design tokens. For design, this means working with color values that correspond with tokens. For implementation, a color value will be a token that references a value. Learn more about design tokens
+link
+Copy link
+Input chip color roles used for light and dark themes:
+On surface variant
+Surface container low (optional)
+On surface variant
+On surface variant
+Outline variant
+Primary
+Secondary container
+On secondary container
+On secondary container
+link
+Copy link
+Input chip states
+States are visual representations used to communicate the status of a component or interactive element. Learn more about interaction states
+link
+Copy link
+Selected and unselected input chip states:
+Enabled
+Disabled
+Hovered
+Focused
+Pressed
+Dragged
+link
+Copy link
+Input chip measurements
+link
+Copy link
+Input chip padding and size measurements
+link
+Copy link
+Attribute
+Value
+Container height
+32dp
+Container shape
+8dp corner radius
+Icon size
+18dp
+Avatar shape
+12dp corner radius
+Avatar size
+24dp
+Vertical label text alignment
+Center-aligned
+Horizontal label text alignment
+Start-aligned
+Left padding for avatar
+4dp
+Right padding for avatar
+8dp
+Left/right padding for icon
+8dp
+Padding between elements
+8dp
+Target size for close icon
+Min 48dp
+link
+Copy link
+Suggestion chip
+link
+Copy link
+Container
+Label text
+link
+Copy link
+Suggestion chip color
+Color values are implemented through design tokens. For design, this means working with color values that correspond with tokens. For implementation, a color value will be a token that references a value. Learn more about design tokens
+link
+Copy link
+Suggestion chip color roles used for light and dark themes:
+Outline
+Surface container low (optional)
+On surface variant
+link
+Copy link
+Suggestion chip states
+States are visual representations used to communicate the status of a component or interactive element. Learn more about interaction states
+link
+Copy link
+Selected and unselected suggestion chip states:
+Enabled
+Disabled
+Hovered
+Focused
+Pressed
+Dragged
+link
+Copy link
+Suggestion chip measurements
+link
+Copy link
+Suggestion chip padding and size measurements
+link
+Copy link
+Attribute
+Value
+Container height
+32dp
+Container shape
+8dp corner radius
+Icon size
+18dp
+Vertical label text alignment
+Center-aligned
+Horizontal label text alignment
+Start-aligned
+Left/right padding without icon
+16dp
+Left/right padding with icon
+8dp
+Padding between elements
+8dp
+arrow_left_alt
+Previous
+Chips: Overview
+Up next
+arrow_right_alt
+Chips: Guidelines
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

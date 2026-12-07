@@ -1,0 +1,82 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Dynamic color schemes
+Dynamic color can change a color palette to match user settings, like wallpapers, or in-product content
+Choosing a source
+User-generated source
+Content-based source
+On this page
+Dynamic color schemes
+Design with content-based color
+Develop with content-based color
+link
+Copy link
+Content-based color comes from in-app content, such as an album thumbnail image, logo, or video preview.
+Like user-generated color, the image is digitally analyzed through quantization, a single color selected as the source color, and tones are chosen and assigned to each color role.
+With a dynamic content-based color scheme, end-users see
+The product (and possibly system UI) change to a color corresponding to on-screen imagery
+A product that looks "smart"
+link
+Copy link
+Messaging app with content-based color
+link
+Copy link
+Design with content-based color
+link
+Copy link
+Apply content color in apps and areas where it can enhance brand identity and convey the spirit of personalization.
+For example, a music app might derive color from a specific album’s artwork to build upon the personal connection to a music library. For a news feed, content-based color may be applied from a given publication to differentiate brands and help users navigate the platform.
+In-app content provides a color source for any content-based color scheme, and can be applied within a specified area of an app, such as a set of components or a particular screen.
+Get started: Use the color tokens and roles built into the Theme Builder. Check that the preferred scheme is selected when using Material Theme Builder to create color schemes from images.
+Explore advanced customizations
+link
+Copy link
+Develop with content-based color
+link
+Copy link
+MDC-Android – Content-based dynamic color
+arrow_left_alt
+Previous
+Dynamic: User-generated source
+Up next
+arrow_right_alt
+Advanced: Overview
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

@@ -1,0 +1,213 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Navigation drawer
+Navigation drawers let people switch between UI views on larger devices
+Resources
+android
+flutter
+android
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+Navigation drawer
+Tokens & specs
+Color
+States
+Measurements
+link
+Copy link
+star
+Note:The navigation drawer is no longer recommended in the Material 3 Expressive update. For those who have updated, use an expanded navigation rail, which has mostly the same functionality of the navigation drawer and adapts better across breakpoints.
+link
+Copy link
+Container
+Headline
+Label text
+Active indicator
+Badge label text
+Scrim
+Icon
+link
+Copy link
+Tokens & specs
+link
+Copy link
+The navigation drawer has one token set. Learn about design tokens
+link
+Copy link
+Navigation drawers (baseline)
+arrow_drop_down
+search
+visibility
+grid_view
+expand_all
+Token
+Light, Default
+arrow_drop_down
+folder
+Enabled
+keyboard_arrow_down
+folder
+Hovered
+keyboard_arrow_down
+folder
+Focused
+keyboard_arrow_down
+folder
+Pressed (ripple)
+keyboard_arrow_down
+link
+Copy link
+Color
+link
+Copy link
+Color values are implemented through design tokens. For design, this means working with color values that correspond with tokens. For implementation, a color value will be a token that references a value. Learn more about design tokens
+link
+Copy link
+Navigation drawer color roles used for light and dark schemes:
+Surface container low
+On surface variant
+On secondary container
+On secondary container
+Secondary container
+On secondary container
+On surface variant
+On surface variant
+Scrim
+link
+Copy link
+For divider color roles, go to divider specs.
+link
+Copy link
+States
+States are visual representations used to communicate the status of a component or interactive element. Learn more about interaction states
+link
+Copy link
+Navigation drawer states:
+Enabled
+Hovered
+Focused
+Pressed
+link
+Copy link
+State specs are in the tokens module above
+link
+Copy link
+Measurements
+link
+Copy link
+Standard navigation drawer
+link
+Copy link
+Element size measurements
+Padding and margins
+link
+Copy link
+Attribute	Value
+Container height
+100%
+Container width
+360dp
+Container shape
+0,16,16,0dp corner radii
+Icon size
+24dp
+Active indicator height
+56dp
+Active indicator shape
+28dp
+Active indicator width
+336dp
+Horizontal label alignment
+Start-aligned
+Left padding
+28dp
+Right padding
+28dp
+Active indicator padding
+12dp
+Padding between elements
+0dp
+link
+Copy link
+Modal navigation drawer
+link
+Copy link
+Element size measurements
+Padding and margins
+link
+Copy link
+Attribute	Value
+Container height
+100%
+Container width
+360dp
+Icon size
+24dp
+Active indicator height
+56dp
+Active indicator shape
+28dp
+Active indicator width
+336dp
+Horizontal label alignment
+Start-aligned
+Left padding
+28dp
+Right padding
+28dp
+Active indicator padding
+12dp
+Padding between elements
+0dp
+arrow_left_alt
+Previous
+Navigation drawer: Overview
+Up next
+arrow_right_alt
+Navigation drawer: Guidelines
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

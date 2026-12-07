@@ -75,7 +75,7 @@
 
 **本机编译环境实证**（非官方规范，注明仅作参考）：AGP 9.4.1（内建 Kotlin，不再应用 `org.jetbrains.kotlin.android`）、Gradle 9.8.1、Kotlin 2.3.21、compileSdk 37 + minor 2（Compose 1.13.0-rc01 要求 ≥37.1）、JDK 21、AGP 9 需显式声明 JUnit 4.13.2。
 
-## 核验方法（实测结果，2026-11-16 更新）
+## 核验方法（实测结果，2026-12-01 更新）
 
 | 方式 | m3.material.io | developer.android.com | 结论 |
 |---|---|---|---|
@@ -89,7 +89,11 @@
 | **GitHub Contents API** | — | `androidx/androidx` 源码可读 | ✅ `api.github.com` + `Accept: application/vnd.github.raw` |
 | `raw.githubusercontent.com` | — | — | ❌ SSL 连接失败（exit 35） |
 | `android.googlesource.com` | — | — | ❌ 连接超时 |
-| `dl.google.com` Maven 索引 | — | — | ❌ fetch failed |
+| `dl.google.com` Maven 索引 | — | ✅ 2026-12-01 实测：`curl` 与 WebFetch 均可直读 `maven-metadata.xml` / POM（11-16 的 fetch failed 未复现） | **查版本号的首选一手入口** |
+| `developer.android.com` 直连 | — | ❌ 2026-12-01 实测：`curl` 12s 无响应、Chrome `ERR_NAME_NOT_RESOLVED` | 不可用，改走 `.google.cn` 镜像 |
+| **`developer.android.google.cn` 镜像** | — | ✅ 服务端渲染完整：release notes 808KB、API reference 5.2MB 均可直接 grep | **2026-12-01 新增，`.com` 不通时的首选替代** |
+| **Chrome `--host-resolver-rules` IP 映射** | ✅ 映射后恢复正常渲染 | ✅ | **2026-12-01 关键发现**：本机 Chrome 的 DNS 被挡（同域名 curl / Node 正常），必须把域名映射到 IP |
+| **`androidx` `api/current.txt`** | — | ✅ 1MB 全量 public 签名（`compose/material3/material3/api/current.txt`，经 `api.github.com` + `Accept: application/vnd.github.raw`） | 查「有几个重载 / 某 API 是否公开」的一手入口，比抓 API reference 页更快 |
 | jetc.dev 周报 | ✅ | ✅ | 仅用于定位，不作结论 |
 
 headless 命令模板（本机 Chrome 路径，2026-11-16 实测）：
@@ -114,6 +118,28 @@ headless 命令模板（本机 Chrome 路径，2026-11-16 实测）：
 - 正文开头 20-30 行是导航噪音（`Skip to main content` / `On this page` …），写文档时要剥掉。
 - sitemap 不是真相：375 条里有 6 条实际返回 404，见 `site-map.md` 末节。
 - Edge 的 `--dump-dom` 在 `styles/color/roles` 等重型页会 ERR_TIMED_OUT，CDP 通道无此问题。
+
+### 2026-12-01 复核：Chrome DNS 被挡 + 回到 CDP innerText
+
+2026-12-01 复跑 385 页时发现 Chrome 渲染通道断裂，排查过程与结论：
+
+- **现象**：同一域名 `curl` / Node `https` 正常（m3.material.io 200 / 63KB），Chrome 一律 `net::ERR_NAME_NOT_RESOLVED`，40s 后 0 字节。`--no-sandbox`、`--no-proxy-server`、`--disable-features=DnsOverHttps`、`--disable-quic`、`--headless=old` 六种组合全部无效；系统 `ProxyEnable=0`、`winhttp` 为 Direct access，本机也无可用本地代理。**不是代理问题，是 Chrome 自己的 DNS 被挡。**
+- **解法**：`--host-resolver-rules="MAP <host> <ip>"` 直接把域名映射到 IP（IP 先用 `curl -o /dev/null -w '%{remote_ip}' <url>` 取）。映射后立即恢复渲染。
+- **必须用 CDP 取 `document.body.innerText`，不要用 `--dump-dom`**：`--dump-dom` 的输出会带上折叠面板里的隐藏内容，与 `site-map.md` 记录的 innerText 字数不可比（实测最大偏差 +90%，页越短偏高越狠）。**2026-11-22 那轮用的是 dump-dom，其「字数」与 `site-map.md` 不同口径，两者不能直接相减。**
+- **Node 20.18 没有全局 `WebSocket`**：`cdp-proxy.mjs` 又有已知坑（见下节），可直接用原生 `net` 手写最小 WS 客户端（握手 + 掩码帧 + 分片解析），不依赖 proxy。
+- **结果**：385 页 / 并发 6 路 / 约 12 分钟，成功率 **385/385**；与 `site-map.md` 的 11-16 值逐页比对，**363/377 页字数完全相等**，仅 11 页偏离 ≥2%，逐一重复采样后均为流式渲染时序抖动（可精确复现基线值）。**结论：2026-11-22 之后站点无可检出的字数级变更，故不另建 2026-12-01 变更清单。**
+- **基线归档**：`00-Metadata/site-baseline-2026-12-01/`（385 页 innerText 全文 217 万字符 + `summary.json`），供下一轮做文本级 diff。
+
+Chrome 启动模板（2026-12-01 实测可用）：
+
+```bash
+"/c/Program Files/Google/Chrome/Application/chrome.exe" \
+  --headless=new --disable-gpu --no-first-run --no-default-browser-check \
+  --no-proxy-server --disable-background-networking --window-size=1440,900 \
+  --host-resolver-rules="MAP m3.material.io <IP>" \
+  --user-data-dir="C:/Users/Administrator/AppData/Local/Temp/md3prof3" \
+  --remote-debugging-port=9222 about:blank
+```
 
 ### Chrome CDP 通道的两个本机坑
 
@@ -142,6 +168,8 @@ headless 命令模板（本机 Chrome 路径，2026-11-16 实测）：
 - [x] Compose 1.13 稳定后 Grid / Flexbox / 新 BasicTextField 的迁移方式 —— **已确认**（2026-11-22）：FlexBox / Grid 自 1.13 起稳定，官方建议用 FlexBox 取代 `FlowRow`/`FlowColumn`；value-based `BasicTextField`、Material 2 `TextField`、`VisualTransformation` 自 1.13 起弃用，迁移走 `TextFieldState` + `InputTransformation`/`OutputTransformation`（官方迁移指南有成对 before/after）；`ConstraintLayout` / `MotionLayout`（Compose）同时被官方弃用
 - [x] 官方 Specs 页中「只有标注图、没有文字数值」的测量值 —— **已大部分解决**（2026-11-16）：视觉读取 specs 测量图，覆盖 nav bar、nav rail、app bars、date pickers、cards、buttons，图片 PNG 已存档至 `06-Figma-Resources/assets/specs-redlines/`。剩余：**flexible nav bar 整条高度、app bar 标题字号、字形与圆角细节，仍需 Figma Design Kit 复核**——2026-11-16 CDP 重抓 `navigation-bar/specs` 正文确认「flexible 更矮、medium 横排项」为文字结论，但**整条高度无文字值**，维持待 Figma Kit，不臆造。
 - [ ] XR / Watch 的组件级尺寸 —— **2026-11-22 部分解决**：XR 已有官方尺寸口径（质量指南：最小 48×48dp、推荐 56×56dp 可点目标；设计侧有「Scale, sizes, and visual design」），并出现 XR 专用 M3 组件库 `androidx.xr.compose.material3`（1.0.0-alpha18，`@ExperimentalMaterial3XrApi`）；但**组件级完整 dp 规格表未取到**。Watch 侧仍只有 `foundations/watches/*` 设计说明，未见 dp 规格表。维持待核验
+- [ ] `HorizontalFloatingToolbar` 在 **1.5.0 stable** 的重载与参数 —— **2026-11-23 发现知识库记录不完整**：`02-Components/expressive-components.md` 只记了一种签名，实际 `material3-android-1.5.0-sources.jar` 的 `FloatingToolbar.kt` 里是**两个重载**：① 无 FAB（:175）`(expanded, modifier, colors, contentPadding, scrollBehavior, shape, leadingContent, trailingContent, expandedShadowElevation, collapsedShadowElevation, content)`；② 带 FAB（:278）`(expanded, floatingActionButton: @Composable () -> Unit, modifier, …, floatingActionButtonPosition: FloatingToolbarHorizontalFabPosition = End, animationSpec: FiniteAnimationSpec<Float> = …, …)`——即 `floatingActionButton` 是**必填、非可空**，且多出 position 与 animationSpec 两个参数。待核验：官方 API reference 是否也列出两个重载、以及 1.6.0-alpha01 是否改动
+- [ ] `expressiveDarkColorScheme()` 是否存在 —— **2026-11-23 源码实证：不存在**。`material3-android-1.5.0-sources.jar` 的 `ColorScheme.kt` 全量搜索只有 `expressiveLightColorScheme()`（:1172），没有深色对应物。待核验：是官方尚未提供，还是深色走 `darkColorScheme()` 即视为 expressive 默认；在官方补齐前，知识库不得写「expressive 深色主题」这类表述
 - [x] `spatial dialog` 等 XR 能力在 Compose 中的落地时间 —— **已落地**（2026-11-22）：`androidx.xr.compose.spatial.SpatialDialog` / `SpatialPanel` / `Orbiter` 已在 Jetpack XR Compose 1.0.0-rc01 中，官方有 Spatial dialogs 指南；XR 专用 M3 组件（`SpatialNavigationRail`、`SpatialBasicAlertDialog` 等）在 `androidx.xr.compose.material3`，仍 experimental，需 `@OptIn(ExperimentalMaterial3XrApi::class)`
 
 ### 2026-11-16 追加：Expressive 组件「跟进最新」而非「等 stable」

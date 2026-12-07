@@ -1,0 +1,318 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Search
+Search lets people enter a keyword or phrase to get relevant information
+Resources
+android
+flutter
++2
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+Search
+Variants
+Configurations
+Tokens & specs
+Anatomy
+Color
+States
+Measurements
+link
+Copy link
+Variants
+link
+Copy link
+pause
+When a person executes a search, results appear in a list below the search bar
+link
+Copy link
+Variant
+M3
+M3 Expressive
+Search
+Available
+Available
+link
+Copy link
+Configurations
+link
+Copy link
+Style
+link
+Copy link
+Search comes in two styles:
+Contained: Has an expressive look and feel. It uses a filled container to separate a search bar from a list of suggestions or results
+Divided ( baseline): Doesn’t have the latest visual style, motion, or flexibility
+link
+Copy link
+The contained style has a persistent, filled container, expressive motion, and rounded shape
+The divided (baseline) style uses a divider to separate the search bar from suggestions and results
+link
+Copy link
+Layout
+link
+Copy link
+Search suggestions and results appear in customizable lists, with two layout options: full-screen and docked. More on search layouts
+link
+Copy link
+Full-screen layout in the contained style
+Docked layout in the contained style
+link
+Copy link
+Full-screen layout in the divided style
+Docked layout in the divided style
+link
+Copy link
+Category
+Configuration
+M3
+M3 Expressive
+Style
+Contained
+--
+Available
+Divided
+Available
+Not recommended. Use contained.
+Layout
+Docked, full-screen
+Available
+Available
+link
+Copy link
+Tokens & specs
+Use the table's menu to select a token set. The search bar set only contains tokens for the unfocused search bar. The search view set contains all other tokens when interacting with search, including all styles and layouts. Learn more about design tokens
+link
+Copy link
+Search - View
+arrow_drop_down
+search
+visibility
+grid_view
+expand_all
+Token
+Light, Default, Android
+arrow_drop_down
+Search view container surface tint layer color
+warning
+#6750A4
+folder
+Color
+keyboard_arrow_down
+folder
+Layout and Text
+keyboard_arrow_down
+link
+Copy link
+Anatomy
+link
+Copy link
+Search includes a search bar and a container for suggestions and results. The container is empty by default. Use the list component to add content. In the divided (baseline) style, a divider separates the search bar and results.
+link
+Copy link
+Search bar container
+Leading icon
+Supporting text
+Trailing icon and avatar (optional)
+Input text
+Container for search suggestions or results
+link
+Copy link
+Examples
+With avatar
+With one trailing icon button
+With two trailing icon buttons
+With trailing icon button and avatar
+link
+Copy link
+Color
+link
+Copy link
+Color values are implemented through design tokens. For designers, this means working with color values that correspond with tokens. In implementation, a color value will be a token that references a value.
+link
+Copy link
+Full-screen layout
+link
+Copy link
+Full-screen search color roles used in light and dark themes:
+Surface container low
+On surface variant
+On surface variant
+Surface container high
+On surface variant
+On surface
+link
+Copy link
+Docked layout
+link
+Copy link
+Docked search color roles used in light and dark themes:
+Surface container high
+On surface variant
+On surface variant
+Surface container high
+On surface variant
+On surface
+link
+Copy link
+States
+link
+Copy link
+States are visual representations used to communicate the status of a component or an interactive element. In focused search, individual elements maintain their own interaction states. Learn more about interaction states
+link
+Copy link
+Search bar
+link
+Copy link
+Enabled
+Hovered
+Focused
+Pressed (ripple)
+link
+Copy link
+Search suggestions & results
+link
+Copy link
+Search includes a container for suggestions and results. The container is empty by default. Use the list component to add content.
+link
+Copy link
+Enabled
+Hovered
+Focused
+Pressed (ripple)
+link
+Copy link
+Measurements
+link
+Copy link
+Search bar
+link
+Copy link
+Unfocused search bar with leading and trailing icon measurements
+Unfocused search bar with avatar measurements
+link
+Copy link
+In M3 Expressive, the search bar expands when focused. The margins change from 24dp to 12dp.
+link
+Copy link
+Unfocused search bar margin measurements
+Focused search bar margin measurements
+link
+Copy link
+Element
+Attribute
+Value
+Container
+Width
+Min: 360dp, max: 720dp
+Height
+56dp
+Label alignment
+Start-aligned
+Leading padding
+Unfocused: 24dp, focused: 12dp
+Trailing padding
+Unfocused: 24dp, focused: 12dp
+Leading icon and label padding (from tap target)
+4dp
+Label and trailing icon padding (from tap target)
+4dp
+Avatar
+Size
+30dp
+link
+Copy link
+Focused search
+link
+Copy link
+Contained style
+link
+Copy link
+Full-screen search padding and size measurements for contained style
+Docked search padding and size measurements for contained style
+link
+Copy link
+Element
+Attribute
+Value
+Full-screen container
+Width
+Full width
+Height
+Full height
+Docked container
+Width
+Min: 360dp, max: 720dp
+Height
+Min: 240dp, max: 2/3 of screen height
+Search bar container
+Height
+56dp
+Label alignment
+Start-aligned
+Leading padding
+16dp
+Trailing padding
+16dp
+Leading icon and label padding (from tap target)
+4dp
+Leading icon and label padding (from tap target)
+4dp
+link
+Copy link
+Divided style
+link
+Copy link
+Full-screen search padding and size measurements for divided style
+Docked search padding and size measurements for divided style
+arrow_left_alt
+Previous
+Search: Overview
+Up next
+arrow_right_alt
+Search: Guidelines
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

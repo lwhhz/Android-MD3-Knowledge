@@ -1,0 +1,129 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Grids & spacing
+Grids and spacing organize content and actions for any layout
+Overview
+Grids
+Spacing
+Density
+On this page
+Grids & spacing
+Spacing to group content
+Spacing to direct attention
+Spacing as expression
+link
+Copy link
+Spacing helps group content, direct attention, and shape the personality of a product
+A denser layout can feel more serious and focused, while a more spacious layout can feel calm and open
+Material’s spacing system can adapt to breakpoints and density settings. More on the spacing system
+link
+Copy link
+Desktop layouts can use more generous spacing than mobile layouts
+link
+Copy link
+Spacing to group content
+link
+Copy link
+Grouping connects related elements that share context, such as an image and its caption. Use spacing to visually tie elements together and establish boundaries between unrelated items.
+Placing a caption under an image creates an implicit group
+link
+Copy link
+Explicit grouping uses visual boundaries like outlines, dividers, and shadows to group related elements in an enclosed area.
+It can also indicate that an item is interactive, such as:
+List items between dividers
+A card displaying an image and its caption
+Outlines define clear boundaries to explicitly group elements
+link
+Copy link
+Implicit grouping uses close proximity and open space (rather than lines and shadows) to group related items.
+For example, the items in a carousel are placed close together, with space around the composition to separate them from other content.
+Close spacing implicitly groups carousel images
+link
+Copy link
+Spacing to direct attention
+link
+Copy link
+Use rhythm, similarity, and other grouping principles to distinguish and highlight important elements.
+link
+Copy link
+Rhythm
+Consistent spacing between related elements or groups makes them easier to navigate with the eye.
+Cards should maintain consistent horizontal spacing to establish a strong rhythm when their height varies
+link
+Copy link
+Similarity
+Similar elements should have the same spacing and sizing in a layout to show they’re related.
+Leading elements like thumbnails, avatars, or icons should always be aligned.
+Thumbnails in a shopping basket should use identical sizes and styles to signal that each one represents a product, even if the original photos have different aspect ratios
+link
+Copy link
+Proximity
+Place components near each other to create cohesive groups. This helps people understand the relationships between information and actions.
+For example, buttons should be close to the content they’re affecting.
+Placing two buttons as a group near content implies they’ll both affect it in similar ways
+link
+Copy link
+Continuity
+Place related elements in a container, row, or column to establish a clear group or relationship.
+Use a row of chips to signal a single, unified control
+link
+Copy link
+Spacing as expression
+link
+Copy link
+Give the most important content, tasks, or actions visual prominence with generous spacing and the brightest surfaces.
+link
+Copy link
+Focal points
+Consistent placement of key actions and information helps build recognizable focal points across a product.
+Carousel images, categories, and titles should appear in a consistent location across pages
+link
+Copy link
+Negative space
+Allow negative space to give form and meaning to elements on screen. Framing important actions or content with generous spacing creates emphasis.
+Negative space gives shape and emphasis to the course header
+arrow_left_alt
+Previous
+Grids & spacing: Grids
+Up next
+arrow_right_alt
+Grids & spacing: Density
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

@@ -1,0 +1,149 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Layout overview
+Layout is the visual and strategic arrangement of elements on a screen
+Overview
+Parts of layout
+Adaptive design
+On this page
+Layout overview
+What’s adaptive design?
+Designing adaptive experiences
+Adaptive layouts
+link
+Copy link
+What’s adaptive design?
+link
+Copy link
+Adaptive design is a set of techniques to change an interface to fit different contexts. While responsive design scales a single layout to fit any screen, adaptive design customizes a product to optimize the experience on each device.
+Designing adaptive experiences goes beyond customizable properties like color, typography, and shape. The structure, individual components, and entire layouts can adapt based on:
+People: Individual preferences and settings
+Devices: Watch, phone, foldable, tablet, desktop, or XR device
+Usage: Screens dynamically change as a person resizes windows, changes orientation, or switches device
+link
+Copy link
+Designing adaptive experiences
+link
+Copy link
+Layouts must be versatile, designed to adapt fluidly across three primary experience types: mobile, desktop, and spatial. Start with mobile and make sure your product's layout and components can scale and adapt seamlessly all the way up to spatial environments.
+While each experience has different primary input methods, designs should be built with all inputs in mind—touch, pointer, and physical keyboard—since users may use your product in a desktop environment regardless of their device type.
+link
+Copy link
+Mobile
+Mobile experiences include phones, foldables, and tablets.
+On mobile, an app can be shown in several window modes:
+Full-screen: The app takes up the entire screen, the default for mobile
+Split-screen: Two or more apps share the screen simultaneously, common on tablets and foldables
+Bubbles: Floating windows that let people multitask without leaving their current context
+Mobile layouts default to a full-screen window
+link
+Copy link
+Desktop
+Desktop experiences use free-form windows that adapt across breakpoints.
+People can use split screens, floating windows, and free-form windows for multi-tasking.
+A tablet can convert to a desktop experience when a physical keyboard and mouse are connected. Similarly, Android mobile devices can transition into a desktop-like environment when connected to an external monitor.
+A desktop layout can adjust from three to two columns to fit a medium breakpoint
+link
+Copy link
+Spatial
+Extended reality (XR) experiences use multiple free-form windows within virtually limitless screens. Immersive modes, such as Android XR’s full space, allow components to be positioned freely in 3D space.
+More on XR design
+In an XR full space layout, a navigation rail can become an orbiter, and float to the side of the main pane
+link
+Copy link
+Adaptive layouts
+link
+Copy link
+The Material 3 adaptive system uses panes and breakpoints to organize content into adaptive layouts.
+Panes are the building blocks of layout; a pane is a single destination in the product. For example, in a messaging app, the list of messages is one pane, and and a specific conversation thread is another.
+link
+Copy link
+Panes are the primary segments of a layout, and can change based on context
+link
+Copy link
+As the pane or window resizes—or as someone navigates a product—panes may change size, enter and exit the screen, and reorganize themselves to make the experience more usable or easier to navigate. These patterns are called adaptive strategies. Material has three adaptive strategies that create a cohesive experience across breakpoints: show and hide, levitate, and reflow.
+link
+Copy link
+Co-planar: Panes are displayed side by side
+Floating: A pane is displayed above other panes or content, like a dialog
+Docked: A pane is displayed above other panes and one of its edges extends beyond one side of the screen, like a bottom sheet
+link
+Copy link
+In Compose, the Navigation 3 library allows multiple destinations to be shown on screen at the same time, and enables layouts to adapt seamlessly across window sizes and screens.
+link
+Copy link
+pause
+Navigation destinations remain consistent regardless of screen sizes with Navigation 3
+link
+Copy link
+Adapting components
+link
+Copy link
+Components can adapt in appearance, placement, and behavior based on factors like:
+Where components are placed in relation to their containers, content, and pane boundaries
+How components use space
+How components enable usage across different device and input types
+Most Material components respond using three main strategies: resizing, showing and hiding, and presentation changes.
+link
+Copy link
+Resizing
+Components should resize in response to their content and their placement in a layout.
+For example, buttons may scale along with their parent container, or hug their contents and maintain a left or right alignment.
+Buttons can hug their contents or span their containers based on context
+link
+Copy link
+Showing & hiding
+Components should show and hide information, or collapse and expand to selectively reveal content that best suits the space.
+For example, list items may reveal descriptions or other additional information as their parent container scales.
+List items can reveal more text on a tablet
+link
+Copy link
+Presentation changes
+Presentation changes include the orientation of elements and changes to specific properties, like color, type, and shape.
+Components can also change configurations. For example, when a window size increases, a FAB can change to an extended FAB, and navigation rails can be automatically expanded.
+The extended FAB can change to a standard FAB when the window is smaller
+arrow_left_alt
+Previous
+Overview: Parts of layout
+Up next
+arrow_right_alt
+Scaffold: Overview
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

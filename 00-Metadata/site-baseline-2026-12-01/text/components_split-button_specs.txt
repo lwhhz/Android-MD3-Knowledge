@@ -1,0 +1,224 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Split buttons
+Split buttons open a menu to give people more options related to an action
+Resources
+android
+android
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+Split buttons
+Variants
+Configurations
+Tokens & specs
+Anatomy
+Color
+States
+Measurements
+link
+Copy link
+Variants
+link
+Copy link
+link
+Copy link
+Variant
+M3
+M3 Expressive
+Split button
+--
+Available
+link
+Copy link
+Configurations
+link
+Copy link
+Color configurations: Elevated, filled, tonal, outlined
+Size configurations: XS, S, M, L, XL
+link
+Copy link
+Category
+Configuration
+M3
+M3 Expressive
+Size
+XS, S, M, L, XL
+--
+Available
+Color
+Elevated, filled, tonal, outlined
+--
+Available
+link
+Copy link
+Tokens & specs
+link
+Copy link
+Use the table's menu to select a token set. Split button token sets are organized by size. Learn about design tokens
+link
+Copy link
+search
+visibility
+grid_view
+Token
+Value
+link
+Copy link
+Anatomy
+link
+Copy link
+Leading button
+Icon
+Label text
+Trailing button
+link
+Copy link
+The leading button in split buttons can have an icon, label text, or both. The trailing button should always have a menu icon.
+Label + icon
+Label
+Icon
+link
+Copy link
+Color
+link
+Copy link
+Color values are implemented through design tokens. For designers, this means working with color values that correspond with tokens; in implementation, a color value will be a token that references a value.
+link
+Copy link
+Split buttons use the same color schemes as standard buttons. However, unlike toggle buttons, the split button color doesn’t change when selected—only a state layer is applied.
+Split buttons use the same colors and state layers as buttons, shown in the following token module. Go to buttons for more details.
+A: Unselected, B: Selected trailing icon
+Elevated
+Filled
+Tonal
+Outlined
+link
+Copy link
+Button - Color - Elevated
+arrow_drop_down
+search
+visibility
+grid_view
+expand_all
+Token
+Light, Default
+arrow_drop_down
+folder
+Enabled
+keyboard_arrow_down
+folder
+Disabled
+keyboard_arrow_down
+folder
+Hovered
+keyboard_arrow_down
+folder
+Focused
+keyboard_arrow_down
+folder
+Pressed
+keyboard_arrow_down
+link
+Copy link
+States
+States are visual representations used to communicate the status of a component or an interactive element.
+Split button states use the same colors and state layers as buttons and icon buttons. Go to those specs for details.
+link
+Copy link
+Leading button shape
+The inner corners change shape for hovered, focused, and pressed states.
+link
+Copy link
+Enabled
+Disabled
+Hovered
+Focused
+Pressed, pressed with focus
+link
+Copy link
+Trailing button shape
+The inner corners change shape for hovered, focused, and pressed states, and the icon becomes centered when selected.
+link
+Copy link
+Enabled
+Disabled
+Hovered
+Focused
+Pressed, pressed with focus
+Selected, selected with focus
+link
+Copy link
+Measurements
+link
+Copy link
+Text and icons are optically centered when the buttons are asymmetrical. They’re centered normally when symmetrical.
+link
+Copy link
+Menu icon offset when unselected:
+XS: -1dp from center
+S: -1dp from center
+M: -2dp from center
+L: -3dp from center
+XL: -6dp from center
+link
+Copy link
+The inner corner radius changes depending on button sizing. The space should always be 2dp.
+link
+Copy link
+Extra small 4dp
+Small 4dp
+Medium 4dp
+Large 8dp
+Extra large 12dp
+arrow_left_alt
+Previous
+Split button: Overview
+Up next
+arrow_right_alt
+Split button: Guidelines
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

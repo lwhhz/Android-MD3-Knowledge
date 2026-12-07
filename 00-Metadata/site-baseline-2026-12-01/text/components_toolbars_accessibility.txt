@@ -1,0 +1,114 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Toolbars
+Toolbars display frequently used actions relevant to the current page
+Resources
+android
+android
+android
++5
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+Toolbars
+Use cases
+Interaction & style
+Keyboard navigation
+link
+Copy link
+Use cases
+People should be able to the following with assistive technology:
+Navigate and activate any actions in the toolbar
+Select a destination from a menu
+Activate a back button
+Maintain access to toolbar controls when the content is scrolled or collapsed
+link
+Copy link
+Interaction & style
+The toolbar has no interactions by default. All interactions are with the elements placed inside.
+link
+Copy link
+Touch
+When tapping on an icon button in the toolbar, a touch ripple appears, indicating interaction feedback.
+pause
+Touch: Tap
+link
+Copy link
+Cursor
+When hovered, the hover state provides a visual cue to the user that the element is interactive.
+When clicked (in both active and inactive states), a ripple appears, showing the user feedback.
+pause
+Cursor: Hover, Click
+link
+Copy link
+Initial focus
+Focus lands on the first interactive element.
+Use Tab to navigate through all other actions.
+Use Tab to navigate through interactive elements
+Use Space or Enter to activate actions
+link
+Copy link
+Keyboard navigation
+Keys	Actions
+Tab or Arrows
+Navigate between interactive elements
+Space or Enter
+Activate the focused element
+link
+Copy link
+Labeling elements
+On web, the toolbar container should have the toolbar role.
+On mobile, it can be a generic container.
+All actions inside the toolbar should follow their respective accessibility guidelines.
+On web, use the toolbar role
+arrow_left_alt
+Previous
+Toolbars: Guidelines
+Up next
+arrow_right_alt
+Tooltips: Overview
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

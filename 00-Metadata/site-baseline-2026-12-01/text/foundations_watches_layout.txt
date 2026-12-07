@@ -1,0 +1,143 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Design for watches
+Watches have special design considerations and interaction patterns
+Overview
+Foundations
+Styles
+Layout
+On this page
+Design for watches
+Resources
+Layout principles
+Standard layouts
+link
+Copy link
+Resources
+link
+Copy link
+Type
+Resource
+Design
+Wear OS common design layouts
+Adaptive layout for Wear OS
+Figma Design Kit for Wear OS Apps
+Figma Design Kit for Wear OS Tiles
+Implementation
+Android Developers: Wear OS
+link
+Copy link
+Layout principles
+link
+Copy link
+Prioritize content
+Place the most important information at the top of the screen.
+Limit choices
+Reduce the number of actions to prevent decision fatigue. Focus on critical tasks to help people get things done within seconds.
+Simplify navigation
+Use a clear, shallow hierarchy so people don't get lost in complex menus. Aim to display content and navigation inline.
+link
+Copy link
+Standard layouts
+link
+Copy link
+For scrolling and non-scrolling apps:
+The time is shown on most app screens
+Edge-hugging buttons are used for round screens
+Show an indicator if more content is available on a scrolling apps
+Wear OS offers Figma Design Kits for standard layouts, with components, styles, and variables.
+Time text
+Page title
+Scroll indicator
+Action button
+link
+Copy link
+Non-scrolling layouts
+Non-scrolling layouts are for focused tasks or single-screen interactions where all content fits within the display, such as:
+Media players
+Pickers and switchers
+Fitness tracking screens
+Confirmation dialogs
+More on non-scrolling layouts for Wear OS
+Use non-scrolling layouts for focused tasks like a timer
+link
+Copy link
+Scrolling layouts
+Scrolling layouts can show content that exceeds the screen height, such as lists or dialogs. These might include:
+Message threads
+Contact lists
+Menu options
+More on scrolling layouts for Wear OS
+Lists use scrolling layouts to show additional options
+link
+Copy link
+Tiles
+Tiles (or widgets) are designed for glanceability. Use them to show timely updates or to help people perform frequent tasks quickly, such as checking progress towards a goal or viewing the weather.
+Tiles are accessible with a swipe from the watch face. They have a fixed screen height and don't scroll.
+More on tiles for Wear OS
+Use tiles for quick access to to a few key options
+link
+Copy link
+Notifications
+Notifications can be expanded to offer more interactions, such as replying to a message, opening a location on a map, or playing a song.
+Wear OS provides notification templates for instant messaging and calendar events.
+More on notifications for Wear OS
+Notifications should offer easy access to more interactions
+link
+Copy link
+Adaptive layout
+Adaptive design allows apps to adapt to different screen sizes and device contexts. On Wear OS, this means apps scale and reorganize to maximize the available space on both small and large round displays. The Material 3 Compose component library has built-in adaptive behavior.
+Design for small screens first: Start by designing for the smallest common screen size
+Use percentages: Define margins and padding using percentages rather than fixed pixel values. This prevents clipping and ensures content remains centered and proportional as the screen size increases.
+Add value on larger screens: Use the extra space on screens larger to show more content, such as additional buttons, text lines, or data visualizations
+Test all font sizes: Font scaling and accessibility settings such as bold text may cause changes in the size of UI elements
+More on adaptive layout for Wear OS
+Design for small screens first, starting with a 192dp size watch
+link
+Copy link
+Show more content on devices that are larger than 225dp
+arrow_left_alt
+Previous
+Watches: Styles
+Up next
+arrow_right_alt
+Design: Overview
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

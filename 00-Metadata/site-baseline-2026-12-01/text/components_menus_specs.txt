@@ -1,0 +1,361 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Menus
+Menus display a list of choices on a temporary surface
+Resources
+android
+flutter
++3
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+Menus
+Variants
+Configurations
+Tokens & specs
+Anatomy
+Color
+States
+Measurements
+Menu (baseline)
+link
+Copy link
+Variants
+link
+Copy link
+Vertical menus
+link
+Copy link
+Use vertical menus for a more expressive look and feel, including rounded corners, standard and vibrant color styles, more selection states, and submenu motion.
+link
+Copy link
+Vertical menu with gap
+Vertical menu with divider
+link
+Copy link
+Baseline variant
+link
+Copy link
+In M3 Expressive, baseline menu is still available to use, but doesn’t have the latest shapes, color styles, selection states, and motion. See baseline menu specs
+link
+Copy link
+A baseline menu has square corners, as compared to a vertical menu’s round corners and expressive styling
+link
+Copy link
+Variant
+M3
+M3 Expressive
+Vertical menus
+--
+Available
+Menu ( baseline)
+Available
+Available
+link
+Copy link
+Configurations
+link
+Copy link
+Vertical menus layout
+link
+Copy link
+Standard
+Grouped
+link
+Copy link
+Category
+Configuration
+M3
+M3 Expressive
+Color	Standard	Available	Available
+Vibrant	--	Available
+Layout	Standard	Available	Available
+Grouped	--	Available
+link
+Copy link
+Tokens & specs
+link
+Copy link
+Browse the component elements, attributes, tokens, and their values. Learn about design tokens
+link
+Copy link
+search
+visibility
+grid_view
+Token
+Value
+link
+Copy link
+Anatomy
+link
+Copy link
+Vertical menus
+link
+Copy link
+Menu item
+Leading icon (optional)
+Menu item text
+Trailing icon (optional)
+Badge (optional)
+Trailing text (optional)
+Container
+Supporting text (optional)
+Label text (optional)
+Gap (optional)
+Divider (optional)
+link
+Copy link
+Color
+link
+Copy link
+Color values are implemented through design tokens. For designers, this means working with color values that correspond with tokens. In implementation, a color value will be a token that references a value. Learn more about design tokens
+link
+Copy link
+Menus have two color mappings:
+Standard: Surface-based
+Vibrant: Tertiary-based
+These mappings provide options for lower or higher visual emphasis. Vibrant menus are more prominent so should be used sparingly.
+Standard color scheme
+Vibrant color scheme
+link
+Copy link
+Standard colors
+link
+Copy link
+Vertical menus color roles used for light and dark themes:
+On surface variant
+On surface
+On surface (state layer)
+Surface container low
+On surface variant
+On surface variant
+Tertiary container (selected)
+On tertiary container (selected)
+On surface variant
+On surface variant
+On tertiary container (selected)
+link
+Copy link
+Vibrant colors
+link
+Copy link
+Vertical menus color roles used for light and dark themes:
+On tertiary container
+On tertiary container
+On tertiary container (state layer)
+Tertiary container
+On tertiary container
+On tertiary container
+Tertiary (selected)
+On tertiary (selected)
+On tertiary container
+On tertiary container
+On tertiary (selected)
+link
+Copy link
+States
+States are visual representations used to communicate the status of a component or an interactive element. More on interaction states
+Shape morphing in vertical menus creates an expressive active state. As focus moves between submenus, the corner shape changes to highlight the active menu. More on menu focus
+link
+Copy link
+Enabled
+Disabled
+Hovered
+Focused
+Pressed
+Active (main menu reveals submenu)
+link
+Copy link
+Measurements
+link
+Copy link
+Vertical menu padding and size measurements
+link
+Copy link
+Menu (baseline)
+link
+Copy link
+The baseline menu variant is available and continues to work in existing products. However, M3 expressive vertical menus are recommended for new designs.
+link
+Copy link
+Baseline tokens & specs
+link
+Copy link
+Browse the component elements, attributes, tokens, and their values. Learn about design tokens
+link
+Copy link
+Menu (baseline)
+arrow_drop_down
+search
+visibility
+grid_view
+expand_all
+Token
+Light, Default
+arrow_drop_down
+folder
+Enabled
+keyboard_arrow_down
+folder
+Disabled
+keyboard_arrow_down
+folder
+Hover
+keyboard_arrow_down
+folder
+Focus
+keyboard_arrow_down
+folder
+Pressed
+keyboard_arrow_down
+folder
+Focus indicator
+keyboard_arrow_down
+link
+Copy link
+Anatomy
+link
+Copy link
+List item
+List item leading icon
+List item trailing icon
+Container
+List item trailing text
+Divider
+link
+Copy link
+Color
+link
+Copy link
+Baseline menu color roles used for light and dark themes:
+On surface variant
+On surface
+On surface - opacity: 0.08
+Surface container
+On surface variant
+On surface variant
+On surface variant
+Surface container highest
+Outline variant
+link
+Copy link
+States
+link
+Copy link
+Default menu items
+link
+Copy link
+Enabled
+Disabled
+Hovered
+Focused
+Pressed
+link
+Copy link
+Selected menu items
+link
+Copy link
+Enabled
+Disabled
+Hovered
+Focused
+Pressed
+link
+Copy link
+State specs are in the token module above
+link
+Copy link
+Measurements
+link
+Copy link
+Baseline menu padding and size measurements
+link
+Copy link
+Attribute
+Value
+Container width
+112dp min, 280dp max
+Corner radius
+4dp
+Vertical label text alignment
+Center-aligned
+Horizontal label text alignment
+Start-aligned
+Left/right padding
+12dp
+Left/right padding with-icon
+12dp
+List item height
+48dp
+Padding between elements within a list item
+12dp
+Divider top/bottom padding
+8dp
+Divider height
+1dp
+Divider width
+Dynamic
+Leading/trailing icon size
+24dp
+link
+Copy link
+Configurations
+link
+Copy link
+A baseline menu appears when a person interacts with a button, action, or other control.
+A few examples:
+Button
+Text field
+Icon button
+Selected text
+arrow_left_alt
+Previous
+Menus: Overview
+Up next
+arrow_right_alt
+Menus: Guidelines
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

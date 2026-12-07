@@ -1,0 +1,125 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Segmented buttons
+Segmented buttons help people select options, switch views, or sort elements
+Resources
+android
+flutter
+android
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+Segmented buttons
+Use cases
+link
+Copy link
+star
+Note:Segmented buttons are no longer recommended in the Material 3 expressive update. For those who have updated, use the connected button group instead, which has mostly the same functionality but with an updated visual design.
+link
+Copy link
+Use cases
+link
+Copy link
+Users should be able to:
+Navigate to and activate segmented buttons with assistive tech
+Understand what each segment selection will do
+link
+Copy link
+Interaction & style
+For keyboard navigation, Tab navigates to the button, and arrow keys navigate between the individual segments.
+For single-select segments, Space or Enter will select or unselect the focused segment.
+For multi-select segments, Space or Enter will:
+Select an unselected segment
+Select all of the segments
+Unselect a selected segment
+Use Tab to navigate through segments, and Space or Enter to select and unselect
+link
+Copy link
+Color contrast
+Segmented buttons are clusters of similar components, so the outline should have at least a 3:1 contrast ratio with the background or surface. This helps distinguish each button.
+Both a checkmark icon and a color change are used to distinguish selection. Make sure color isn’t the only way to show selection.
+check
+Do
+Use an outline with a surface contrast of at least 3:1
+close
+Don’t
+The segmented button shouldn't have a contrast outline less than 3:1
+link
+Copy link
+Initial focus
+Focus will start in the first segment. Depending on the direction of the language, it is either the most left or the most right segment.
+For single select and multi-select, the first segment will be focused regardless of selection state.
+Focus begins on the left for left-to-right languages and on the right for right-to-left languages
+link
+Copy link
+Keyboard navigation
+Keys
+Actions
+Tab
+Navigate between buttons
+Arrow keys
+Navigate inside the component
+Space or Enter
+Activate a focused button
+link
+Copy link
+Labeling elements
+The accessibility label for a segmented button comes from the visible label text on such as Relevance and Distance.
+If the segmented button displays icons without label text, the accessibility label describes the action that the button is expressing, such as Inexpensive for one currency symbol.
+The label for segmented button matches the text label
+link
+Copy link
+Single-select segmented buttons behave like radio buttons: only one option can be selected at a time. The label is Radiogroup.
+Multi-select buttons behave like checkboxes: more than one option can be selected. The label is Checkbox.
+The role for the multi-select segmented button is Checkbox
+arrow_left_alt
+Previous
+Segmented buttons: Guidelines
+Up next
+arrow_right_alt
+Split button: Overview
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

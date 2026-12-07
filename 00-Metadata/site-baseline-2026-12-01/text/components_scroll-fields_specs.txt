@@ -1,0 +1,155 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Scroll fields
+Scroll fields select different units of measurement
+Resources
+android
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+Scroll fields
+Tokens & specs
+Anatomy
+Color
+States
+Measurements
+High contrast
+link
+Copy link
+Tokens & specs
+link
+Copy link
+Select a component variant below to see its elements, attributes, tokens, and their values. Learn more about design tokens
+link
+Copy link
+Scroll field
+arrow_drop_down
+search
+visibility
+grid_view
+expand_all
+Token
+Light, Default, Default, Standard, Android
+arrow_drop_down
+folder
+Enabled
+keyboard_arrow_down
+folder
+Disabled
+keyboard_arrow_down
+folder
+Hovered
+keyboard_arrow_down
+folder
+Focused
+keyboard_arrow_down
+link
+Copy link
+Anatomy
+link
+Copy link
+Scroll field container
+Inactive number
+Active number
+Selected scroll field container
+Selected active number
+Cursor
+link
+Copy link
+Color
+link
+Copy link
+Color values are implemented through  design tokens. For design, this means working with color values that correspond with tokens. For implementation, a color value will be a token that references a value. Learn more about design tokens
+link
+Copy link
+Scroll field color roles used for light and dark themes:
+Surface container lowest
+Outline
+On surface
+Primary
+Primary
+Primary
+link
+Copy link
+States
+link
+Copy link
+Enabled (inactive)
+Hovered (inactive)
+Focused (inactive)
+Disabled (inactive)
+Enabled (active)
+Hovered (active)
+Focused (active)
+Disabled (active)
+link
+Copy link
+Measurements
+link
+Copy link
+Scroll fields hug the contents by default, down to a minimum width and height per size. In larger windows, the fields can fill the container instead, or have a custom fixed size.
+link
+Copy link
+Small (1-2 digits)
+Medium (3 digits)
+Large (4 digits)
+link
+Copy link
+High contrast
+link
+Copy link
+High contrast mode is an accessibility feature that aims to maximize legibility by using a limited color palette, like black and white. Learn more about high contrast
+link
+Copy link
+Scroll field in high-contrast mode
+arrow_left_alt
+Previous
+Scroll fields: Overview
+Up next
+arrow_right_alt
+Scroll fields: Guidelines
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

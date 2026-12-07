@@ -1,0 +1,86 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Design for desktop
+Create desktop experiences with adaptive layouts and multiple inputs
+Overview
+Layout
+Components
+Interaction
+On this page
+Design for desktop
+Adaptive desktop layouts
+link
+Copy link
+Adaptive desktop layouts
+link
+Copy link
+Desktop apps typically open at medium or large breakpoints and can expand to extra-large. The quality bar is higher because of the larger window sizes and people’s expectation for greater information density. Make sure the app makes good use of the expanded space.
+Use these guidelines to scale a mobile app to a desktop layout.
+link
+Copy link
+Use adaptive pane layouts
+Consider using multi-column or multi-pane layouts for medium, large, and extra-large breakpoints to show more content at once.
+If keeping a single pane on desktop, cap and center the content width to avoid looking like a stretched phone UI.
+More on pane layouts
+Cap and center content in single-pane layouts to avoid stretched views
+link
+Copy link
+Consider navigation & usability
+Start with Material canonical layouts to automatically adapt mobile layouts to fill the available space on desktop. These make app navigation simple and predictable:
+Feed: For long scrolling pages of content
+List-detail: For selecting and opening an item, like chat or email
+Supporting pane: For showing additional tools or supporting information
+More canonical layout examples
+Add columns or panes to support faster navigation and richer workflows
+link
+Copy link
+Adapt components
+Material components can adapt their layout across breakpoints to optimize space and support mouse and keyboard inputs.
+For example, at medium and larger breakpoints, changing the navigation bar to a navigation rail gives more vertical space to the content.
+More on adapting components for desktop
+A navigation bar on mobile should adapt to a navigation rail in larger windows
+arrow_left_alt
+Previous
+Desktop: Overview
+Up next
+arrow_right_alt
+Desktop: Components
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

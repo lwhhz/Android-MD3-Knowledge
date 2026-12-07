@@ -1,0 +1,150 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Split buttons
+Split buttons open a menu to give people more options related to an action
+Resources
+android
+android
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+Split buttons
+Usage
+Anatomy
+Behavior
+link
+Copy link
+Split buttons come in many sizes and colors
+link
+Copy link
+Usage
+link
+Copy link
+Split buttons are used to add a menu of actions alongside a main action. This reduces visual complexity by hiding extra options. Split buttons work well alone or alongside common buttons and icon buttons.
+Split buttons on their own can grab attention
+link
+Copy link
+Split buttons have five recommended sizes. These sizes match the sizes offered on buttons and icon buttons:
+Extra small
+Small (default)
+Medium
+Large
+Extra large
+Scale up the split button in large breakpoints, or to create more emphasis in smaller windows.
+Using large split buttons on small screens can add extra emphasis for hero moments
+link
+Copy link
+Split buttons can be used alongside other buttons and button groups.
+Split buttons work harmoniously with regular buttons
+link
+Copy link
+Split buttons can be of different sizes from other buttons on the page, especially since they take up more space.
+The most prominent controls can be larger while secondary controls in a split button can be smaller
+link
+Copy link
+The split button typically opens a menu, but can be customized to open other components like cards.
+check
+Do
+Open a menu from a split button
+close
+Don’t
+Avoid modifying the menu in unusual ways
+link
+Copy link
+Anatomy
+link
+Copy link
+Leading button
+Icon
+Label text
+Trailing button
+link
+Copy link
+The leading button should be brief, just one or two words, with an icon that best matches the action.
+The trailing button should always have the expand and collapse icon since it rotates when selected. Avoid modifying the icon.
+close
+Don’t
+Avoid using very long labels or changing the trailing icon
+link
+Copy link
+In right-to-left languages, the component layout is mirrored.
+Split buttons mirror the order of elements in right-to-left languages
+link
+Copy link
+Behavior
+link
+Copy link
+The split button uses the standard motion scheme (not the expressive motion scheme) when rotating the menu button.
+The menu button rotates inwards 180° when opened and closed.
+pause
+Selecting the menu button rotates the icon inwards and applies shape morph
+link
+Copy link
+Menu placement
+When using the split button with a menu, align the menu with the trailing button when possible.
+Align the menu with the trailing button
+link
+Copy link
+If there’s not enough room, align the menu to one of the sides of the button.
+If not possible, align the menu to the side of the leading or trailing button
+link
+Copy link
+Depending on breakpoint, scroll position, and other factors, the menu may need to appear elsewhere around the button. Always try to align it with one of the edges of the button.
+The menu should be 4dp from the split button.
+Top aligned to trailing button
+Bottom aligned to trailing button
+Top right-aligned
+Top left-aligned
+Bottom right-aligned
+Bottom left-aligned
+arrow_left_alt
+Previous
+Split button: Specs
+Up next
+arrow_right_alt
+Split button: Accessibility
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

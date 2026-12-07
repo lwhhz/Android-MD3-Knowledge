@@ -1,0 +1,162 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Loading indicator
+Loading indicators show the progress of a process for a short wait time
+Resources
+android
+android
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+Loading indicator
+Variants
+Configurations
+Tokens & specs
+Anatomy
+Color
+Measurements
+link
+Copy link
+Variants
+link
+Copy link
+Loading indicator
+link
+Copy link
+Variant
+M3
+M3 Expressive
+Loading indicator
+--
+Available
+link
+Copy link
+Configurations
+link
+Copy link
+Default
+Contained
+link
+Copy link
+Category
+Configuration
+M3
+M3 Expressive
+Containment
+Default
+--
+Available
+Contained
+--
+Available
+link
+Copy link
+Tokens & specs
+link
+Copy link
+Loading indicators have a single token set.
+link
+Copy link
+Loading indicator
+arrow_drop_down
+search
+visibility
+grid_view
+expand_all
+Token
+Light, Default
+arrow_drop_down
+folder
+Color
+keyboard_arrow_down
+folder
+Size
+keyboard_arrow_down
+folder
+Shape
+keyboard_arrow_down
+link
+Copy link
+Anatomy
+link
+Copy link
+Active indicator
+Container
+link
+Copy link
+Color
+link
+Copy link
+Default
+link
+Copy link
+Color values are implemented through design tokens. For designers, this means working with color values that correspond with tokens; in implementation, a color value will be a token that references a value.
+link
+Copy link
+Loading indicator color roles used for light and dark schemes:
+Primary
+link
+Copy link
+Contained
+link
+Copy link
+Contained loading indicator color roles used for light and dark schemes:
+On primary container
+Primary container
+link
+Copy link
+Measurements
+link
+Copy link
+To ensure sufficient margins, the size is 48dp while the shape container is 38dp
+arrow_left_alt
+Previous
+Loading indicator: Overview
+Up next
+arrow_right_alt
+Loading indicator: Guidelines
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

@@ -1,0 +1,78 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Shape
+The M3 shape system includes original shapes, a corner radius scale, and built-in shape morphing
+Overview & principles
+Corner radius scale
+Shape morph
+On this page
+Shape
+Using shape morph
+link
+Copy link
+The Material shape library supports easy transitioning, or morphing, between shapes. Shape morph is leveraged in the  standard button group and loading indicator components.
+link
+Copy link
+Using shape morph
+link
+Copy link
+Access to the Material shape library and the shape morph functionality are available through a platform-specific API.
+For Android, use the Shapes in Compose API
+Web is not currently available
+Shape morphing uses the expressive motion scheme by default. This can be switched to the standard motion scheme as needed.
+pause
+The Material shape library contains many types of shapes that can all morph seamlessly into each other
+link
+Copy link
+Material uses shape morphing in the standard button group and loading indicator components.
+pause
+The standard button group uses shape morph to show interaction
+link
+Copy link
+pause
+The loading indicator uses shape morph to show progress
+arrow_left_alt
+Previous
+Shape: Corner radius scale
+Up next
+arrow_right_alt
+Spacing: Overview
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

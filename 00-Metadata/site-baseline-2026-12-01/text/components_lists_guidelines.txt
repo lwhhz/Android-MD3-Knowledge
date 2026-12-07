@@ -1,0 +1,334 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Lists
+Lists are continuous, vertical indexes of text and images
+Resources
+android
+android
++4
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+Lists
+Usage
+Anatomy
+Adaptive design
+Behavior
+link
+Copy link
+Lists can include a range of layout combinations:
+Leading images, videos, icons, or avatars
+Trailing text, icons, or icon buttons
+link
+Copy link
+Usage
+link
+Copy link
+Lists are vertical groups of text, icons, images, and other elements, optimized for reading comprehension.
+List items can contain multiple actions at once, like selection, icon buttons, overflow menus, and more.
+A clear visual hierarchy makes lists easy to scan and read
+link
+Copy link
+Use lists for communicating or selecting discrete items, such as choosing from a set of colors.
+Lists are an organized way to add imagery and supporting elements to selection. In this color selection example, the list contains color swatches, color names, and a checkbox action.
+link
+Copy link
+A list should be easy to scan. Any element can be used to anchor and align list item content.
+Place supporting visuals and primary text in the same position in each list item.
+Don’t vary the position of elements within a list.
+Sample list
+Content placement in a row
+Supporting visuals are aligned for easy scanning
+Primary text is aligned for easy scanning
+link
+Copy link
+List items can adapt to different lengths of text:
+Label text only
+A list item can contain a single line of label text. If the text doesn’t fit on one line, it can wrap or be truncated.
+Label text with supporting text
+A list item can include supporting text below the label text. Both the label and supporting text can wrap or be truncated.
+Three examples of list item sizes:
+Label text only
+Label text with supporting text on one line
+Label text with supporting text that wraps to two lines
+link
+Copy link
+Anatomy
+link
+Copy link
+Container and label text are required. All other elements are optional:
+Container
+Label text
+Supporting text
+Trailing text
+Trailing icon
+Trailing selection control - checkbox, radio button, switch
+Leading avatar container
+Leading avatar text
+Leading icon
+Leading media - image or video
+link
+Copy link
+Container
+List containers hold all list items and their elements. List item size is determined by the tallest element within the list item. See layout measurements
+When a list item features an image, consider customizing the container color to use a content-based color scheme. This should be applied to either the enabled state or for an interaction.
+pause
+A list item can include a leading image and a vibrant color
+link
+Copy link
+Label & supporting text
+Keep label text brief.
+To ensure list items are scannable:
+Limit supporting text to one to three lines
+Truncate supporting text, depending on screen size
+See adaptive guidance
+Limit supporting text to one to three lines
+link
+Copy link
+Icons
+Leading icon
+A leading icon should provide a quick visual cue that relates to the item's label text, helping people scan the list.
+Trailing icon
+A trailing icon is often used to communicate status or indicate an action, like Show more.
+Leading icons should relate to the label text
+Trailing icons can communicate an action
+link
+Copy link
+Leading media
+List items can contain a leading avatar, image, or video. Anchor visuals to the leading edge of the list to improve scannability.
+Leading video thumbnails can open a video player or even play within the list.
+check
+Do
+Place supporting visuals, like thumbnails, at the leading edge of a row to improve scannability
+exclamation
+Caution
+Avoid placing visuals in the center of a row because it makes the list difficult to scan
+link
+Copy link
+Avatars
+List items can include images in circular or expressive shapes to represent a person or entity.
+Use square or rectangular images for other content, such as products or videos.
+Use an expressive, circular avatar to represent a person or entity
+link
+Copy link
+Primary & secondary actions
+Use spacing to draw attention to the most important aspect of the list item, usually the primary action area or key content.
+The primary action takes up more space:
+1. Primary action area
+2. Secondary action area
+Align content by importance:
+1. More distinguishing content
+2. Less distinguishing content
+link
+Copy link
+Trailing text
+Trailing text can provide additional meta-information about a list item, such as a price, count, or other details.
+Use trailing text for supplemental details, like a price, count, or date
+link
+Copy link
+Selection controls
+Selection controls display list item actions. Position controls at the leading or trailing end of a list item:
+Use  checkboxes to select multiple items
+Use  switches to toggle settings on or off
+Use radio buttons to select a single item
+List items with:
+Checkboxes
+Switches
+Radio buttons
+link
+Copy link
+Gaps & dividers
+Gaps or dividers can separate lists into items and groups:
+Use gaps for contained lists. Gaps leverage expressive shape and containment tactics.
+Limit dividers to uncontained or complex lists, only when a stronger visual separation is necessary.
+check
+Do
+Use segmented gaps and filled list items to define a list group
+exclamation
+Caution
+Limit the use of dividers to uncontained lists
+link
+Copy link
+Adaptive design
+link
+Copy link
+Line length
+In fluid layouts, avoid excessively long lines of text when expanding containers and text-heavy components. This often means changing margins and typography properties as the container scales.
+check
+Do
+Adjust margins to create a more comfortable line length for reading
+link
+Copy link
+Adapt the width of the list container based on a line’s length, or by switching to a multi-column layout.
+link
+Copy link
+check
+Do
+A multi-column layout can help break up content when needed
+link
+Copy link
+The ideal line length for text is typically between 40 to 60 characters, but large-screen devices can accommodate up to 120 characters per line. If a line of text is close to 120 characters in length, consider increasing the line height to improve readability .
+link
+Copy link
+close
+Don’t
+Don’t scale components without adjusting other affected areas of the screen, such as text length. This can result in line lengths that make reading difficult.
+link
+Copy link
+A list with a compact breakpoint can become part of a two-column layout at an expanded breakpoint, adjusting the amount of information shown in each list item.
+link
+Copy link
+pause
+Reduce the amount of information shown at compact breakpoints
+link
+Copy link
+Adapt list elements & layout
+Lists can change their layout to adapt to different breakpoints. This affects the size and placement of content.
+For example, a list at a compact breakpoint can adjust margins, spacing, or density to better fit an expanded window.
+pause
+On larger screens, lists can show more content, like supporting text and larger imagery
+link
+Copy link
+Swap components
+Lists are just a compact composition of images, text, and actions. Other components, like cards and carousels, use the same elements but take up more space.
+At larger breakpoints, consider swapping a list to a component with a similar purpose to take advantage of available space.
+pause
+Information displayed in list items on mobile can change to cards on tablet and desktop
+link
+Copy link
+Compact breakpoints
+Lists should extend edge-to-edge in compact windows. Selecting a list item should open a page with the details.
+pause
+On small screens, people can navigate between lists and full-screen detailed views
+link
+Copy link
+Medium & expanded breakpoints
+Medium and expanded breakpoints, such as tablet and desktop screens, can display primary and secondary content in the same view.
+For example, a list and the detailed information can appear side-by-side.
+On larger screens, a list-detail view can be more appropriate
+link
+Copy link
+At a larger breakpoint, a list may transform into a carousel.
+pause
+Lists can transform into carousels in expanded windows
+link
+Copy link
+Lists can also show more or less content as they scale up and down in size.
+For example, a list item can reveal more content when the component expands.
+pause
+List items reveal supporting text at expanded breakpoints
+link
+Copy link
+Behavior
+link
+Copy link
+List selection modes
+The selected state applies to the entire list item. For example, when an item with a checkbox is selected, both the list item and the checkbox show a selected state.
+link
+Copy link
+Single-select
+Lists can feature a single-selection component such as a radio button.
+Single-select list items:
+Don’t support multi-actions
+Can’t have secondary nested actions
+Shouldn’t use checkboxes
+Use radio buttons to allow a single selection in a list
+link
+Copy link
+Multi-select
+Multi-select lists allow for multiple list items to be toggled on.
+Multi-select list items:
+Pair well with checkboxes and switches
+Can’t have secondary nested actions
+Shouldn’t use radio buttons
+Use checkboxes or switches for multi-select lists
+link
+Copy link
+Single-action
+In a single-action list, the entire list item performs one action, such as navigating to a new page.
+Single-action list items:
+Can’t have secondary nested actions
+Can’t be toggled into a persistent selected state
+Use a single-action list for a primary action, like navigation
+link
+Copy link
+Multi-action
+Multi-action lists can support multiple nested actions within a list item.
+The primary action should take up the majority of the space in the leading and content positions.
+Place supplementary actions, like a bookmark or menu, in the trailing position.
+More on multi-action accessibility
+Place supplementary actions in the trailing position of a list item
+link
+Copy link
+Non-interactive
+Non-interactive lists can organize information in a scannable way. They don’t perform any actions and can’t be selected.
+Use non-interactive lists to make information easy to scan
+link
+Copy link
+List interactions
+link
+Copy link
+Expand & collapse
+List items containing other list items can expand and collapse in a folder-like manner, to reveal or hide content.
+Tapping a list item expands it vertically across the entire screen using a container transform transition pattern.
+pause
+To expand a list item, display a parent-child transition
+link
+Copy link
+Swipe
+On Android, list items can reveal buttons on swipe. Use a mix of button styles for visual interest and hierarchy.
+The primary action must be the final end-aligned option. A full swipe triggers this action, clearing the list item and all other actions off-screen.
+Swipeable list items should include alternative ways to access hidden actions, such as a more icon.
+More on swipe accessibility
+When a list item is swiped, it can be archived or reveal more actions
+arrow_left_alt
+Previous
+Lists: Specs
+Up next
+arrow_right_alt
+Lists: Accessibility
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

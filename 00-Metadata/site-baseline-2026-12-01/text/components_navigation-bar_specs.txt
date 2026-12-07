@@ -1,0 +1,283 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Navigation bar
+Navigation bars let people switch between UI views on smaller devices
+Resources
+android
+android
++3
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+Navigation bar
+Variants
+Configurations
+Tokens & specs
+Anatomy
+Color
+States
+Measurements
+Baseline navigation bar
+Measurements
+Configurations
+link
+Copy link
+Variants
+link
+Copy link
+Flexible navigation bar
+link
+Copy link
+Baseline variants
+link
+Copy link
+The baseline nav bar is no longer recommended, and should be replaced by the flexible nav bar, which is shorter and supports horizontal navigation items in medium windows. View baseline nav bar specs
+link
+Copy link
+Navigation bar (not recommended)
+link
+Copy link
+Variant
+M3
+M3 Expressive
+Flexible navigation bar
+--
+Available
+Navigation bar
+Available
+Not recommended.
+Use flexible navigation bar.
+link
+Copy link
+Configurations
+link
+Copy link
+In compact windows, navigation bars use vertical items. In medium windows, navigation bars should use horizontal items.
+link
+Copy link
+Vertical navigation items
+Horizontal navigation items
+link
+Copy link
+Category
+Configuration
+M3
+M3 Expressive
+Navigation item layout
+Vertical (default)
+Available
+Available
+Horizontal
+--
+Available
+link
+Copy link
+Tokens & specs
+link
+Copy link
+Use the table's menu to switch between token sets for the navigation bar and the nav items. Learn about design tokens
+link
+Copy link
+Nav bar - Common
+arrow_drop_down
+search
+visibility
+grid_view
+expand_all
+Token
+Light, Default
+arrow_drop_down
+folder
+Color
+keyboard_arrow_down
+folder
+Nav item
+keyboard_arrow_down
+folder
+Container
+keyboard_arrow_down
+link
+Copy link
+Anatomy
+link
+Copy link
+Container
+Icon
+Label text
+Active indicator
+Small badge (optional)
+Large badge (optional)
+Large badge label
+link
+Copy link
+Color
+Color values are implemented through design tokens. For designers, this means working with color values that correspond with tokens; in implementation, a color value will be a token that references a value. Learn more about design tokens
+link
+Copy link
+Navigation bar color roles used for light and dark schemes:
+Surface container
+On-secondary container
+Secondary
+Secondary container
+On-surface variant
+On-surface variant
+link
+Copy link
+For badge color roles, go to badge specs.
+link
+Copy link
+States
+States are visual representations used to communicate the status of a component or an interactive element.
+link
+Copy link
+Enabled
+Hovered (8% state layer)
+Focused (10% state layer)
+Pressed (10% state layer)
+link
+Copy link
+Measurements
+link
+Copy link
+The navigation bar stretches the full window width.
+link
+Copy link
+Navigation bar padding and size measurements
+link
+Copy link
+Vertical navigation items dynamically change width to equally fit the container. Horizontal navigation items have a fixed width, so extra space is added to the ends of the navigation bar instead.
+link
+Copy link
+Navigation bar width and margins for compact and medium windows.
+Vertical navigation item
+Margin from window edge
+Horizontal navigation item
+link
+Copy link
+link
+Copy link
+Baseline navigation bar
+link
+Copy link
+Container
+Icon
+Label text
+Active indicator
+Small badge
+Large badge
+Large badge label
+link
+Copy link
+Tokens & specs
+link
+Copy link
+These tokens are for the baseline navigation bar.
+link
+Copy link
+Navigation bar (baseline)
+arrow_drop_down
+search
+visibility
+grid_view
+expand_all
+Token
+Light, Default
+arrow_drop_down
+folder
+Enabled
+keyboard_arrow_down
+link
+Copy link
+Color
+Color values are implemented through design tokens. For designers, this means working with color values that correspond with tokens; in implementation, a color value will be a token that references a value. Learn more about design tokens
+link
+Copy link
+Navigation bar color roles used for light and dark schemes:
+Surface
+On secondary container
+On surface
+Secondary container
+On surface variant
+On surface variant
+link
+Copy link
+For badge color roles, go to badge specs.
+link
+Copy link
+States
+States are visual representations used to communicate the status of a component or an interactive element.
+link
+Copy link
+Navigation bar states:
+Enabled
+Hovered
+Focused
+Pressed
+link
+Copy link
+Measurements
+link
+Copy link
+Navigation bar padding and size measurements
+link
+Copy link
+Navigation bar target size and margins
+link
+Copy link
+Configurations
+link
+Copy link
+3 destinations
+4 destinations
+5 destinations
+arrow_left_alt
+Previous
+Navigation bar: Overview
+Up next
+arrow_right_alt
+Navigation bar: Guidelines
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

@@ -1,0 +1,214 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Floating action buttons (FABs)
+Floating action buttons (FABs) help people take primary actions
+Resources
+android
+android
++4
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+FABs
+Variants
+Configurations
+Tokens & specs
+Anatomy
+Color
+States
+Measurements
+Baseline tokens & specs
+link
+Copy link
+Variants
+link
+Copy link
+FAB
+Medium FAB
+Large FAB
+link
+Copy link
+Baseline variants
+The small FAB is still available, but no longer recommended. Jump to baseline specs
+link
+Copy link
+1. Small FAB
+link
+Copy link
+Variant
+M3
+M3 Expressive
+FAB
+Available
+Available
+Medium FAB
+--
+Available
+Large FAB
+Available
+Available
+Small FAB
+Available
+Not recommended.
+Use a larger size.
+link
+Copy link
+Configurations
+link
+Copy link
+In the expressive update, the primary, secondary, and tertiary set colors were renamed to primary container, secondary container, and tertiary container to match the actual color roles used. New primary, secondary, and tertiary color styles were created to match the corresponding color roles. View details in the color styles section
+link
+Copy link
+Category
+Configuration
+M3
+M3 Expressive
+Color
+Primary container, secondary container, tertiary container
+Available as primary, secondary, tertiary
+Available
+Primary. secondary, tertiary
+--
+Available
+link
+Copy link
+Tokens & specs
+Use the table's menu to select a token set. FAB tokens are organized by size and color. Learn more about design tokens
+link
+Copy link
+search
+visibility
+grid_view
+Token
+Value
+link
+Copy link
+Anatomy
+link
+Copy link
+1. Container
+2. Icon
+link
+Copy link
+Color
+Color values are implemented through design tokens. For design, this means working with color values that correspond with tokens. In implementation, a color value will be a token that references a value. Learn more about design tokens
+link
+Copy link
+Color styles
+FABs can use several combinations of color and on-color styles, such as primary and on-primary. The following color mappings provide the same legibility and functionality, so the color mapping you use depends on style alone.
+link
+Copy link
+Primary container & On primary container (default)
+Secondary container & On secondary container
+Tertiary container & On tertiary container
+Primary & On primary
+Secondary & On secondary
+Tertiary & On tertiary
+link
+Copy link
+Baseline color styles
+link
+Copy link
+Surface FAB color styles are still available, but no longer recommended.
+link
+Copy link
+Surface FABs
+link
+Copy link
+States
+States are visual representations used to communicate the status of a component or interactive element.
+When using a non-default color mapping for FABs, make sure the state layer color is the same as the icon color. For example, the state layer color for the primary color style should be md.sys.color.primary.
+link
+Copy link
+Enabled
+Hovered (8% state layer) - elevation 4
+Focused (10% state layer)
+Pressed (10% state layer)
+link
+Copy link
+Measurements
+link
+Copy link
+FAB
+link
+Copy link
+FAB size measurements
+FAB padding measurements
+link
+Copy link
+Medium FAB
+link
+Copy link
+Medium FAB size measurements
+Medium FAB padding measurements
+link
+Copy link
+Large FAB
+link
+Copy link
+Large FAB size measurements
+Large FAB padding measurements
+link
+Copy link
+Baseline tokens & specs
+link
+Copy link
+Use the table's menu to select a token set. This only includes tokens for small and surface FABs, which are both no longer recommended. It doesn't include other colors, or large or regular FABs, since those are still currently used.
+link
+Copy link
+search
+visibility
+grid_view
+Token
+Value
+arrow_left_alt
+Previous
+FABs: Overview
+Up next
+arrow_right_alt
+FABs: Guidelines
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

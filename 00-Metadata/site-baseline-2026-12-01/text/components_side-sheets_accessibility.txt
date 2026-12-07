@@ -1,0 +1,113 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Side sheets
+Side sheets show secondary content anchored to the side of the screen
+Resources
+android
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+Side sheets
+Use cases
+Interaction & style
+Initial focus
+Keyboard navigation
+Labeling
+link
+Copy link
+Use cases
+link
+Copy link
+People should be able to dismiss the side sheet using assistive technology.
+link
+Copy link
+Interaction & style
+link
+Copy link
+Material requires that a close affordance, such as a close icon button, is always present within a side sheet.
+check
+Do
+A close icon button makes the side sheet easy to dismiss
+close
+Don’t
+Without a close icon button, people can’t predict the opening and closing flow of side sheets, or know if the sheet is transient or permanent
+link
+Copy link
+Initial focus
+link
+Copy link
+Actions within a side sheet can be focused by tab order using a keyboard or switch control.
+Visible focus shown on the available actions within a side sheet:
+Headline
+Close
+Cancel
+Save
+link
+Copy link
+Keyboard navigation
+link
+Copy link
+Keys
+Actions
+Tab
+Focus lands on (non-disabled) icon button
+Space or Enter
+Activates the (non-disabled) icon button
+link
+Copy link
+Labeling
+link
+Copy link
+The accessibility role for a side sheet is Dialog.
+The role for side sheets is Dialog
+arrow_left_alt
+Previous
+Side sheets: Guidelines
+Up next
+arrow_right_alt
+Sliders: Overview
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

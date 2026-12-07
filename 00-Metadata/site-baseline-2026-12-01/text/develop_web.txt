@@ -1,0 +1,69 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Web
+Material Web is Google’s component library for building applications that work in any web framework.
+link
+Copy link
+Announcements
+Material Web Components are currently in maintenance mode. No updates are currently being made to this library. Material 3 Expressive is not implemented on Web.
+link
+Copy link
+Material Web 2.0
+Start using lightweight and accessible Material Components in any web framework
+Web roadmap
+Material Web is currently in maintenance mode; the roadmap lists what used to be planned and all past releases
+link
+Copy link
+Resources & documentation
+Guides, developer docs, tutorials, and more
+link
+Copy link
+Get started
+Install Material Web Components and start building
+Theming
+Use theming to apply color, typography, and other styles to your Material Web app
+link
+Copy link
+Material Web Components dev docs
+Build using Material’s made-in-house library. Documentation for all Material components and styles available in MWC.
+Angular Material dev docs
+Build using Material 3 in Angular. Note: Implementation may differ from Material Web Components and these guidelines.
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

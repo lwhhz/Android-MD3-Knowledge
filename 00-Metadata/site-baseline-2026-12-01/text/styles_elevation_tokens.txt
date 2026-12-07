@@ -1,0 +1,140 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Elevation
+Elevation is the distance between two surfaces on the z-axis
+Overview
+Applying elevation
+Tokens
+On this page
+Elevation
+Tokens
+Component elevation
+link
+Copy link
+Tokens
+link
+Copy link
+Elevation levels can be implemented with tokens. Surface tint color is deprecated. Use elevation level tokens (0–5) instead. Learn more about design tokens
+link
+Copy link
+Elevation
+arrow_drop_down
+search
+view_list
+Light, Default
+arrow_drop_down
+#6750A4
+Surface tint color
++5
++4
++3
++2
++1
+0
+link
+Copy link
+Component elevation
+link
+Copy link
+Most components have a default elevation. Component elevation is only used to determine where the component sits in relation to other components, including when hovered or focused (which usually raises elevation by one level). Elevation has no shadow or value of its own by default.
+link
+Copy link
+Resting level
+Component
+DP Height
+5
+(not assigned as resting level)
+12dp
+4
+(not assigned as resting level)
+8dp
+3
+Date pickers
+Dialogs (modal)
+Extended FAB
+FAB
+FAB menu (close button)
+Search
+Time pickers
+6dp
+2
+App bar (scrolled)
+Menu
+Navigation bar
+Rich tooltip
+Toolbar
+3dp
+1
+Banner
+Bottom sheet (modal)
+Button (elevated)
+Card (elevated)
+Chips (elevated)
+Navigation drawer (modal)
+Side sheet (modal)
+1dp
+0
+App bar (not scrolled)
+Buttons (filled, tonal, outlined)
+Button groups
+Cards (filled, outlined)
+Carousel
+Chips
+Dialog (full-screen)
+Extended FAB (in navigation rail)
+FAB (in navigation rail)
+FAB menu (list items)
+Icon buttons
+List
+Navigation rail
+Segmented button
+Side sheet (docked)
+Slider
+Split button
+Tabs
+0dp
+arrow_left_alt
+Previous
+Elevation: Applying elevation
+Up next
+arrow_right_alt
+Icons: Overview
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

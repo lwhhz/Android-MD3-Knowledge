@@ -1,0 +1,362 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Icon buttons
+Icon buttons help people take actions with a single tap
+Resources
+android
+android
++4
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+Icon buttons
+Variants
+Configurations
+Tokens & specs
+Anatomy
+Color
+States
+Shape morph
+Measurements
+Baseline tokens
+link
+Copy link
+Variants
+link
+Copy link
+Default icon button
+Toggle icon button
+link
+Copy link
+Variant
+M3
+M3 Expressive
+Default
+Available
+Available
+Toggle (selection)
+Available
+Available
+link
+Copy link
+Configurations
+link
+Copy link
+Five sizes
+Two shapes
+Four color styles
+Three widths
+link
+Copy link
+Category
+Options
+M3
+M3 Expressive
+Size
+Small (default)
+Available
+Available
+XS, M, L, XL
+--
+Available
+Shape
+Round (default)
+Available
+Available
+Square
+--
+Available
+Color
+Filled (default), tonal, outlined, standard
+Available
+Available
+Width
+Default
+Available
+Available
+Narrow, wide
+--
+Available
+link
+Copy link
+Tokens & specs
+Icon button token sets are organized by common tokens, color, and size. Select the token set from the table’s menu. Learn about design tokens
+link
+Copy link
+search
+visibility
+grid_view
+Token
+Value
+link
+Copy link
+Anatomy
+link
+Copy link
+Icon
+Container
+link
+Copy link
+Color
+link
+Copy link
+Color values are implemented through design tokens. For designers, this means working with color values that correspond with tokens; in implementation, a color value will be a token that references a value.
+There are four built-in color styles: filled, tonal, outlined, and standard. Default and toggle buttons use different color roles per style.
+link
+Copy link
+star
+Note:These color roles were chosen to create design coherence and familiarity. Other color roles can be used as long as the container and text have a 3:1 contrast ratio. For example, tertiary and on tertiary.
+link
+Copy link
+A: Filled, B: Tonal, C: Outlined, D: Standard
+Default
+Toggle, unselected
+Toggle, selected
+link
+Copy link
+1. Default
+2. Toggle, unselected
+3. Toggle, selected
+Filled container
+Filled icon
+Primary
+On primary
+Surface container
+On surface variant
+Primary
+On primary
+Tonal container
+Tonal icon
+Secondary container
+On secondary container
+Secondary container
+On secondary container
+Secondary
+On secondary
+Outlined container
+Outlined icon
+Outline variant (outline)
+On surface variant
+Outline variant (outline)
+On surface variant
+Inverse surface
+Inverse on surface
+Standard icon
+On surface variant
+On surface variant
+Primary
+link
+Copy link
+States
+link
+Copy link
+States are visual representations used to communicate the status of a component or interactive element. State layers slightly change button color. Disabled states have different base colors. View tokens for details
+link
+Copy link
+Filled button states
+Default
+link
+Copy link
+Enabled
+Disabled (10% state layer)
+Hovered (8% state layer)
+Focused (10% state layer)
+Pressed (10% state layer)
+link
+Copy link
+Toggle
+link
+Copy link
+A: Unselected. B: Selected
+Enabled
+Disabled (10% state layer)
+Hovered (8% state layer)
+Focused (10% state layer)
+Pressed (10% state layer)
+link
+Copy link
+Tonal button states
+Default
+link
+Copy link
+Enabled
+Disabled (10% state layer)
+Hovered (8% state layer)
+Focused (10% state layer)
+Pressed (10% state layer)
+link
+Copy link
+Toggle
+link
+Copy link
+A: Unselected. B: Selected
+Enabled
+Disabled (10% state layer)
+Hovered (8% state layer)
+Focused (10% state layer)
+Pressed (10% state layer)
+link
+Copy link
+Outlined button states
+Default
+link
+Copy link
+Enabled
+Disabled (10% state layer)
+Hovered (8% state layer)
+Focused (10% state layer)
+Pressed (10% state layer)
+link
+Copy link
+Toggle
+link
+Copy link
+A: Unselected. B: Selected
+Enabled
+Disabled (10% state layer)
+Hovered (8% state layer)
+Focused (10% state layer)
+Pressed (10% state layer)
+link
+Copy link
+Standard icon button states
+link
+Copy link
+The standard icon button’s container is invisible at rest, but visible when the state layer is applied.
+link
+Copy link
+Default
+link
+Copy link
+Enabled
+Disabled (10% state layer)
+Hovered (8% state layer)
+Focused (10% state layer)
+Pressed (10% state layer)
+link
+Copy link
+Toggle
+link
+Copy link
+A: Unselected. B: Selected
+Enabled
+Disabled (10% state layer)
+Hovered (8% state layer)
+Focused (10% state layer)
+Pressed (10% state layer)
+link
+Copy link
+Shape morph
+link
+Copy link
+Pressed state
+While pressed, icon buttons can morph to become more square.
+Both round and square icon buttons should have the same pressed shape radius.
+The corner radius value differs for each button size. See full icon button corner measurements
+A. Round, B. Square
+Enabled
+Hovered
+Pressed
+link
+Copy link
+When selected
+In addition to changing shape when pressed, toggle icon buttons also change the resting shape from round (unselected) to square (selected) by default.
+If the resting shape is square, the selected shape should be round.
+A. Round, B. Square
+Enabled
+Hovered
+Pressed
+Selected
+link
+Copy link
+Measurements
+link
+Copy link
+A. Extra small  B. Small  C. Medium  D. Large  E. Extra large
+Icon size
+Default width size
+Narrow width size
+Wide width size
+link
+Copy link
+Target sizes
+Extra small and small icon buttons must have a target size of 48x48dp or larger to be accessible.
+A. Extra small icon button size  B. Small icon button size
+Narrow width
+Default width
+Wide width
+link
+Copy link
+Button corner radius
+link
+Copy link
+link
+Copy link
+XS	S	M	L	XL
+A. Round button	Full	Full	Full	Full	Full
+B. Square button	12dp	12dp	16dp	28dp	28dp
+C. Pressed state	8dp	8dp	12dp	16dp	16dp
+link
+Copy link
+Baseline tokens
+link
+Copy link
+Use the table's menu to select a token set. Filled, tonal, and outlined icon button tokens are now deprecated in favor of the new token sets. All other tokens are still available in the module at the top of the page.
+link
+Copy link
+search
+visibility
+grid_view
+Token
+Value
+arrow_left_alt
+Previous
+Icon buttons: Overview
+Up next
+arrow_right_alt
+Icon buttons: Guidelines
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

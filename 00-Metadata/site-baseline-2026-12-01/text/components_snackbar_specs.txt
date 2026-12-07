@@ -1,0 +1,127 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Snackbar
+Snackbars show short updates about app processes at the bottom of the screen
+Resources
+android
+flutter
+android
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+Snackbar
+Tokens and specs
+Color
+Measurements
+Configurations
+link
+Copy link
+Container
+Icon (optional close affordance)
+Action (optional)
+Supporting text
+link
+Copy link
+Tokens and specs
+Browse the component elements, attributes, tokens, and their values. Learn more about design tokens
+link
+Copy link
+Snackbars
+arrow_drop_down
+search
+visibility
+grid_view
+expand_all
+Token
+Light, Default
+arrow_drop_down
+folder
+Enabled
+keyboard_arrow_down
+folder
+Hovered
+keyboard_arrow_down
+folder
+Focused
+keyboard_arrow_down
+folder
+Pressed (ripple)
+keyboard_arrow_down
+link
+Copy link
+Color
+Color values are implemented through design tokens. For design, this means working with color values that correspond with tokens. For implementation, a color value will be a token that references a value. Learn more about design tokens
+link
+Copy link
+Snackbar color roles used for light and dark schemes:
+Inverse surface
+Inverse on surface
+Inverse primary
+Inverse on surface
+link
+Copy link
+Measurements
+link
+Copy link
+Snackbar padding and size measurements
+link
+Copy link
+Configurations
+link
+Copy link
+Single line
+Single line with action
+Two lines
+Two lines with action
+Two lines with longer action
+arrow_left_alt
+Previous
+Snackbar: Overview
+Up next
+arrow_right_alt
+Snackbar: Guidelines
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

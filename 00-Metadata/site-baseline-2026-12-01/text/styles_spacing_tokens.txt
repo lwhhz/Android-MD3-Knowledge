@@ -1,0 +1,127 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Spacing
+Spacing is the distance around and between component and layout elements
+Overview
+Applying spacing
+Tokens
+On this page
+Spacing
+System spacing tokens
+Component spacing
+link
+Copy link
+star
+Note:The spacing system tokens are only used on Jetpack Compose.
+link
+Copy link
+System spacing tokens
+link
+Copy link
+Spacing
+arrow_drop_down
+search
+view_list
+0dp
+Space 0
+2dp
+Space 25
+4dp
+Space 50
+6dp
+Space 75
+8dp
+Space 100
+10dp
+Space 125
+12dp
+Space 150
+14dp
+Space 175
+16dp
+Space 200
+20dp
+Space 250
+24dp
+Space 300
+32dp
+Space 400
+36dp
+Space 450
+40dp
+Space 500
+48dp
+Space 600
+56dp
+Space 700
+64dp
+Space 800
+72dp
+Space 900
+link
+Copy link
+System spacing tokens are a linear range of spacing values recommended by Material. They’re intended to cover the majority of spacing needs within the design system. The base unit of measurement md.sys.measurement.space100 is 8dp. Learn more about design tokens
+link
+Copy link
+The main spacing units are multiples of 8dp
+link
+Copy link
+Nested units
+Values other than multiples of 8 are also used in layouts and Material components, like 2dp, 4dp, 6dp, and 10dp. Material only defines the most recommended nested units.
+Material only defines nested units that are actively used in common layouts or Material components
+link
+Copy link
+Component spacing
+link
+Copy link
+Most Material component spacing attributes will map to system spacing tokens. Spacing logic, like adaptive design or density, should be applied to the component attribute.
+Component attributes follow a new naming strategy:
+Going forward, all component spacing attributes will use padding, margin, and gap, and positional language: horizontal, vertical, leading, trailing, top, and bottom
+Example: “Medium button: leading padding”
+Past component spacing tokens use “space” to describe all padding, gaps, and margins, like leading-space, trailing-space, top-space, bottom-space, and between-space.
+Example: “Medium button: leading space”
+arrow_left_alt
+Previous
+Spacing: Applying spacing
+Up next
+arrow_right_alt
+Typography: Overview
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

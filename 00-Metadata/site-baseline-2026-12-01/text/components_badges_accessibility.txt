@@ -1,0 +1,105 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Badges
+Badges show notifications, counts, or status information on navigation items and icons
+Resources
+android
+flutter
+android
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+Badges
+Use cases
+Interaction & style
+Visual indicators
+Labeling elements
+link
+Copy link
+Use cases
+link
+Copy link
+People should be able to use assistive technology to:
+Understand the dynamic information conveyed in badges, such as counts or labels
+Address badge announcements by selecting corresponding navigation destinations
+link
+Copy link
+Interaction & style
+link
+Copy link
+Badges are most commonly used within other components, such as navigation bar, navigation rail, app bars, and tabs.
+When a badge is used to indicate an unread notification, the badge gets hidden once it's selected.
+pause
+link
+Copy link
+Visual indicators
+link
+Copy link
+Badges use a color intended to stand out against labels, icons, and navigation elements. Use the default color mapping to avoid color conflict issues.
+check
+Do
+Badges must use default color with at least 3:1 contrast
+close
+Don’t
+Avoid using custom color roles for the badge container and label text. If custom roles are necessary, make sure they have contrast of at least 3:1.
+link
+Copy link
+Labeling elements
+link
+Copy link
+The accessibility label for a badge item will be read after its navigation destination. Any numerical badges will have their number read, while non-counting badges will simply announce New notification.
+Numerical badges will have their number read
+link
+Copy link
+Non-counting badges will simply announce New notification
+arrow_left_alt
+Previous
+Badges: Guidelines
+Up next
+arrow_right_alt
+All buttons
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

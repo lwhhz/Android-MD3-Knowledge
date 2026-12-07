@@ -1,0 +1,52 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Jun 30, 2020
+Video: Craft a Dark Theme with Material Design
+Learn how to create a dark theme palette and apply it to surfaces, typography, and components
+Posted by
+Material Design
+In this tutorial, learn how to craft a dark theme to complement your app’s Material Design light theme. Learn how to create a dark theme palette and apply it consistently to surfaces, typography, and components. You’ll also learn how to enhance your app experience in the dark with custom color treatments and added touches to express your brand.
+Want to learn more? Check out the step-by-step dark theme Design Lab, and Material Design dark theme guidance.
+Up next
+Dark theme
+Designing a Material Theme: Color
+Welcome to the Material Blog—A Letter from the Editor
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

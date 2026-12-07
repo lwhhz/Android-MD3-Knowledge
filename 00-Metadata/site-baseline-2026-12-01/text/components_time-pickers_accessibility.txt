@@ -1,0 +1,207 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Time pickers
+Time pickers help people select and set a specific time
+Resources
+android
+flutter
++2
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+Time pickers
+Use cases
+Interaction & style
+Keyboard navigation
+Labeling elements
+Navigation
+link
+Copy link
+Use cases
+link
+Copy link
+People should be able to use assistive technology to:
+Select or enter hours, minutes, seconds, or milliseconds
+Choose between 12-hour or 24-hour clock format
+Enter time selection directly using input fields
+link
+Copy link
+Interaction & style
+link
+Copy link
+Material requires time pickers to allow direct time entry through text input in addition to the scroll and dial selector. This toggle is built into the component by default.
+Allowing text input makes it easier for those using keyboard inputs rather than touch screens.
+Text input is available for both dial and scroll time pickers
+link
+Copy link
+Targets
+Targets for a scroll field’s inactive values need to be at least 48dp high.
+The tap targets for the AM/PM button and input toggle need to be at least 48x48dp.
+Scroll fields, whether active or inactive, must be at least 48dp high
+link
+Copy link
+Targets for each dial item need to be at least 48x48dp.
+Dial targets should be a minimum of 48x48dp
+link
+Copy link
+Keyboard navigation
+link
+Copy link
+Keys
+Actions
+Tab
+Focus lands on (non-disabled) time slot, and moves to the next element
+Shift + Tab
+Focus moves to the previous element
+Arrow keys
+Focus moves between hours or minutes, once hour or minute field is selected.
+When AM/PM radio group is focused, selection moves between AM and PM.
+Up / down moves to previous / next option in scroll field.
+Space or Enter
+Activates the (non-disabled) time slot or button.
+Allows direct entry of numbers in input.
+Confirms hour and minute for dial, input, and scroll.
+link
+Copy link
+Labeling elements
+link
+Copy link
+The hour and minute fields have different roles depending on the type of time picker.
+link
+Copy link
+On dial time pickers, the fields are toggles, not directly editable text fields
+On input time pickers, the fields are text inputs
+On scroll time pickers, the fields are rotors
+link
+Copy link
+The AM/PM buttons use a radio group role, as only one can be selected at a time.
+The AM/PM buttons are radio group. Selecting one unselects the other.
+link
+Copy link
+Each hour on the dial input is listed out of 12 for a 12-hour dial. Minutes are listed out of 60. Examples:
+“Hour 7 of 12”
+“Hour 23”
+“Minute 24 of 60”
+The label on a dial time picker shows the hour out of 12, on a 12-hour dial
+link
+Copy link
+Element
+Accessibility label
+Role (Wiz and Jetpack Compose)
+Role (Android Views)
+Hour input
+Hour
+Text input
+Text input
+Hour scroll
+Hour
+Rotor (element)
+Rotor (element)
+Hour dial
+Hour
+Toggle (element)
+Toggle (element)
+Minute input
+Minute
+Text input
+Text input
+Minute dial
+Minute
+Rotor (element)
+Rotor (element)
+Minute toggle
+Minute
+Toggle (element)
+Toggle (element)
+AM/PM selection
+AM
+PM
+Radio group
+Radio group
+Picker toggle button
+Toggle input picker
+Toggle dial picker
+Toggle scroll picker
+Button
+Button
+Cancel button
+Cancel
+Button
+Button
+OK button
+OK
+Button
+Button
+Clock dial time selection
+12-hour: Hour {Value} of 12
+24-hour: Hour {Value}
+Minutes: Minute {Value} of 60
+Button
+Button
+link
+Copy link
+Navigation
+link
+Copy link
+Initial focus
+Initial focus lands on the hour field.
+The hour field is focused first
+link
+Copy link
+Dial navigation
+Tab to move through the hour, minute, and AM/PM options. Use arrow keys to toggle between AM and PM, and Enter to select.
+Enter on the hour or minute field will allow selection of specific numbers. Once focus moves to the dial, it begins on minute 0 or hour 12. Right or Down will move through hours or minutes clockwise. Left or Up will move counter-clockwise.
+Selecting Enter will confirm hour or minute.
+pause
+Right or Down moves the dial clockwise. Left or Up moves the dial counter-clockwise.
+arrow_left_alt
+Previous
+Time pickers: Guidelines
+Up next
+arrow_right_alt
+Dialogs: Overview
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

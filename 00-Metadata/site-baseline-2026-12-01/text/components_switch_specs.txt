@@ -1,0 +1,203 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Switch
+Switches toggle the selection of an item on and off
+Resources
+android
+flutter
++2
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+Switch
+Tokens & specs
+Color
+States
+Measurements
+Configurations
+link
+Copy link
+Track
+Handle (formerly "thumb")
+Icon
+link
+Copy link
+Tokens & specs
+link
+Copy link
+Browse the component elements, attributes, tokens, and their values. Learn more about design tokens
+link
+Copy link
+Switch
+arrow_drop_down
+search
+visibility
+grid_view
+expand_all
+Token
+Light, Default
+arrow_drop_down
+folder
+Enabled
+keyboard_arrow_down
+folder
+Disabled
+keyboard_arrow_down
+folder
+Hovered
+keyboard_arrow_down
+folder
+Focused
+keyboard_arrow_down
+folder
+Pressed (ripple)
+keyboard_arrow_down
+link
+Copy link
+Color
+Color values are implemented through design tokens. For design, this means working with color values that correspond with tokens. For implementation, a color value will be a token that references a value. Learn more about design tokens
+link
+Copy link
+Switch color roles used for light and dark themes:
+Surface container highest
+Outline
+Outline
+Primary
+On primary
+On primary container
+link
+Copy link
+Adjacent text label color
+Use the color role on surface for adjacent text labels. This remains the same even if interacting with the label or component.
+The text label uses on surface. Supporting text may use on surface variant.
+link
+Copy link
+States
+States are visual representations used to communicate the status of a component or interactive element. Learn more about interaction states
+link
+Copy link
+Enabled
+Hovered
+Focused
+Pressed
+Disabled
+link
+Copy link
+State specs are in the token module above
+link
+Copy link
+Measurements
+link
+Copy link
+Switches without icons
+Pressed switches without icons
+link
+Copy link
+Switches with icons
+Pressed switches with icons
+link
+Copy link
+Element
+Attribute
+Value
+Track
+Height
+32dp
+Width
+52dp
+Outline width
+2dp
+Shape
+md.sys.shape.corner.full
+Handle
+Height (unselected)
+16dp
+Height - with icon
+24dp
+Height (selected)
+24dp
+Height (pressed)
+28dp
+Width (unselected)
+16dp
+Width - with icon
+24dp
+Width (selected)
+24dp
+Width (pressed)
+28dp
+Shape
+md.sys.shape.corner.full
+State layer
+Size
+40dp
+Shape
+md.sys.shape.corner.full
+Target
+Size
+48dp
+Icon
+Size (selected)
+16dp
+Icon
+Size (unselected)
+16dp
+link
+Copy link
+Configurations
+link
+Copy link
+Without icons
+Icon on selected switch
+Icon on selected and unselected switch
+arrow_left_alt
+Previous
+Switch: Overview
+Up next
+arrow_right_alt
+Switch: Guidelines
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

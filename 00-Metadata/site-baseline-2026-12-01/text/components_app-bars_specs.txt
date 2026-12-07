@@ -1,0 +1,361 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+App bars
+App bars are placed at the top of the screen to help people navigate through a product.
+Resources
+android
+android
++3
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+App bars
+Variants
+Configurations
+Tokens & specs
+Anatomy
+Color
+Measurements
+Baseline app bars
+link
+Copy link
+Variants
+link
+Copy link
+Search app bar
+Small
+Medium flexible
+Large flexible
+link
+Copy link
+Baseline variants
+The baseline M3 medium and large app bars are no longer recommended in M3 Expressive, and should be replaced with medium flexible and large flexible app bars, which are similar visually, but have multi-line support, a shorter height, and can contain a wide variety of elements, like images. Jump to baseline app bar specs
+link
+Copy link
+Baseline variants
+Medium
+Large
+link
+Copy link
+Variant
+M3
+M3 Expressive
+Search app bar
+--
+Available
+Small
+Available
+Available
+Center-aligned
+Available
+Merged into small.
+Use centered-text configuration.
+Medium (baseline)
+Available
+Not recommended.
+Use medium flexible
+Medium flexible
+--
+Available
+Large (baseline)
+Available
+Not recommended.
+Use large flexible
+Large flexible
+--
+Available
+link
+Copy link
+Configurations
+link
+Copy link
+Text alignment
+link
+Copy link
+Text labels, including supporting text, can be aligned to the leading edge or centered
+link
+Copy link
+Category
+Configuration
+M3
+M3 Expressive
+Text alignment
+Leading edge (default)
+Available
+Available
+Centered
+--
+Available
+link
+Copy link
+Tokens & specs
+Select a token set to view in the table's menu. App bar token sets are organized into a common token set, and size-specific tokens. Learn about design tokens
+link
+Copy link
+search
+visibility
+grid_view
+Token
+Value
+link
+Copy link
+Search component tokens & specs
+The default search component tokens are used in the search app bar.
+link
+Copy link
+Search - View
+arrow_drop_down
+search
+visibility
+grid_view
+expand_all
+Token
+Light, Default
+arrow_drop_down
+Search view container surface tint layer color
+warning
+#6750A4
+folder
+Color
+keyboard_arrow_down
+folder
+Layout and Text
+keyboard_arrow_down
+link
+Copy link
+Anatomy
+link
+Copy link
+Container
+Leading button
+Trailing elements
+Headline
+Subtitle
+link
+Copy link
+App bars can be customized to include:
+An image or logo
+A subtitle
+A filled icon button
+Avoid customizing the size of the heading and subtitle, or adding too many actions.
+The app bar can have different layouts depending on which elements are shown
+link
+Copy link
+Search
+link
+Copy link
+The search app bar can include trailing actions inside and outside the search bar. When the search bar is selected, it should open the search view component.
+link
+Copy link
+Container
+Leading icon button
+Hinted search text
+Trailing icon or avatar
+Search container
+link
+Copy link
+A leading element and a trailing element outside search
+A leading element, a trailing element inside search, and a trailing element outside search
+A leading element and two trailing elements outside search
+link
+Copy link
+Image
+An image can be placed in the app bar. In small app bars, this can replace the label text.
+link
+Copy link
+Images can be added to app bars and can replace label text on small app bars
+link
+Copy link
+Filled trailing icon button
+The app bar's trailing icon buttons can be replaced with a single, primary, or tonal filled icon button in default or wide sizes.
+link
+Copy link
+The trailing icons can be configured to be a single filled icon button
+link
+Copy link
+Subtitle
+link
+Copy link
+The medium flexible and large flexible app bars hug the text contents, so they are taller when a subtitle is visible
+Small
+Small with subtitle
+Medium flexible
+Medium flexible with subtitle
+Large flexible
+Large flexible with subtitle
+link
+Copy link
+Color
+Color values are implemented through design tokens. For design, this means working with color values that correspond with tokens. For implementation, a color value will be a token that references a value. Learn more about design tokens
+All app bars share the same color roles. On scroll, the container changes color to surface container.
+link
+Copy link
+App bar color roles used for light and dark themes:
+Surface
+On surface
+On surface variant
+On surface
+On surface variant
+Surface container (on scroll)
+link
+Copy link
+Search app bar color roles used for light and dark themes:
+Surface
+On surface variant
+On surface variant
+On surface variant
+Surface container
+Surface container
+Surface container highest
+link
+Copy link
+Scroll states
+link
+Copy link
+The app bar changes color when flat or on scroll. The search bar can also change color on scroll.
+Flat
+On scroll
+link
+Copy link
+Measurements
+link
+Copy link
+Search app bar
+link
+Copy link
+Search app bar padding and size measurements
+link
+Copy link
+Small app bar
+link
+Copy link
+Small app bar padding and size measurements
+link
+Copy link
+Medium flexible app bar
+link
+Copy link
+Medium flexible app bar padding and size measurements
+link
+Copy link
+Large flexible app bar
+link
+Copy link
+Large flexible app bar padding and size measurements
+link
+Copy link
+Baseline app bars
+link
+Copy link
+The medium and large app bars are no longer recommended in M3 Expressive. Use the medium flexible and large flexible app bars in their place.
+link
+Copy link
+Medium and large app bars have the same elements:
+Container
+Leading button
+Trailing icons
+Headline
+link
+Copy link
+Tokens & specs
+link
+Copy link
+Select a token set to view in the table's menu. Baseline app bar token sets are organized into medium, large, and older baseline token sets. Learn about design tokens
+link
+Copy link
+App bar - Size - Medium (baseline)
+arrow_drop_down
+search
+visibility
+grid_view
+Token
+Value
+App bar medium container height
+112dp
+App bar medium title font
+Aa
+App bar medium icon button size
+warning
+24dp
+App bar medium subtitle font
+warning
+Aa
+link
+Copy link
+Color
+link
+Copy link
+Color values are implemented through design tokens. For designers, this means working with color values that correspond with tokens. In implementation, a color value will be a token that references a value. Learn more about design tokens
+link
+Copy link
+Medium top app bar color roles used for light and dark schemes:
+Surface
+On surface
+On surface
+On surface variant
+link
+Copy link
+Measurements
+link
+Copy link
+Medium app bar
+link
+Copy link
+Medium app bar padding and size measurements
+link
+Copy link
+Large app bar
+link
+Copy link
+Large app bar padding and size measurements
+arrow_left_alt
+Previous
+App bars: Overview
+Up next
+arrow_right_alt
+App bars: Guidelines
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

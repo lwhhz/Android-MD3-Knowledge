@@ -1,0 +1,144 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Divider
+Dividers are thin lines that group content in lists or other containers
+Resources
+android
+flutter
++2
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+Divider
+Usage
+Anatomy
+Full-width dividers
+Inset dividers
+Vertical divider
+link
+Copy link
+Full-width dividers
+link
+Copy link
+Usage
+link
+Copy link
+Dividers are one way to visually group components and create hierarchy. They can also be used to imply nested parent/child relationships.
+The divider can be used in two ways:
+Full width
+Inset
+Full-width divider
+Inset divider
+link
+Copy link
+Anatomy
+link
+Copy link
+A divider is a simple line.
+link
+Copy link
+Divider
+link
+Copy link
+Full-width dividers
+link
+Copy link
+Use full-width dividers to separate larger sections of unrelated content. They can be used directly on a surface or inside other components like cards or lists.
+Full-width dividers can also separate interactive areas from non-interactive areas.
+They are used to group visual elements together, and indicate when elements are related to each other from an interaction perspective.
+Full-width dividers to indicate separation of content
+link
+Copy link
+check
+Do
+Use full-width divider lines to separate interactive and non-interactive areas of a container such as a card
+exclamation
+Caution
+Use full-width dividers sparingly. Too many divider lines will make an interface look cluttered.
+link
+Copy link
+Inset dividers
+link
+Copy link
+Use inset dividers to separate related content within a section.
+Inset dividers are equally indented from both sides of the screen by default.
+Inset dividers separate related content, such as emails in a list. They should be used with anchoring elements such as icons or avatars, and align with the leading edge of the screen.
+link
+Copy link
+Inset dividers in a list of related items
+Inset dividers can be placed in the middle of a layout to separate elements such as body text from selection chips
+link
+Copy link
+Using dividers both ways on the same screen
+If dividers are used both ways in a UI, they must reinforce the hierarchy of information within different sections.
+To separate a different kind of content, use a full-width divider
+To separate nested content items, use inset dividers
+check
+Do
+Use a combination of inset and full-width dividers to reflect the hierarchy of information
+link
+Copy link
+List items with repetitive formats may not require an inset divider, in which using only the margin between items is acceptable.
+check
+Do
+Content may not require a divider line
+link
+Copy link
+Vertical divider
+link
+Copy link
+A vertical divider can be used to arrange content on a larger screen, such as separating paragraph text from video or imagery media.
+link
+Copy link
+Vertical divider in a large screen context
+arrow_left_alt
+Previous
+Divider: Specs
+Up next
+arrow_right_alt
+Divider: Accessibility
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

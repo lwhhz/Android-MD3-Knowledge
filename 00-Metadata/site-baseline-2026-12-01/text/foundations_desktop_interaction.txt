@@ -1,0 +1,152 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Design for desktop
+Create desktop experiences with adaptive layouts and multiple inputs
+Overview
+Layout
+Components
+Interaction
+On this page
+Design for desktop
+Support desktop interactions & inputs
+Drag & drop
+Zooming & panning
+Secondary actions
+Making multiple selections
+Refreshing
+link
+Copy link
+Support desktop interactions & inputs
+People navigate desktop apps using touch, pointer devices, and physical keyboards. To make sure interactions like drag and drop, zoom, and refresh work across inputs:
+Provide single-click controls
+Support keyboard shortcuts
+Show clear hover and focus states
+link
+Copy link
+Drag & drop
+Drag and drop allows people to quickly move or copy files, text, cards, list items, or input chips.
+link
+Copy link
+Provide clear visual feedback
+Use Material states to give clear feedback throughout a drag-and-drop interaction:
+When dragging starts, apply the dragged state and elevation to create depth and focus
+Make the dragged item translucent so drop targets are visible beneath it
+Highlight valid drop targets with a border or insertion point when an item hovers above them
+All drag-and-drop actions should include a single-click alternative, like a + icon button that opens a menu to upload an image without dragging.
+Represent dragged items with translucent images to keep drop targets visible
+link
+Copy link
+Show clear error states
+Display a prohibitive cursor symbol when hovering over invalid drop targets.
+If an item is dropped where the action can't be completed, it should return to its original location or visually dissolve.
+Display a prohibitive cursor symbol over invalid drop targets
+link
+Copy link
+Make pointer dragging instant
+Pointer dragging should be instantaneous, unlike touch interactions that often require a long press.
+pause
+Pointer drag interactions should be performed instantly
+link
+Copy link
+Zooming & panning
+Support zooming and panning across pointer, keyboard, and touch inputs so people can efficiently navigate large-scale content.
+link
+Copy link
+Provide multiple ways to zoom
+On desktop, people should be able to zoom with keyboard shortcuts, scroll actions, and touch gestures:
+Zoom-first content: Scroll to zoom in and out on a map
+Pan-first content: Hold Control or Cmd while scrolling a canvas
+Single-pointer control: Include dedicated + and - icon buttons
+Touchpads: Support a two-finger pinch-to-zoom gesture
+Include dedicated + and - buttons as an accessible single-pointer zoom alternative
+link
+Copy link
+Adapt panning interactions
+For zoom-first content, people should be able to pan by clicking and dragging with a mouse or touchpad once zoomed in.
+For pan-first content, people should be able to pan by:
+Scrolling vertically, or holding Shift and scrolling horizontally
+Swiping with two fingers on a touchpad
+pause
+People should be able to swipe, scroll, or click and drag to pan zoomed-in content
+link
+Copy link
+Secondary actions
+To save screen space and reduce visual complexity on desktop, consider hiding secondary actions and revealing them only when necessary.
+link
+Copy link
+Use context menus
+A context menu helps people maintain focus in the main window during element-specific tasks, like copy and paste.
+Context menus should open with a secondary click, a long press, or an overflow icon button.
+Context menus open with a secondary click, a long press, or an overflow icon
+link
+Copy link
+Reveal actions on hover
+Secondary actions can also appear when a cursor or stylus hovers over an area.
+Don’t use hover as the only way to access these actions.
+Secondary actions can appear on hover
+link
+Copy link
+Making multiple selections
+Multi-select helps people complete bulk actions.
+link
+Copy link
+On desktop, people can use the following pointer and keyboard interactions to select multiple items:
+Select one-by-one: Control + click. or Cmd + click (Mac)
+Select a range: Shift + click
+Select a group: Click + drag
+Select all: Control + A, or Cmd + A (Mac)
+People can select multiple items using Shift + click
+link
+Copy link
+Refreshing
+When designing a refresh action, make sure to consider all input types.
+link
+Copy link
+On desktop, people can refresh a page by pressing Control + R, or Cmd + R on Mac.
+Include a dedicated button so people using non-touch pointer devices or assistive technologies can refresh content with a single click.
+Include a dedicated button for people to refresh content
+arrow_left_alt
+Previous
+Desktop: Components
+Up next
+arrow_right_alt
+Watches: Overview
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

@@ -1,0 +1,135 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Checkbox
+Checkboxes let users select one or more items from a list, or turn an item on or off
+Resources
+android
+flutter
++2
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+Checkbox
+Usage
+Anatomy
+Responsive layout
+Behavior
+link
+Copy link
+Checkboxes in a list of items
+link
+Copy link
+Usage
+link
+Copy link
+Use checkboxes to:
+Select one or more options from a list
+Present a list containing sub-selections
+Turn an item on or off in a desktop environment
+Visually group similar options together
+Checkboxes select multiple, related options
+link
+Copy link
+Checkboxes should be used instead of switches if multiple, related options can be selected from a list. Checkboxes visually group similar items effectively and take up less space than switches.
+check
+Do
+Checkboxes let users select one or more options from a list. A parent checkbox allows for easy selection or deselection of all items.
+close
+Don’t
+If a list consists of multiple options, don't use switches. Instead, use checkboxes. Checkboxes imply the items are related, and take up less visual space.
+link
+Copy link
+Alternate selection controls
+Checkboxes, radio buttons, and switches are the three main selection controls. They all help people make choices, like selecting options or switching settings on or off.
+Use checkboxes to select multiple related options in a list.
+Use radio buttons to select a single option in a list.
+Use switches to select standalone or more verbose options in a list, like settings.
+Radio buttons
+Switches
+link
+Copy link
+Anatomy
+link
+Copy link
+1. Container
+2. Icon
+link
+Copy link
+Responsive layout
+link
+Copy link
+In expanded breakpoints, placing checkboxes within a contained region such as a side sheet can help group related controls and available actions.
+A side sheet can group related controls on larger screens
+link
+Copy link
+Behavior
+link
+Copy link
+Multiple checkboxes in a list can be selected.
+pause
+Selecting multiple items in a list using checkboxes
+link
+Copy link
+Checkboxes can have a parent-child relationship with other checkboxes.
+When the parent checkbox is checked, all child checkboxes are checked
+If a parent checkbox is unchecked, all child checkboxes are unchecked
+If some, but not all, child checkboxes are checked, the parent checkbox becomes an indeterminate checkbox. Checking an indeterminate checkbox checks all child items.
+pause
+Use a parent checkbox to make it more efficient to select many items
+link
+Copy link
+When selected, a checkbox clearly and instantly communicates its selected state.
+If used to turn something on or off, the action should be immediately executed.
+pause
+Turning an item on or off using a checkbox
+arrow_left_alt
+Previous
+Checkbox: Specs
+Up next
+arrow_right_alt
+Checkbox: Accessibility
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

@@ -1,0 +1,110 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Canonical layout examples
+Canonical layout examples are designs for common screen layouts across all breakpoints
+Overview
+Feed
+List-detail
+Supporting pane
+On this page
+Canonical layout examples
+Usage
+Dividing space
+Across breakpoints
+link
+Copy link
+A feed layout uses a grid composition to enable quick content browsing and discovery. Key use cases include news, photos, and social media.
+link
+Copy link
+Feed layouts help people quickly browse and discover content
+link
+Copy link
+Usage
+link
+Copy link
+Use a feed layout to show different pieces of content through cards and lists.
+Feeds support displays of almost any size as grids can adapt from single to multi-column.
+Feed layouts can adapt the number of columns across breakpoints
+link
+Copy link
+Dividing space
+link
+Copy link
+A feed composition is flexible enough to allow for content with varying proportions and sizing.
+Feeds can organize content of different sizes, like using small and large cards
+link
+Copy link
+Use size and position to establish relationships among content elements.
+Feed items should reflow when the amount of available space changes like:
+Rotating or unfolding a device
+Entering multi-window mode
+The order of items is determined by their position.
+More on adaptive design for cards
+Feed items can change size to group content
+link
+Copy link
+Across breakpoints
+link
+Copy link
+Compact
+A feed layout should stack vertically, like a list of cards with individual items filling the width of the pane.
+In compact windows, the cards in a feed stack vertically, filling the full width:
+Compact breakpoint
+Expanded breakpoint
+link
+Copy link
+Medium
+A feed layout can support components with different widths and be split across multiple columns.
+Feed layouts can add columns in a medium window
+link
+Copy link
+Expanded, large, & extra-large
+A feed layout can support components with different widths and be split across multiple columns. The number of columns should usually increase at expanded breakpoints.
+link
+Copy link
+Column width can increase at larger breakpoints
+arrow_left_alt
+Previous
+Canonical examples: Overview
+Up next
+arrow_right_alt
+Canonical examples: List-detail
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

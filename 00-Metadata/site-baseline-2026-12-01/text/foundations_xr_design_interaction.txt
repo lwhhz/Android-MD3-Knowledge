@@ -1,0 +1,150 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Design for immersive XR
+Resources and guidance for immersive extended reality (XR) devices
+Overview
+Interaction
+Layout
+Accessibility
+On this page
+Design for immersive XR
+Natural interactions
+Multimodal inputs
+Motion
+Feedback
+link
+Copy link
+XR interactions should be flexible, comfortable, and intuitive. People expect to interact with digital objects just like they do with physical ones.
+link
+Copy link
+pause
+A person should be able to switch between hands, eyes, voice, or controllers depending on their posture and preference
+link
+Copy link
+Natural interactions
+Natural interactions like gestures allow people to navigate, select, and move content using their hands. Gestures should be:
+Easy to learn
+Follow familiar patterns, such as press, pinch, and swipe on mobile
+Comfortable to use repeatedly
+Support one-handed interactions for essential actions. Don’t require large, repetitive arm movements, as they can cause fatigue.
+More on Android XR gestures
+link
+Copy link
+pause
+A person can select items by pinching with the index finger and thumb
+link
+Copy link
+System navigation
+People should be able to open a navigation menu anywhere, anytime.
+On Android XR, the system-level navigation menu includes:
+Go back: Operates the same as the back gesture on Android phones
+Launcher: Goes to the home screen
+Recents: People can open, close, and switch apps
+pause
+A navigation menu should always be available using a simple gesture, so people don’t get lost
+link
+Copy link
+Multimodal inputs
+XR apps should support flexible, multimodal inputs, such as hand and eye tracking, voice, keyboard and mouse, and controllers.
+More on Android XR multimodal inputs
+link
+Copy link
+Hand & eye tracking
+Tracking allows people to interact with the virtual world without a controller.
+Hand tracking
+Direct: People can touch, grab, or push virtual objects in arm's reach
+Ray-based: A ray, like a laser pointer, extends from the hand to target distant items, then a pinch selects it
+Eye tracking
+Enables gaze and dwell interactions
+Looking at an object triggers a hover state
+pause
+Distant elements can be moved using hand and eye tracking
+link
+Copy link
+Voice, keyboard, mouse, & controller inputs
+XR apps should also support voice and physical inputs including:
+Voice for hands-free text entry on virtual keyboards
+Voice commands for common actions like Open Settings or Go back
+Mouse & keyboard inputs for precision and text-heavy workflows
+Six degrees of freedom (6DoF) controllers for gaming or complex 3D manipulation
+link
+Copy link
+Motion
+link
+Copy link
+In XR, motion sickness can happen when visual cues disconnect from the inner ear's sense of balance.
+To keep people comfortable:
+Use standard easing and long duration motion tokens
+Maintain a stable horizon line
+Limit continuous motion. To switch locations, use teleportation or instant jump instead.
+Use tunnel vision or vignetting to reduce the field of view while in motion
+pause
+exclamation
+Caution
+Limit use of continuous motion. If required, keep the horizon line stable.
+link
+Copy link
+Feedback
+Since virtual objects lack physical resistance, use visual, audio, and sensory feedback to confirm interactions.
+link
+Copy link
+Visual cues
+Use hover icons, focus indicators, ripples, text labels, and elevation changes to show an object’s interaction state.
+To indicate an item is targeted, use spatial elevation or a highlight state.
+pause
+Use visual clues to show when a spatial element is hovered, focused, or selected
+link
+Copy link
+Spatial audio
+Sound emitters can be positioned in 3D space and provide audio confirmation of an action. For example, add a click sound when a button is pressed.
+pause
+Spatial audio can help signify where a person should look or that an action was taken
+link
+Copy link
+Haptics
+For controllers, allow people to turn vibration on or off to simulate the feel of touching or grabbing an object.
+arrow_left_alt
+Previous
+Design: Overview
+Up next
+arrow_right_alt
+Design: Layout
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

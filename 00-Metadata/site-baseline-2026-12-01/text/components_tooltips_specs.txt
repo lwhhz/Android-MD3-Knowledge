@@ -1,0 +1,163 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Tooltips
+Tooltips display brief labels or messages
+Resources
+android
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+Tooltips
+Tokens & specs
+Plain tooltip
+Rich tooltip
+link
+Copy link
+Tokens & specs
+link
+Copy link
+Select a component variant below to see its attributes, tokens, and values.
+link
+Copy link
+Tooltip - Plain
+arrow_drop_down
+search
+visibility
+grid_view
+expand_all
+Token
+Light, Default, Mobile
+arrow_drop_down
+folder
+Container
+keyboard_arrow_down
+folder
+Supporting text
+keyboard_arrow_down
+folder
+Layout
+keyboard_arrow_down
+link
+Copy link
+Plain tooltip
+link
+Copy link
+Supporting text
+Container
+link
+Copy link
+Plain tooltip colors
+Color values are implemented through design tokens. For design, this means working with color values that correspond with tokens. For implementation, a color value will be a token that references a value. Learn more about design tokens
+link
+Copy link
+Plain tooltip color roles used for light and dark themes:
+Inverse on surface
+Inverse surface
+link
+Copy link
+Plain tooltip measurements
+link
+Copy link
+Plain tooltip padding and size measurements
+link
+Copy link
+Attribute
+Value
+Container height
+24dp
+Padding
+8dp
+link
+Copy link
+Rich tooltip
+link
+Copy link
+Subhead
+Container
+Supporting text
+Text button
+link
+Copy link
+Rich tooltip colors
+Color values are implemented through design tokens. For design, this means working with color values that correspond with tokens. For implementation, a color value will be a token that references a value. Learn more about design tokens
+link
+Copy link
+Rich tooltip color roles used for light and dark themes:
+On surface variant
+Surface container
+On surface variant
+Primary
+link
+Copy link
+Rich tooltip measurements
+link
+Copy link
+Rich tooltip padding and size measurements
+link
+Copy link
+Attribute	Value
+Top padding	12dp
+Bottom padding	8dp
+Left and right padding	16dp
+link
+Copy link
+Rich tooltip configurations
+Rich tooltips can have a headline, body, and up to two buttons. The headline and number of buttons can be configured.
+link
+Copy link
+Subhead, supporting text, and two buttons
+Subhead, supporting text, and one button
+Subhead and supporting text
+Supporting text and one button
+Supporting text and two buttons
+arrow_left_alt
+Previous
+Tooltips: Overview
+Up next
+arrow_right_alt
+Tooltips: Guidelines
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

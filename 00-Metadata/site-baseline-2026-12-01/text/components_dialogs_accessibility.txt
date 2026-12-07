@@ -1,0 +1,144 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Dialogs
+Dialogs provide important prompts in a user flow
+Resources
+android
+flutter
++2
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+Dialogs
+Use cases
+Interaction & style
+Initial focus
+Keyboard navigation
+Labeling elements
+link
+Copy link
+Use cases
+link
+Copy link
+People should be able to use assistive technology to:
+Open and close a dialog
+Provide and submit other inputs if the dialog is interactive, such as a text field or selectable list
+Scroll the dialog to access all of its contents if that content extends beyond the container of the dialog
+link
+Copy link
+Interaction & style
+link
+Copy link
+Use sparingly
+Dialogs are purposefully interruptive. This means they appear in front of app content and disrupt the flow of content for people who may, for example, be using a screen reader to navigate the page.
+As such, dialogs should be used sparingly and only to provide critical information. Less critical information should be presented in a non-blocking way within the flow of app content.
+check
+Do
+Present non-critical information using other UI within the flow of app content
+close
+Don’t
+Avoid putting non-critical information in a dialog
+link
+Copy link
+200% text size
+Avoid excessive text wrapping or truncation by choosing concise strings.
+On Android, headlines should be kept concise enough to fit within four lines after the text size is increased to 200%. If a headline exceeds this limit and gets truncated, provide an alternative way to access the full content in a single tap.
+exclamation
+Caution
+Avoid excessive text wrapping or truncation by choosing concise strings
+link
+Copy link
+Elements within dialogs
+Because dialogs can contain various elements within them, refer to the relevant accessibility guidelines for each element.
+Some common examples include:
+Text fields
+Typography
+Buttons
+Full-screen dialogs can contain various elements such as (1) text fields, (2) typography, and (3) buttons, which each may have their own accessibility guidelines
+link
+Copy link
+Initial focus
+link
+Copy link
+When a dialog appears, focus should automatically land on the first interactive element within the dialog.
+Initial focus lands on the first interactive element within a dialog. The tab key moves focus through the next interactive elements in a cycle.
+The shift and tab keys together move focus in the opposite direction. The space or enter key triggers or commits the action of the focused element.
+link
+Copy link
+Keyboard navigation
+link
+Copy link
+Keys	Actions
+Tab	Focus lands on the next interactive element contained in the dialog, or the first element if focus is currently on the last element
+Shift + Tab
+Focus lands on the previous interactive element contained in the dialog, or the last element if focus is currently on the first element
+Space or Enter
+Triggers or commits the action of the focused element
+Escape
+Closes the dialog
+link
+Copy link
+Labeling elements
+link
+Copy link
+The accessibility label for a dialog is typically the same as the dialog’s title or headline.
+On web, basic dialogs should have the alert dialog role.
+Basic dialogs are known as alert dialogs on web
+link
+Copy link
+Components contained within the dialog, such as buttons, should be labeled according to the guidelines specific to those components.
+For common examples, see:
+Buttons
+Text fields
+Elements within a dialog should be labeled according to their guidelines
+arrow_left_alt
+Previous
+Dialogs: Guidelines
+Up next
+arrow_right_alt
+Divider: Overview
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

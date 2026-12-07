@@ -1,0 +1,267 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Navigation drawer
+Navigation drawers let people switch between UI views on larger devices
+Resources
+android
+flutter
+android
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+Navigation drawer
+Usage
+Anatomy
+Responsive layout
+Behavior
+link
+Copy link
+star
+Note:The navigation drawer is no longer recommended in the Material 3 Expressive update. For those who have updated, use an expanded navigation rail, which has mostly the same functionality of the navigation drawer and adapts better across breakpoints.
+link
+Copy link
+link
+Copy link
+Usage
+link
+Copy link
+Navigation drawers provide access to destinations and app functionality, such as switching accounts. They can either be permanently on-screen or opened and closed by a navigation menu icon. One navigation destination is always active.
+Navigation drawers are recommended for:
+Apps with 5 or more top-level destinations
+Apps with 2 or more levels of navigation hierarchy
+Quick navigation between unrelated destinations
+Replacing the navigation rail or navigation bar on large screens
+check
+Do
+Use a navigation drawer for 5 or more primary destinations, or more than 1 level of navigation hierarchy
+link
+Copy link
+Avoid using a navigation drawer with other primary navigation components, such as a navigation bar.
+Instead, choose a single navigation component based on product requirements and breakpoints:
+Navigation bars for compact breakpoints
+Navigation rails for medium and expanded breakpoints
+Standard navigation drawers for expanded, large and extra-large breakpoints
+exclamation
+Caution
+Avoid using two navigation components on the same screen
+link
+Copy link
+There are two variants of navigation drawers:
+Standard navigation drawer
+Modal navigation drawer
+Standard navigation drawer
+Modal navigation drawer
+link
+Copy link
+Standard navigation drawer
+link
+Copy link
+Standard navigation drawers provide access to drawer destinations and app content for layouts in expanded, large, and extra-large breakpoints.
+Standard drawers can be permanently visible (best for frequently switching destinations) or opened and closed by tapping a menu icon (best for focusing more on screen content).
+In medium and compact breakpoints, use modal drawers instead.
+Standard navigation drawer providing access to drawer destinations next to app content
+link
+Copy link
+link
+Copy link
+Modal navigation drawer
+link
+Copy link
+Modal navigation drawers use a scrim to block interaction with the rest of an app’s content, and don’t affect the screen’s layout grid.
+Modal navigation drawers can be used in any breakpoint, but are primarily used in compact and medium sizes where space is limited or prioritized for app content.
+They can be swapped with standard drawers on expanded, large, and extra-large breakpoints.
+Modal navigation drawer using a scrim to block interaction with the rest of an app’s content
+link
+Copy link
+Modal navigation drawers are always opened by an action outside of the drawer, such as clicking a navigation menu icon in a navigation rail.
+Modal drawers can be dismissed by:
+Selecting a drawer item
+Tapping the scrim
+Swiping toward the drawer’s anchoring edge (for example, swiping right-to-left for a left-aligned navigation drawer)
+A modal drawer opened by an action such as clicking a navigation menu icon (1)
+link
+Copy link
+Modal drawers can be dismissed by tapping the scrim or swiping the drawer toward its anchoring screen edge.
+1. Dismiss by tapping the scrim
+2. Dismiss by swiping the drawer
+link
+Copy link
+Anatomy
+Navigation drawers are essentially a list contained within a side sheet. They can also include headers, subheads, and dividers to organize longer lists.
+link
+Copy link
+Navigation drawers can include headers, subheads, and dividers to organize longer lists
+Active Indicator
+Icon
+Label
+Badge label
+Sheet
+Divider
+Section label (optional)
+Scrim
+link
+Copy link
+Sheet
+A sheet holds all navigation drawer elements. Side sheets are used as the container for standard and modal navigation drawers.
+Navigation drawers that open from the side are always placed on the start edge of the screen, on the left for left-to-right (LTR) languages, and on the right for right-to-left (RTL) languages.
+check
+Do
+A navigation drawer opens from the left side of the screen for left-to-right languages
+link
+Copy link
+Divider (optional)
+Dividers can be used to separate groups of destinations within the navigation drawer.
+check
+Do
+Use full-width dividers (1) to separate groups of destinations
+close
+Don’t
+Don’t use dividers to separate individual destinations
+link
+Copy link
+Active indicator
+The active indicator is a background shape communicating which destination of the navigation drawer is currently being displayed.
+The active indicator (1) is a background shape communicating which destination of the navigation drawer is currently being displayed
+link
+Copy link
+Label text and icons
+Destinations in a navigation drawer take the form of actionable list items. Each item describes its destination using label text and an optional icon.
+Actionable list items in a navigation drawer describe each destination using (1) an optional icon and (2) required label text
+link
+Copy link
+Label text should be clear and short enough that it isn’t cut off by the sheet.
+Navigation drawers can use text labels without icons
+link
+Copy link
+check
+Do
+Keep text labels concise, but truncate them if they extend beyond the container width
+close
+Don’t
+Don’t wrap label text
+close
+Don’t
+Don’t shrink text size in order to fit a text label on a single line
+link
+Copy link
+Icons can supplement labels as indicators of a destination. When used, they should always be placed before text. Other app components and content should reference these icons.
+check
+Do
+Use recognizable icons when conventions exist
+close
+Don’t
+Don’t apply icons to some destinations and not others. Icons should be used for all destinations, or none.
+link
+Copy link
+Section label (optional)
+Short subhead section labels can help group related destinations in the navigation drawer.
+Related destinations can be grouped using short subhead section labels in the navigation drawer
+link
+Copy link
+Scrim (modal only)
+Modal navigation drawers use a scrim to block interaction with the rest of the app. The scrim is placed directly behind the drawer’s sheet and can be tapped or clicked to dismiss the drawer.
+Scrim applied behind a modal navigation drawer
+link
+Copy link
+Responsive layout
+link
+Copy link
+A product’s navigation component should change to suit the breakpoint and form factor of the screen.
+Modal navigation drawers can be used at any breakpoint but are most common in compact and medium breakpoints.
+Standard navigation drawers are best for expanded, large, and extra-large breakpoints.
+Use a transition when swapping components. For example, when switching from a portrait to landscape layout, the navigation rail should transform into a navigation drawer.
+Standard navigation drawers change size to suit the device’s screen
+link
+Copy link
+Compact breakpoint
+Use modal navigation drawers in compact breakpoints. Or swap the drawer for a navigation bar.
+On web, when the screen size is smaller than 320 CSS pixels, swap the navigation drawer for a navigation bar to ensure accessibility.
+Use a modal navigation drawer on mobile screens
+link
+Copy link
+Medium & expanded breakpoints
+Use a modal navigation drawer alone or with a navigation rail on medium and expanded breakpoints.
+When a navigation rail and modal navigation drawer are used together, the drawer can repeat destinations in the navigation rail as long as the drawer offers enough visual separation between levels of the navigation hierarchy.
+A standard navigation drawer can be used in single pane layouts in expanded breakpoints.
+pause
+Use a navigation rail on tablet screens, or also allow a drawer to open and close via a menu icon
+link
+Copy link
+Large and extra-large breakpoints
+For web experiences on laptop and desktop devices, use either a standard navigation drawer, or a navigation rail that transitions into a modal navigation drawer.
+Use a standard navigation drawer on large and desktop screens
+link
+Copy link
+Behavior
+link
+Copy link
+Scrolling
+Navigation drawers can be vertically scrolled, independent of the rest of the screen’s content and UI. If the list of navigation destinations is longer than the height of the drawer, the drawer’s contents can be scrolled within the drawer.
+pause
+When a navigation drawer is scrolled, the body content should remain stationary
+link
+Copy link
+Visibility
+Dismissible standard drawers can be used for layouts that prioritize content (such as a photo gallery) or for apps where users are unlikely to switch destinations often. They should use a visible navigation menu icon to open and close the drawer.
+A standard dismissible navigation drawer is opened and closed by tapping the navigation menu icon in the app bar (1), and remains open until the menu icon is tapped again (2)
+link
+Copy link
+Permanently visible standard drawers allow quick navigation between unrelated destinations. They can’t be closed or dismissed by the user.
+A permanently-visible standard navigation drawer on desktop
+link
+Copy link
+Appearing
+When a navigation drawer animates on screen, it uses an enter and exit transition pattern.
+pause
+A navigation drawer animating on screen
+arrow_left_alt
+Previous
+Navigation drawer: Specs
+Up next
+arrow_right_alt
+Navigation drawer: Accessibility
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

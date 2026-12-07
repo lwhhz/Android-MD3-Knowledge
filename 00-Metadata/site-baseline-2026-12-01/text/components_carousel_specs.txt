@@ -1,0 +1,294 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Carousel
+Carousels show a collection of items that can be scrolled on and off the screen
+Resources
+android
+flutter
+android
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+Carousel
+Tokens & specs
+Color
+States
+Carousel item dynamic widths
+Multi-browse
+Uncontained
+Uncontained mutli-aspect ratio
+Hero
+Center-aligned hero
+Full-screen
+link
+Copy link
+Container
+Large carousel item
+Medium carousel item
+Small carousel item
+link
+Copy link
+Tokens & specs
+link
+Copy link
+Browse the component elements, attributes, tokens, and their values.
+link
+Copy link
+Carousel item
+arrow_drop_down
+search
+visibility
+grid_view
+expand_all
+Token
+Light, Default
+arrow_drop_down
+folder
+Enabled
+keyboard_arrow_down
+folder
+Hover
+keyboard_arrow_down
+folder
+Focus
+keyboard_arrow_down
+folder
+Pressed (ripple)
+keyboard_arrow_down
+folder
+Disabled
+keyboard_arrow_down
+link
+Copy link
+Color
+Color values are implemented through design tokens. For design, this means working with color values that correspond with tokens. For implementation, a color value will be a token that references a value. Learn more about design tokens
+link
+Copy link
+Carousel color roles used for light and dark schemes:
+Container
+Surface
+link
+Copy link
+States
+States are visual representations used to communicate the status of a component or interactive element. Learn more about interaction states
+link
+Copy link
+Enabled
+Hovered
+Focused
+Pressed
+Disabled
+link
+Copy link
+Carousel item dynamic widths
+link
+Copy link
+All kinds of carousel items dynamically adapt to the width of the container.
+Large items have a customizable maximum width that's used to optimally fit carousel items into the available space.
+Small carousel items have a minimum width of 40dp and a maximum width of 56dp.
+Items change size as they move through the carousel layout.
+Small carousel items have a minimum and maximum width
+link
+Copy link
+Multi-browse
+The multi-browse layout shows at least one large, medium, and small carousel item.
+link
+Copy link
+Container
+Large carousel item
+Medium carousel item
+Small carousel item
+link
+Copy link
+Measurements
+link
+Copy link
+Multi-browse carousels have padding on both sides of the container
+link
+Copy link
+Attribute	Value
+Alignment	Vertically centered
+Leading/trailing padding	16dp
+Top/bottom padding
+8dp
+Padding between elements
+8dp
+Large item width	Dynamic, or user-set
+Medium item width	Dynamic
+Small item width	40–56dp, dynamic
+Item corner radius	28dp
+link
+Copy link
+Uncontained
+The uncontained layout shows items that scroll to the edge of the container.
+link
+Copy link
+Container
+Large carousel item
+link
+Copy link
+Measurements
+link
+Copy link
+Uncontained carousel items bleed over the padding on each side when scrolling
+link
+Copy link
+Attribute	Value
+Alignment	Vertically centered
+Leading padding	16dp
+Top/bottom padding
+8dp
+Padding between elements
+8dp
+Item corner radius	28dp
+link
+Copy link
+Uncontained mutli-aspect ratio
+The uncontained multi-aspect ratio layout shows carousel items of various widths.
+link
+Copy link
+Container
+Carousel item (16:9)
+Carousel item (9:16)
+Carousel item (1:1)
+Carousel item (3:4)
+link
+Copy link
+Measurements
+link
+Copy link
+Uncontained multi-aspect ratio carousels only have leading padding, with 8dp of padding between items.
+link
+Copy link
+Attribute	Value
+Alignment	Vertically centered
+Leading padding	16dp
+Top/bottom padding
+8dp
+Padding between elements
+8dp
+Item corner radius	28dp
+link
+Copy link
+Hero
+The hero layout shows at least one large item and one small item.
+link
+Copy link
+Container
+Large carousel item
+Small carousel item
+link
+Copy link
+Measurements
+link
+Copy link
+Hero carousels have padding on both sides of the container
+link
+Copy link
+Attribute	Value
+Alignment	Vertically centered
+Leading/Trailing padding	16dp
+Top/bottom padding	8dp
+Padding between elements	8dp
+Large item width	Dynamic
+Small item width	40-56dp, dynamic
+Item corner radius	28dp
+link
+Copy link
+Center-aligned hero
+The center-aligned hero layout shows at least one large item and two small items.
+link
+Copy link
+Container
+Large carousel item
+Small carousel item
+link
+Copy link
+Measurements
+link
+Copy link
+Center-aligned hero carousels have padding on both sides of the container
+link
+Copy link
+Attribute	Value
+Alignment	Vertically centered
+Leading/Trailing padding	16dp
+Top/bottom padding	8dp
+Padding between elements	8dp
+Large item width	Dynamic
+Small item width	40-56dp, dynamic
+Item corner radius	28dp
+link
+Copy link
+Full-screen
+The full-screen layout shows one edge-to-edge large item.
+link
+Copy link
+Container
+Large carousel item
+link
+Copy link
+Measurements
+link
+Copy link
+Full-screen carousels fill the window edge-to-edge
+link
+Copy link
+Attribute	Value
+Alignment	Centered
+Leading/Trailing padding	0dp
+Top/bottom padding
+0dp
+Padding between elements
+16dp
+arrow_left_alt
+Previous
+Carousel: Overview
+Up next
+arrow_right_alt
+Carousel: Guidelines
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

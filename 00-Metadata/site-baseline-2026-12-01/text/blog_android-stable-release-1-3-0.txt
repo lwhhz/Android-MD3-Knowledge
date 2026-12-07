@@ -1,0 +1,179 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Feb 18, 2021
+Material Design Components for Android 1.3.0
+ProgressIndicator, MaterialTimePicker, i18n / l10n, and more
+On this page
+Material Design Components for Android 1.3.0
+What’s new in 1.3.0?
+ProgressIndicator
+MaterialTimePicker
+Internationalization and localization
+BadgeUtils
+Material Motion updates
+… and more
+What’s next for MDC?
+Share on
+Posted by
+Nick Rout, Material Developer Advocate
+We’re excited to announce the release of Material Design Components (MDC) 1.3.0! A host of exciting new features have been added along with many bug fixes and accessibility improvements. Get the rundown below.
+Be sure to check out the release notes. If you’re using MDC for the first time, also take a look at our getting started guide.
+link
+Copy link
+What’s new in 1.3.0?
+A fair bit has changed since we launched 1.2.1 in September last year – we added the progress indicator and time picker components, made extensive internationalization and localization string updates, and more. The things you loved from the alpha, beta, and RC releases of 1.3.0 are now officially stable. If you haven’t yet started using 1.3.0 of MDC, there’s never been a better time to update.
+link
+Copy link
+ProgressIndicator
+Progress indicators inform users about the status of ongoing processes, such as loading an app, submitting a form, or saving updates. They communicate an app’s state and indicate available actions, such as whether users can navigate away from the current screen.
+MDC 1.3.0 allows you to use progress indicators in your Android app with the LinearProgressIndicatorand CircularProgressIndicator widgets. They’re similar to ProgressBar but have additional features and support Material Theming.
+<!-- Linear progress indicator -->
+<com.google.android.material.progressindicator.LinearProgressIndicator
+android:id="@+id/linearProgressIndicator"
+...
+android:layout_width="match_parent"
+android:layout_height="wrap_content"
+android:indeterminate="true"
+app:showAnimationBehavior="outward"
+app:hideAnimationBehavior="inward"
+app:indicatorDirectionLinear="leftToRight" />
+​
+<!-- Circular progress indicator -->
+<com.google.android.material.progressindicator.CircularProgressIndicator
+android:id="@+id/circularProgressIndicator"
+...
+android:layout_width="wrap_content"
+android:layout_height="wrap_content"
+android:indeterminate="true"
+app:showAnimationBehavior="outward"
+app:hideAnimationBehavior="inward"
+app:indicatorDirectionCircular="clockwise" />
+Learn more about how to implement progress indicators in our documentation.
+link
+Copy link
+MaterialTimePicker
+Time pickers allow users to enter a specific time value. They can be used for a wide range of scenarios such as setting an alarm or scheduling a meeting. Mobile time pickers are displayed in dialogs and can be used to select hours, minutes, and a period of time.
+MDC 1.3.0 allows you to use time pickers in your Android app with the MaterialTimePicker class, which extends DialogFragment. It’s similar to TimePicker but has additional features and input methods, and supports Material Theming.
+val timePicker =
+MaterialTimePicker.Builder()
+.setTimeFormat(TimeFormat.CLOCK_12H)
+.setHour(12)
+.setMinute(10)
+.setTitle("Select Appointment time")
+.build()
+​
+timePicker.addOnPositiveButtonClickListener {
+val hour = timePicker.hour
+val minute = timePicker.minute
+// Do something with time
+}
+​
+timePicker.show(fragmentManager, "tag")
+Note: MaterialTimePicker can be used with the Navigation component using the <dialog> tag. Learn more about navigating to dialog destinations here.
+Learn more about how to implement time pickers in our documentation.
+link
+Copy link
+Internationalization and localization
+Certain MDC components include strings as part of their anatomy—think of the “Choose a date” title and “OK” button in date pickers. Additionally there might be built-in strings for accessibility so that screen readers can announce actions and content descriptions.
+As part of MDC 1.3.0 these strings have been translated for all languages supported by Android! The affected components include date picker, time picker, bottom sheet, text field, chips, badges, and dialogs.
+link
+Copy link
+BadgeUtils
+The BadgeUtils utility class was made public in MDC 1.3.0. It gives you a variety of useful static methods to use when dealing with badges in custom Views. New methods were also added for adding badges to Toolbar menu items.
+val badge = BadgeDrawable.create(context)
+​
+// Use badges with custom views
+BadgeUtils.attachBadgeDrawable(badge, customView)
+BadgeUtils.detachBadgeDrawable(badge, customView)
+​
+// Use badges with toolbar menu items
+BadgeUtils.attachBadgeDrawable(badge, toolbar, menuItemId)
+BadgeUtils.detachBadgeDrawable(badge, toolbar, menuItemId)
+Note: BadgeUtils is considered experimental and the APIs are subject to change. You’ll need to use the @ExperimentalBadgeUtils annotation when accessing this class.
+Learn more about how to implement badges in our documentation.
+link
+Copy link
+Material Motion updates
+MDC transitions received a number of updates to improve stability as well as compatibility with all Android API levels. In particular there are a couple of notable changes for MaterialContainerTransform.
+We now recommend specifying a target for View-to-View container transform transitions to ensure they only run on a single View. We’ve added this to our documentation.
+val transform = MaterialContainerTransform().apply {
+// Tell the container transform which Views to transform between
+startView = fab
+endView = bottomToolbar
+// Ensure the container transform only runs on a single target
+addTarget(endView)
+// Other setup like path motion, scrim color, etc.
+}
+​
+TransitionManager.beginDelayedTransition(container, transform)
+fab.isVisible = false
+bottomToolbar.isVisible = true
+An exciting addition is that MaterialContainerTransform now supports additional interpolators—OvershootInterpolator, AnticipateOvershootInterpolator, BounceInterpolator, and any subclasses.
+val transform = MaterialContainerTransform().apply {
+// Start/end views, target, path motion, scrim color, etc.
+interpolator = BounceInterpolator()
+}
+Learn more about how to implement motion in our documentation.
+link
+Copy link
+… and more
+A variety of smaller features and bug fixes made it into this release. Check out the releases page as well as the diff between 1.2.1 and 1.3.0 for a full list.
+Here are some of the highlights:
+Show/hide Slider tick marks in discrete mode
+Shape theming in NavigationView
+A getter method to check if an AppBarLayout is lifted
+Elevation overlay support in Chips
+Initial show animation in ExtendedFloatingActionButton
+Flipped password icon behavior in TextInputLayout
+Updated BottomNavigationView menu item selection animation to match spec
+Updated Snackbar dimensions to match spec
+Support for content padding in ShapeableImageView
+Better support for system gesture nav insets in BottomSheetBehavior
+link
+Copy link
+What’s next for MDC?
+The next feature release of MDC—1.4.0—is expected to land in alpha soon! Exciting new updates include NavigationRailView, motion theming, and various improvements to existing components. As always, we encourage you to file bug reports and feature requests on GitHub. Also be sure to check out our Android example apps and Build a Material Theme.
+We highly encourage trying out MDC 1.3.0. If you’re using its features in your Android app, reach out to us on Twitter @materialdesign. We’d love to see it.
+Up next
+Android Stable Release 1.2.0
+Migrating to Material Components for Android
+All Developer Tutorials
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

@@ -1,0 +1,121 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Divider
+Dividers are thin lines that group content in lists or other containers
+Resources
+android
+flutter
++2
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+Divider
+Tokens and specs
+Color
+Measurements
+link
+Copy link
+Divider
+link
+Copy link
+Tokens and specs
+Browse the component elements, attributes, tokens, and their values.
+link
+Copy link
+Divider
+arrow_drop_down
+search
+visibility
+grid_view
+expand_all
+Token
+Light, Default
+arrow_drop_down
+folder
+Enabled
+keyboard_arrow_down
+link
+Copy link
+Color
+link
+Copy link
+Color values are implemented through design tokens. For design, this means working with color values that correspond with tokens. For implementation, a color value will be a token that references a value. Learn more about design tokens
+link
+Copy link
+Divider color roles used for light and dark schemes:
+Outline variant
+link
+Copy link
+Measurements
+link
+Copy link
+Measurements
+link
+Copy link
+Attribute	Value
+Divider full-width
+100%
+Divider inset left margin
+16dp
+Divider inset right margin
+0dp
+Divider middle-inset left margin
+16dp
+Divider middle-inset right margin
+16dp
+Space between divider & supporting-text
+4dp
+Divider right margin
+8dp
+Divider bottom margin	8dp
+arrow_left_alt
+Previous
+Divider: Overview
+Up next
+arrow_right_alt
+Divider: Guidelines
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

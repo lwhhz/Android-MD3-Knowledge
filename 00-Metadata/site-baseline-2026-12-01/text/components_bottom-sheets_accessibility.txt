@@ -1,0 +1,110 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Bottom sheets
+Bottom sheets show secondary content anchored to the bottom of the screen
+Resources
+android
+flutter
+android
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+Bottom sheets
+Use cases
+Interaction & style
+Keyboard navigation
+Labeling
+link
+Copy link
+Use cases
+link
+Copy link
+Users should be able to:
+Resize bottom sheets without having to rely on touch gestures
+link
+Copy link
+Interaction & style
+link
+Copy link
+Touch target area
+The top 48dp portion of the bottom sheet is interactive when user-initiated resizing is available and the drag handle is present.
+To ensure touch target accessibility, the top portion of a bottom sheet can be reserved for resize interactions
+link
+Copy link
+Initial focus
+The optional drag handle can be focused in the tab order and interacted with using non-touch inputs, such as keyboard or switch controls.
+Visible focus shown on the drag handle affordance
+link
+Copy link
+Dragging
+Include a single-pointer alternative for any action that can be completed by dragging.
+Drag handles should cycle the bottom sheet through available heights when selected. If a drag handle can’t be used, add a button to do this action.
+Interacting with the drag handle can quickly move a bottom sheet through preset heights
+A bottom sheet can automatically resize to another height after interacting with the drag handle
+link
+Copy link
+Keyboard navigation
+link
+Copy link
+Keys
+Actions
+Tab	Focus lands on drag handle
+Space / Enter	Toggles between available heights
+link
+Copy link
+Labeling
+link
+Copy link
+Label only the drag handle. The accessibility role for the drag handle is “button.”
+Label the drag handle
+arrow_left_alt
+Previous
+Bottom sheets: Guidelines
+Up next
+arrow_right_alt
+Side sheets: Overview
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

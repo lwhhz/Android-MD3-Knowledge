@@ -1,0 +1,127 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Search
+Search lets people enter a keyword or phrase to get relevant information
+Resources
+android
+flutter
++2
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+Search
+Use cases
+Interaction & style
+Initial focus
+Keyboard navigation
+Labeling elements
+link
+Copy link
+Use cases
+link
+Copy link
+People should be able to use assistive technology to:
+Navigate to and focus on a search bar
+View the hinted search text or persistent label
+Input text and complete a search
+Interact with a list of search suggestions and results
+Clear the input text
+link
+Copy link
+Interaction & style
+link
+Copy link
+Autosuggest
+When search suggestions and results appear, the screen reader must announce the change. This lets people know list items are available for selection.
+Autocomplete results should be announced by the screen reader
+link
+Copy link
+Initial focus
+link
+Copy link
+Initial focus lands on the first interactive element. This is often a leading icon button or text field. A leading icon button usually activates search directly or opens a navigation component.
+Initial focus can land on a leading icon
+If there’s no leading icon, focus lands on the text field
+link
+Copy link
+Keyboard navigation
+link
+Copy link
+Keys
+Actions
+Tab or Shift + Tab
+Navigate between interactive elements
+Space or Enter
+Activate the search text field for input
+Arrows
+Navigate between search result items
+link
+Copy link
+Labeling elements
+link
+Copy link
+The hinted search text should be used as the accessibility label describing the search bar.
+The role for the input field should be:
+Android: Text field
+iOS: Search field
+The accessibility label should match the hinted search text
+link
+Copy link
+Leading and trailing icon buttons should be labeled according to their accessibility guidance.
+Use icon labels for icon buttons
+link
+Copy link
+Search suggestions and results use the list component. Screen readers automatically announce the results as a list.
+For accessibility labels, follow the list accessibility guidelines.
+Search suggestions and results are created using lists
+arrow_left_alt
+Previous
+Search: Guidelines
+Up next
+arrow_right_alt
+Bottom sheets: Overview
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

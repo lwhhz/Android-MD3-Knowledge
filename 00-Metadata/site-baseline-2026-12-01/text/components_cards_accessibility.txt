@@ -1,0 +1,158 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Cards
+Cards display content and actions about a single subject
+Resources
+android
+flutter
+android
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+Cards
+Use cases
+Interaction & style
+Focus
+Keyboard navigation
+Labeling elements
+link
+Copy link
+Use cases
+link
+Copy link
+People should be able to do the following using assistive technology:
+Navigate to a card and the elements within a card
+Get appropriate feedback based on input type documented under Interaction & style
+link
+Copy link
+Interaction & style
+link
+Copy link
+A card can be a non-actionable container that holds actions like buttons and links, or it can be directly actionable without any buttons or links. This is to avoid stacking actionable elements. An action shouldn’t be placed on an actionable surface.
+link
+Copy link
+Non-actionable card with buttons
+Directly actionable card with no buttons
+link
+Copy link
+Touch
+When a user taps on a directly actionable card, a touch ripple appears across the card, indicating feedback.
+Non-actionable cards don’t ripple.
+pause
+Touch: Tap
+link
+Copy link
+Dragging and dismissing
+To meet Material's accessibility standards, any dragging and swiping interactions need a single-pointer alternative, like selecting the same actions from a menu.
+For example, tapping a card, or pressing and holding, should open a menu to change its position in a list. That menu could also contain an action to delete the card.
+pause
+Use containers like bottom sheets or menus to show single-pointer options
+link
+Copy link
+It isn’t recommended to place menus on top of the card on the draggable state. If doing so is necessary, ensure that the interaction can be completed.
+exclamation
+Caution
+Ensure that the menu doesn't cover the card
+link
+Copy link
+Cursor
+When a directly actionable card is hovered, the hover state provides a visual cue to the person that the element is interactive. Non-actionable cards don’t have a hover state.
+When a directly actionable card is clicked, a ripple appears, providing feedback.
+pause
+Cursor: Hover, Click
+link
+Copy link
+Keyboard
+A focus indicator appears around actionable elements when tabbing through cards. This provides a visual cue to a person that the destination is now focused and an action can be taken.
+A person can Tab to navigate between actionable elements of the cards. If the cards are non-actionable, Tab navigates directly to the actionable buttons or links within the cards.
+When engaging with a focused actionable card or element using the Space or Enter key, an action is performed or a secondary action is available, such as a menu.
+Within the menu, a person is able to Arrow through the menu items, Space or Enter to select an item, or Tab to exit.
+pause
+Keyboard: Tab, Arrows
+link
+Copy link
+Focus
+link
+Copy link
+All interactive elements of cards need a tab stop so they can be focused. Directly actionable cards are tab stops.
+For non-actionable cards, the card itself is not a tab stop. However, every actionable element in the card is a tab stop so they’re all visited before focus navigates to the next card.
+Use Tab to navigate through all buttons in a card
+link
+Copy link
+Card layouts can change on different devices
+link
+Copy link
+Keyboard navigation
+link
+Copy link
+Keys	Actions
+Tab
+Move to the next actionable element
+Directly actionable cards: Move to next card container
+Non-actionable cards with actionable elements: Move to next actionable element
+Space or Enter	Confirm action
+link
+Copy link
+Labeling elements
+link
+Copy link
+The informative contents of a card are verbalized when navigating to them using a screen reader. If an image in a card is purely decorative, hide it from screen readers. All actionable elements must receive both screen reader and keyboard focus.
+Directly actionable cards can have the button or link role, depending on how they’re used.
+Non-actionable cards are purely containers, so they don’t need a role.
+Non-actionable card elements are navigable, focused in order, and verbalized when in focus. In this example, the order is:
+Heading
+Image
+Body text
+Primary button
+Secondary button
+arrow_left_alt
+Previous
+Cards: Guidelines
+Up next
+arrow_right_alt
+Carousel: Overview
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

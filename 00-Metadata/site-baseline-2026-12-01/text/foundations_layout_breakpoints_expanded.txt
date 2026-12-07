@@ -1,0 +1,115 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Breakpoints
+Breakpoints ensure layouts work across a wide range of devices
+Overview
+Compact
+Medium
+Expanded
+Large & extra-large
+On this page
+Breakpoints
+Navigation
+Panes
+Spacing
+Special considerations
+link
+Copy link
+Layouts for expanded breakpoints are for screen widths from 840dp to 1199dp.
+link
+Copy link
+Two-pane layouts are often best for expanded breakpoints
+link
+Copy link
+Navigation
+link
+Copy link
+Place navigation components close to edges of the window where they’re easier to reach. Use a navigation rail, either collapsed or expanded.
+The navigation rail can be hidden in secondary destinations as long as the primary destination can still be accessed using a back button.
+For sorting, filtering, or secondary navigation, use tabs or other components directly in the pane.
+Navigation area
+Single pane
+link
+Copy link
+Panes
+link
+Copy link
+Use a single-pane or two-pane layout.
+A two-pane layout is often best for expanded breakpoints. However, a single-pane layout can work when displaying visually- or information-dense content, such as videos.
+At an expanded breakpoint, reserve single-pane layouts for information-dense content
+link
+Copy link
+When using a fixed-and-flexible layout, the fixed pane should have a width of 360dp by default.
+pause
+In a fixed-and-flexible layout, the fixed pane is 360dp by default
+link
+Copy link
+A split-pane layout uses two flexible panes and visually centers the spacer by default.
+pause
+The navigation and first pane are 50% of the window width to keep the spacer visually centered
+link
+Copy link
+Spacing
+link
+Copy link
+Expanded layouts have a leading and trailing margin of 24dp.
+The spacer between panes is 24dp.
+Use 24dp for margins and spacer in an expanded layout
+link
+Copy link
+Special considerations
+link
+Copy link
+An expanded layout will need to transition dynamically to a compact or medium layout when:
+A foldable device is folded
+A tablet is rotated from landscape to portrait
+The app goes from full-screen to split-screen
+Multi-window mode is initiated
+A free-form window is resized
+pause
+Consider how an expanded layout should change at medium and compact breakpoints
+arrow_left_alt
+Previous
+Breakpoints: Medium
+Up next
+arrow_right_alt
+Breakpoints: Large & extra-large
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

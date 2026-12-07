@@ -1,0 +1,205 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+FAB menu
+The floating action button (FAB) menu opens from a FAB to display multiple related actions
+Resources
+android
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+FAB menu
+Variants
+Configurations
+Tokens & specs
+Anatomy
+Color
+States
+Measurements
+link
+Copy link
+Variants
+link
+Copy link
+There’s one variant of FAB menu
+link
+Copy link
+Variant
+M3
+M3 Expressive
+FAB menu
+--
+Available
+link
+Copy link
+Configurations
+link
+Copy link
+Three color sets:
+Primary
+Secondary
+Tertiary
+link
+Copy link
+Category
+Configuration
+M3
+M3 Expressive
+Color
+Primary set, secondary set, tertiary set
+--
+Available
+link
+Copy link
+Tokens & specs
+link
+Copy link
+Use the table's menu to switch token sets. The FAB menu has a common token set and six color sets, three for each element (close button and menu item). Learn about design tokens
+link
+Copy link
+FAB menu - Common
+arrow_drop_down
+search
+visibility
+grid_view
+expand_all
+Token
+Value
+folder
+Close button
+keyboard_arrow_down
+folder
+List item
+keyboard_arrow_down
+link
+Copy link
+Anatomy
+link
+Copy link
+Close button
+Menu item
+link
+Copy link
+The FAB menu can have up to six items
+link
+Copy link
+Color
+Color values are implemented through design tokens. For designers, this means working with color values that correspond with tokens. In implementation, a color value will be a token that references a value. Learn more about design tokens
+link
+Copy link
+On primary container
+Primary container
+On primary
+Primary
+On secondary container
+Secondary container
+On secondary
+Secondary
+On tertiary container
+Tertiary container
+On tertiary
+Tertiary
+link
+Copy link
+States
+States are visual representations used to communicate the status of a component or interactive element. Learn more about interaction states
+link
+Copy link
+Close button
+link
+Copy link
+Close button states in light and dark themes:
+Enabled
+Hovered
+Focused
+Pressed
+link
+Copy link
+Menu item
+link
+Copy link
+Menu item states in light and dark themes:
+Enabled
+Hovered
+Focused
+Pressed
+link
+Copy link
+Measurements
+link
+Copy link
+FAB menu items share the same measurements as the medium button specs.
+The close button should always be 56dp.
+FAB menu size measurements
+link
+Copy link
+The FAB menu animates from the top trailing edge of the FAB to ensure a smooth animation.
+The FAB should always have 16dp margins
+The close button and FAB share the top trailing corner as an anchor and appear in the same place
+link
+Copy link
+Larger FABs will place the FAB menu slightly higher, with larger margins underneath.
+The medium FAB placement has 16dp margins
+The close button is placed higher to align with the top of the medium FAB
+link
+Copy link
+The large FAB placement has 16dp margins
+The close button is placed higher to align with the top of the large FAB
+link
+Copy link
+On web, the FAB menu opens from the FAB, and inherits its states and specs from the baseline  menu component.
+The gap between the FAB and menu can vary, but 4dp is recommended.
+Spacing and interaction on FAB menu for web:
+Enabled
+Hovered
+Selected
+arrow_left_alt
+Previous
+FAB menu: Overview
+Up next
+arrow_right_alt
+FAB menu: Guidelines
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

@@ -1,0 +1,152 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Design for watches
+Watches have special design considerations and interaction patterns
+Overview
+Foundations
+Styles
+Layout
+On this page
+Design for watches
+Resources
+Typography
+Color
+Motion and transitions
+Haptics
+link
+Copy link
+Resources
+link
+Copy link
+Type
+Resource
+Design
+M3 Expressive on Wear OS
+Typography for Wear OS
+Color for Wear OS
+Motion for Wear OS
+Implementation
+Android Developers: Wear OS
+Jetpack Compose for Wear OS
+link
+Copy link
+Typography
+GM3 Expressive adds two type styles specially designed for watches. More on the type scale for Wear OS
+link
+Copy link
+Numerals
+Numeral text styles display numbers, usually only a few digits at a time. This text can take on more expressive properties at larger display sizes without the accommodations usually required by text that must be localized.
+Numeral Large
+link
+Copy link
+Arc text
+Arc text is specially designed for text following a curved path on a round screen, such as page titles, confirmation overlays, or a call to action. It optimizes character spacing for text displayed along a curve at the top or bottom of a round screen.
+Arc Large
+link
+Copy link
+Color
+Material for Wear OS provides a custom color system to create vibrant experiences and clear visual hierarchy.
+link
+Copy link
+Build from black
+Watches are designed with a black background, instead of the tinted background that phones use.
+Watches use a black background to conserve battery
+link
+Copy link
+Color roles
+Since watches are used throughout the day, color tokens for Wear OS are specifically tailored for dark themes in low-light environments and light themes for daylight environments.
+More on color roles for Wear OS
+check
+Do
+Buttons with (2) on primary on (1) primary and (4) on primary container on (3) primary container stay legible as the contrast level changes
+close
+Don’t
+Buttons with (2) primary dim on (1) primary or (4) primary dim on (3) primary container become illegible as contrast levels shift
+link
+Copy link
+Recommended color combinations for Wear OS
+Below are some common color pairings that can help establish priority, function, and elevation.
+Use primary dim to highlight important elements and tertiary to provide standout feedback, such as tap responses
+When the main action isn't clear, use tertiary and primary for main actions and secondary container for complementary actions
+Use secondary and primary container to show two equally important options or containers, while maintaining contrast
+link
+Copy link
+Primary
+Primary dim
+Primary dim
+Tertiary
+Tertiary
+Primary
+Secondary container
+link
+Copy link
+Primary
+Tertiary
+Primary container
+Primary dim
+Tertiary dim
+Primary
+Tertiary dim
+link
+Copy link
+Motion and transitions
+Expressive motion makes interactions feel more alive, fluid, and natural. Use transitions give intuitive feedback to show how an app works, such as standard patterns for changes in state or hierarchy.
+More on shape and motion for Wear OS
+pause
+Use expressive motion to show items selected
+link
+Copy link
+Haptics
+Haptics are tactile effects used to grab a person’s attention for something important, or add emphasis to an interaction on the screen. You can use haptics to provide responsive feedback to scrolling and selecting items from a list, or controlling volume.
+link
+Copy link
+Use system-defined patterns and tokens (when available) to reinforce interaction expectations. Synchronize haptics with UI motion and sound to provide richer feedback.
+Use stronger haptics for key interactions, such as a payment confirmation
+Use subtler haptics for precision interactions, such as scrolling through a list
+More on haptics for Wear OS
+Use stronger haptics for key interactions and subtler feedback for precision interactions
+arrow_left_alt
+Previous
+Watches: Foundations
+Up next
+arrow_right_alt
+Watches: Layout
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

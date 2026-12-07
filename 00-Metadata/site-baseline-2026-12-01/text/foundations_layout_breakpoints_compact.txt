@@ -1,0 +1,100 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Breakpoints
+Breakpoints ensure layouts work across a wide range of devices
+Overview
+Compact
+Medium
+Expanded
+Large & extra-large
+On this page
+Breakpoints
+Navigation
+Panes
+Spacing
+Special considerations
+link
+Copy link
+Layouts for compact breakpoints are for screen widths smaller than 600dp.
+link
+Copy link
+A compact breakpoint focuses on a single view
+link
+Copy link
+Navigation
+link
+Copy link
+Use a navigation bar or modal expanded navigation rail.
+Place navigation components close to the edge of the screen where they’re easier to reach.
+Place navigation elements near the bottom of a compact window so they’re easy to reach
+link
+Copy link
+Panes
+link
+Copy link
+Use a single pane in compact layouts.
+Single-pane layouts work best for compact breakpoints
+link
+Copy link
+Spacing
+link
+Copy link
+Margins are 16dp from the leading and trailing edge of the window.
+In compact layouts, use 16dp margins
+link
+Copy link
+Special considerations
+link
+Copy link
+A compact layout will need to transition dynamically to a medium or expanded layout when:
+A foldable device is unfolded
+A mobile device is rotated from portrait to landscape
+A tablet exits split-screen mode
+A product is resized to be larger in multi-window mode
+A free-form window is resized
+Compact layouts should dynamically transition to larger layouts when a device is unfolded or rotated
+arrow_left_alt
+Previous
+Breakpoints: Overview
+Up next
+arrow_right_alt
+Breakpoints: Medium
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

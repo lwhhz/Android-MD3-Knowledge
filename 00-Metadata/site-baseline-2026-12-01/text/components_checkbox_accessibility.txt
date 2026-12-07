@@ -1,0 +1,115 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Checkbox
+Checkboxes let users select one or more items from a list, or turn an item on or off
+Resources
+android
+flutter
++2
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+Checkbox
+Use cases
+Interaction & style
+Avoid applying density by default
+Keyboard navigation
+Labeling elements
+link
+Copy link
+Use cases
+link
+Copy link
+People should be able to use assistive technology to:
+Navigate to a checkbox
+Toggle the checkbox on and off
+Get appropriate feedback based on input type documented under Interaction & style
+link
+Copy link
+Interaction & style
+link
+Copy link
+Users should be able to select either the text label or the checkbox to select an option.
+A checkbox selected via the text label
+link
+Copy link
+The parent checkbox has three states: selected, unselected, and indeterminate.
+Checkboxes can be selected or unselected regardless of the state of the other checkboxes in a group.
+If some, but not all, child checkboxes are checked, the parent checkbox becomes indeterminate. Selecting an indeterminate parent checkbox will check all of its child checkboxes.
+An indeterminate selection indicating that at least one checkbox is selected within a group
+link
+Copy link
+Avoid applying density by default
+link
+Copy link
+Don't apply density to checkboxes by default — this lowers their targets below our best practice of 48x48 CSS pixels. Instead, give people a way to choose a higher density, like selecting a denser layout or changing the theme.
+To ensure that this density setting can be easily reverted when it's active, keep all the targets to change it at minimum 48x48 CSS pixels each.
+link
+Copy link
+Keyboard navigation
+link
+Copy link
+Keys	Actions
+Tab	Moves focus to enabled chip or chip group
+Space or Enter	Activates, selects, or deselects the focused chip
+Backspace or Delete	Removes currently  focused input chip
+Arrows	Moves focus between chips
+link
+Copy link
+Labeling elements
+link
+Copy link
+If the UI text is correctly linked to the checkbox, assistive tech (such as a screen reader) will read the UI text followed by the component’s role.
+The accessibility label for an individual checkbox is typically the same as its adjacent text label.
+The accessibility label clearly states the text label of the checkbox
+arrow_left_alt
+Previous
+Checkbox: Guidelines
+Up next
+arrow_right_alt
+Chips: Overview
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

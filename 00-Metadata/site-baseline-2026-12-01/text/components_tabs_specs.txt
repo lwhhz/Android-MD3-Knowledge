@@ -1,0 +1,191 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Tabs
+Tabs organize content across different screens and views
+Resources
+android
+flutter
++2
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+Tabs
+Tokens and specs
+Primary tabs
+Secondary tabs
+Measurements
+link
+Copy link
+Tokens and specs
+Select a component variant below to see its elements, attributes, tokens, and their values.
+link
+Copy link
+Tabs - Primary navigation
+arrow_drop_down
+search
+visibility
+grid_view
+expand_all
+Token
+Light, Default
+arrow_drop_down
+folder
+Enabled
+keyboard_arrow_down
+folder
+Hovered
+keyboard_arrow_down
+folder
+Focused
+keyboard_arrow_down
+folder
+Pressed (ripple)
+keyboard_arrow_down
+link
+Copy link
+Primary tabs
+link
+Copy link
+Container
+Badge (optional)
+Icon (optional)
+Label
+Divider
+Active indicator
+link
+Copy link
+Primary tabs color
+Color values are implemented through design tokens. For design, this means working with color values that correspond with tokens. For implementation, a color value will be a token that references a value. Learn more about design tokens
+link
+Copy link
+Primary tab color roles used for light and dark schemes:
+Surface
+Primary
+Primary
+On surface variant
+On surface variant
+Outline variant
+Primary
+link
+Copy link
+Primary tabs states
+link
+Copy link
+Enabled (active destination)
+Hover (active destination)
+Focused (active destination)
+Pressed (active destination)
+Enabled (inactive destination)
+Hover (inactive destination)
+Focused (inactive destination)
+Pressed (inactive destination)
+link
+Copy link
+Secondary tabs
+link
+Copy link
+Container
+Badge (optional)
+Label
+Divider
+Active indicator
+link
+Copy link
+Secondary tabs color
+Color values are implemented through design tokens. For design, this means working with color values that correspond with tokens. For implementation, a color value will be a token that references a value. Learn more about design tokens
+link
+Copy link
+Secondary tab color roles used for light and dark schemes:
+Surface
+On surface
+On surface variant
+Outline variant
+Primary
+link
+Copy link
+Secondary tabs states
+link
+Copy link
+Enabled (active destination)
+Hover (active destination)
+Focused (active destination)
+Pressed  (active destination)
+Enabled (inactive destination)
+Hover (inactive destination)
+Focused (inactive destination)
+Pressed (inactive destination)
+link
+Copy link
+Measurements
+link
+Copy link
+Tabs are divided into equal sections, with labels and icons positioned vertically centered. The divider is included in the height, placed inside the container.
+link
+Copy link
+Primary tab active indicators are inset 2dp on each side, have a fully rounded corner radius, and a minimum length of 24dp.
+link
+Copy link
+Attribute
+Value
+Container height (label text only)	48dp
+Container height (icon and label text)	64dp
+Icon size	24dp
+Divider height	1dp
+Primary active indicator height	3dp
+Secondary active indicator height	2dp
+Active indicator shape	3, 3, 0, 0
+Active indicator minimum length	24dp
+Padding between inline icon and text	8dp
+Padding between inline text and badge	4dp
+Overlap of badge on stacked icon	6dp
+arrow_left_alt
+Previous
+Tabs: Overview
+Up next
+arrow_right_alt
+Tabs: Guidelines
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

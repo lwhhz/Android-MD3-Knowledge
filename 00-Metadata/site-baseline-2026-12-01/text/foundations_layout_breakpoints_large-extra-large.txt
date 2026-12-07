@@ -1,0 +1,130 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Breakpoints
+Breakpoints ensure layouts work across a wide range of devices
+Overview
+Compact
+Medium
+Expanded
+Large & extra-large
+On this page
+Breakpoints
+Navigation
+Panes
+Additional panes
+Spacing
+Special considerations
+link
+Copy link
+These breakpoints are most useful for creating web experiences tailored to laptop and desktop devices. Some products may not need large and extra-large breakpoints. Consider your platform’s conventions and users when making decisions on which breakpoints to design for.
+Layouts for large breakpoints are for screen widths from 1200dp to 1599dp
+Layouts for extra-large breakpoints are for screen widths of 1600dp and larger
+link
+Copy link
+A two-pane layout is recommended for large and extra-large breakpoints
+link
+Copy link
+Navigation
+link
+Copy link
+Use a navigation rail, either collapsed or expanded, depending on the amount of content.
+For sorting, filtering, or secondary navigation, use tabs or other components directly in the pane.
+Collapsed navigation area
+Single-pane layout
+link
+Copy link
+An expanded navigation rail is best suited for extra-large windows, where there's still plenty of room for content. Consider collapsing the navigation rail when space is needed, or when on pages deeper in the page hierarchy.
+link
+Copy link
+Expanded navigation area
+Single-pane layout
+link
+Copy link
+Panes
+link
+Copy link
+A two-pane layout is often best for large and extra-large breakpoints.
+However, a single-pane layout can work when displaying visually- or information-dense content, such as videos.
+Only use a single-pane layout for dense content or media
+link
+Copy link
+When using a fixed-and-flexible layout, the fixed pane should have a width of 412dp by default.
+Fixed panes should be 412dp in large and extra-large layouts
+link
+Copy link
+When using a split-pane layout, the spacer should be visually centered by default, even when using an expanded navigation rail.
+In split-pane layouts, navigation components shrink the leading pane, so the spacer remains centered
+link
+Copy link
+Additional panes
+link
+Copy link
+The extra-large breakpoint supports using a standard side sheet as a third pane. When the side sheet is present, the navigation rail can remain visible, collapse, or hide completely. Don't use more than three panes.
+Note: Fixed panes in this window size are recommended to be 412dp, but side sheets have a default maximum width of 400dp.
+link
+Copy link
+Standard side sheet (third pane)
+link
+Copy link
+Spacing
+link
+Copy link
+Large and extra-large layouts have a leading and trailing margin of 24dp.
+The spacer between panes is 24dp.
+Use 24dp for margins and spacers in large and extra-large layouts
+link
+Copy link
+Special considerations
+link
+Copy link
+Large and extra-large layouts will need to transition dynamically to a smaller layout when:
+The app goes from full-screen to split-screen
+Multi-window mode is initiated
+A free-form window is resized
+Pay attention to typographic elements such as line length to ensure readability on large and extra-large layouts.
+Consider how a large layout should change at smaller breakpoints
+arrow_left_alt
+Previous
+Breakpoints: Expanded
+Up next
+arrow_right_alt
+Bidirectionality & RTL
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

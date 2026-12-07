@@ -1,0 +1,82 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Develop
+Implement Material Design with code and developer documentation for Jetpack Compose, Android Views, Flutter, and the web
+link
+Copy link
+Announcements
+The latest in Material development
+link
+Copy link
+Nov 18, 2026
+Compose Material 3 1.5.0 is stable
+Build production-ready UIs with expressive components, theming, and improved accessibility
+May 19, 2026
+Material Android is Compose-first
+Material Android is all-in on Compose. Read about upcoming Material Compose features like stable Expressive components
+link
+Copy link
+Material platforms
+link
+Copy link
+The Material Compose library is built in-house, so it receives the latest Material updates first. It’s the recommended platform for developing on Android.
+link
+Copy link
+Jetpack Compose
+Jetpack Compose is the recommended toolkit for building Material UI on Android. Get developer documentation, tutorials, and feature highlights to build with Material for Android using Jetpack Compose.
+link
+Copy link
+The Material Flutter library is actively maintained by the Flutter team and receives periodic Material updates.
+link
+Copy link
+Flutter
+Flutter offers the best Material support for multi-platform app development. Get developer documentation to build with Material for Flutter.
+link
+Copy link
+Additional platforms
+Material’s Android Views (MDC-Android) and web libraries are in maintenance mode. They’re still available to use, but are not receiving feature updates from Material.
+link
+Copy link
+Android Views (MDC-Android)
+Developer documentation to build with Material for Android Views.
+Web
+Developer documentation to build with Material in any web framework.
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

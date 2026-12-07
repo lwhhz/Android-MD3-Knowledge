@@ -1,0 +1,136 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+FAB menu
+The floating action button (FAB) menu opens from a FAB to display multiple related actions
+Resources
+android
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+FAB menu
+Use cases
+Interaction & style
+Initial focus
+Keyboard navigation
+Labeling elements
+link
+Copy link
+Use cases
+link
+Copy link
+People should be able to do the following using assistive technology:
+Navigate and interact with the FAB menu
+Ensure focus is correct when navigating through the menu
+link
+Copy link
+Interaction & style
+link
+Copy link
+FAB menu elements meet the minimum target size of 48dp.
+FAB menus have 48x48dp minimum width and sufficient spacing by default
+link
+Copy link
+When the FAB menu can scroll, make sure the items scroll behind the close button.
+The close button should always be easy to access and unobstructed.
+check
+Do
+Allow the menu items to scroll behind the close button
+close
+Don’t
+Don’t obstruct the close button in short screens like horizontal orientation
+link
+Copy link
+Initial focus
+link
+Copy link
+When the FAB is selected, the FAB menu opens, and initial focus remains on the close button, which takes the place of the original FAB.
+Then the focus moves from the top menu item to the bottom.
+Focus lands on the close button. People can then navigate through all the items.
+Close button
+First menu item
+Second menu item
+Third menu item
+link
+Copy link
+Keyboard navigation
+link
+Copy link
+Keys
+Actions
+Tab
+Navigate to the next interactive element
+Space or Enter
+Activate the focused button or item
+link
+Copy link
+Labeling elements
+link
+Copy link
+Android
+On Android, a FAB menu’s close button should include a state to tell screen readers what action will occur when it's toggled. The close button should be labeled:
+Label: Toggle menu
+Role: Button
+State: Expanded or collapsed
+On Android, the close button accessibility labels should include a toggle menu label, button role, and an expanded or collapsed state
+link
+Copy link
+FAB menu items should be labeled:
+Label: Match the item’s UI text, such as Reply all
+Role: Button
+Label FAB menu items to match their UI text, like Reply all, and use the button role
+link
+Copy link
+Web
+On web, a FAB menu is a combination of a FAB and a menu component. The FAB opens the menu. Follow the accessibility guidelines for FABs and menus.
+The FAB's accessibility label should describe the menu that the FAB will open.
+arrow_left_alt
+Previous
+FAB menu: Guidelines
+Up next
+arrow_right_alt
+FABs: Overview
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

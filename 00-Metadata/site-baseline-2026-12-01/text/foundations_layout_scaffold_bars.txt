@@ -1,0 +1,81 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Scaffold
+A fundamental UI design structure that provides a standard platform for assembling key components
+Overview
+Bars
+Rails
+Panes
+On this page
+Scaffold
+Bars
+link
+Copy link
+Bars
+link
+Copy link
+Bars frame the screen to help people navigate through a product. They typically contain an app bar or bottom navigation bar.
+Bars can span a single pane or across the full width of a window.
+link
+Copy link
+A navigation bar occupies the bottom bar region on mobile
+An app bar occupies the top bar region on the web
+link
+Copy link
+App bars are placed at the top of the screen to help people navigate, providing a title and 1–2 essential actions like search or back.
+The app bar sits at the top of the screen, outside of the safety region
+link
+Copy link
+Navigation bars let people switch between 3–5 primary UI views at compact or medium breakpoints.
+The navigation bar sits at the bottom of the screen, above the safety region
+link
+Copy link
+Safety region
+Bars are placed adjacent to the safety regions, which contain system UI elements.
+The safety region shouldn’t contain primary content.
+The safety region—at the top and bottom edges of the screen on compact devices—protect system UI elements
+arrow_left_alt
+Previous
+Scaffold: Overview
+Up next
+arrow_right_alt
+Scaffold: Rails
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

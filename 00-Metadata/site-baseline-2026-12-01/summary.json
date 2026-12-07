@@ -1,0 +1,2697 @@
+[
+ {
+  "url": "https://m3.material.io/blog/accessibility-awareness-day-2022",
+  "ok": true,
+  "chars": 3418,
+  "innerTextLen": 3437,
+  "ms": 7137
+ },
+ {
+  "url": "https://m3.material.io/blog/24-hour-clock-design-research",
+  "ok": true,
+  "chars": 8255,
+  "innerTextLen": 8297,
+  "ms": 7213
+ },
+ {
+  "url": "https://m3.material.io/blog/2023-google-fonts-redesign",
+  "ok": true,
+  "chars": 3481,
+  "innerTextLen": 3509,
+  "ms": 7232
+ },
+ {
+  "url": "https://m3.material.io/",
+  "ok": true,
+  "chars": 3777,
+  "innerTextLen": 3828,
+  "ms": 7233
+ },
+ {
+  "url": "https://m3.material.io/blog",
+  "ok": true,
+  "chars": 17208,
+  "innerTextLen": 17461,
+  "ms": 7233
+ },
+ {
+  "url": "https://m3.material.io/blog/5-steps-large-screen-apps",
+  "ok": true,
+  "chars": 13674,
+  "innerTextLen": 13753,
+  "ms": 7291
+ },
+ {
+  "url": "https://m3.material.io/blog/android-dark-theme-tutorial",
+  "ok": true,
+  "chars": 16609,
+  "innerTextLen": 17004,
+  "ms": 6970
+ },
+ {
+  "url": "https://m3.material.io/blog/android-material-motion",
+  "ok": true,
+  "chars": 13525,
+  "innerTextLen": 13850,
+  "ms": 6972
+ },
+ {
+  "url": "https://m3.material.io/blog/android-material-theme-type",
+  "ok": true,
+  "chars": 13460,
+  "innerTextLen": 13688,
+  "ms": 6967
+ },
+ {
+  "url": "https://m3.material.io/blog/android-material-theme-shape",
+  "ok": true,
+  "chars": 18879,
+  "innerTextLen": 19296,
+  "ms": 6968
+ },
+ {
+  "url": "https://m3.material.io/blog/android-material-theme-color",
+  "ok": true,
+  "chars": 15746,
+  "innerTextLen": 15968,
+  "ms": 7001
+ },
+ {
+  "url": "https://m3.material.io/blog/android-stable-release-1-10-0",
+  "ok": true,
+  "chars": 4494,
+  "innerTextLen": 4532,
+  "ms": 6971
+ },
+ {
+  "url": "https://m3.material.io/blog/android-stable-release-1-12-0",
+  "ok": true,
+  "chars": 9029,
+  "innerTextLen": 9127,
+  "ms": 6931
+ },
+ {
+  "url": "https://m3.material.io/blog/android-stable-release-1-2",
+  "ok": true,
+  "chars": 9035,
+  "innerTextLen": 9389,
+  "ms": 6933
+ },
+ {
+  "url": "https://m3.material.io/blog/android-stable-release-1-4",
+  "ok": true,
+  "chars": 6347,
+  "innerTextLen": 6703,
+  "ms": 6943
+ },
+ {
+  "url": "https://m3.material.io/blog/android-stable-release-1-5",
+  "ok": true,
+  "chars": 3948,
+  "innerTextLen": 4007,
+  "ms": 6945
+ },
+ {
+  "url": "https://m3.material.io/blog/android-stable-release-1-3-0",
+  "ok": true,
+  "chars": 8233,
+  "innerTextLen": 8434,
+  "ms": 6977
+ },
+ {
+  "url": "https://m3.material.io/blog/android-stable-release-1-6-1",
+  "ok": true,
+  "chars": 4466,
+  "innerTextLen": 4498,
+  "ms": 6919
+ },
+ {
+  "url": "https://m3.material.io/blog/android-stable-release-1-7-0",
+  "ok": true,
+  "chars": 3842,
+  "innerTextLen": 3873,
+  "ms": 6946
+ },
+ {
+  "url": "https://m3.material.io/blog/android-stable-release-1-9-0",
+  "ok": true,
+  "chars": 4382,
+  "innerTextLen": 4457,
+  "ms": 6991
+ },
+ {
+  "url": "https://m3.material.io/blog/android-stable-release-1-8-0",
+  "ok": true,
+  "chars": 4795,
+  "innerTextLen": 4830,
+  "ms": 7023
+ },
+ {
+  "url": "https://m3.material.io/blog/announcing-material-you",
+  "ok": true,
+  "chars": 8113,
+  "innerTextLen": 8173,
+  "ms": 6988
+ },
+ {
+  "url": "https://m3.material.io/blog/asset-people-2",
+  "ok": true,
+  "chars": 5505,
+  "innerTextLen": 5534,
+  "ms": 7067
+ },
+ {
+  "url": "https://m3.material.io/blog/asset-people-1",
+  "ok": true,
+  "chars": 6892,
+  "innerTextLen": 6931,
+  "ms": 7085
+ },
+ {
+  "url": "https://m3.material.io/blog/asset-people-3",
+  "ok": true,
+  "chars": 8768,
+  "innerTextLen": 8811,
+  "ms": 6963
+ },
+ {
+  "url": "https://m3.material.io/blog/atkinson-hyperlegible-design",
+  "ok": true,
+  "chars": 9023,
+  "innerTextLen": 9066,
+  "ms": 6946
+ },
+ {
+  "url": "https://m3.material.io/blog/dark-theme-design-tutorial-video",
+  "ok": true,
+  "chars": 1450,
+  "innerTextLen": 1464,
+  "ms": 6957
+ },
+ {
+  "url": "https://m3.material.io/blog/color-fonts-are-here",
+  "ok": true,
+  "chars": 6922,
+  "innerTextLen": 6963,
+  "ms": 6991
+ },
+ {
+  "url": "https://m3.material.io/blog/derek-brahney-interview",
+  "ok": true,
+  "chars": 5790,
+  "innerTextLen": 5838,
+  "ms": 6896
+ },
+ {
+  "url": "https://m3.material.io/blog/data-visualization-accessibility",
+  "ok": true,
+  "chars": 7184,
+  "innerTextLen": 7223,
+  "ms": 6945
+ },
+ {
+  "url": "https://m3.material.io/blog/design-material-theme-color",
+  "ok": true,
+  "chars": 8170,
+  "innerTextLen": 8217,
+  "ms": 6964
+ },
+ {
+  "url": "https://m3.material.io/blog/design-material-theme-shape",
+  "ok": true,
+  "chars": 5810,
+  "innerTextLen": 5845,
+  "ms": 7044
+ },
+ {
+  "url": "https://m3.material.io/blog/design-material-theme-type",
+  "ok": true,
+  "chars": 8415,
+  "innerTextLen": 8461,
+  "ms": 7000
+ },
+ {
+  "url": "https://m3.material.io/blog/designing-text-visual-acuity-research",
+  "ok": true,
+  "chars": 20949,
+  "innerTextLen": 21045,
+  "ms": 6970
+ },
+ {
+  "url": "https://m3.material.io/blog/designtocode",
+  "ok": true,
+  "chars": 3865,
+  "innerTextLen": 3887,
+  "ms": 6939
+ },
+ {
+  "url": "https://m3.material.io/blog/designer-toolbox-figma-android-studio-relay",
+  "ok": true,
+  "chars": 7806,
+  "innerTextLen": 7843,
+  "ms": 7189
+ },
+ {
+  "url": "https://m3.material.io/blog/device-metrics",
+  "ok": true,
+  "chars": 6689,
+  "innerTextLen": 6739,
+  "ms": 6972
+ },
+ {
+  "url": "https://m3.material.io/blog/digital-wellbeing-face-retouching",
+  "ok": true,
+  "chars": 7256,
+  "innerTextLen": 7291,
+  "ms": 7002
+ },
+ {
+  "url": "https://m3.material.io/blog/digital-wellbeing-design-systems",
+  "ok": true,
+  "chars": 8021,
+  "innerTextLen": 8054,
+  "ms": 7004
+ },
+ {
+  "url": "https://m3.material.io/blog/dynamic-color-harmony",
+  "ok": true,
+  "chars": 9302,
+  "innerTextLen": 9343,
+  "ms": 7033
+ },
+ {
+  "url": "https://m3.material.io/blog/digital-wellbeing-ux-principles",
+  "ok": true,
+  "chars": 6449,
+  "innerTextLen": 6483,
+  "ms": 7058
+ },
+ {
+  "url": "https://m3.material.io/blog/finding-ethical-design",
+  "ok": true,
+  "chars": 5239,
+  "innerTextLen": 5274,
+  "ms": 6952
+ },
+ {
+  "url": "https://m3.material.io/blog/fonts-are-software-video",
+  "ok": true,
+  "chars": 2148,
+  "innerTextLen": 2167,
+  "ms": 6976
+ },
+ {
+  "url": "https://m3.material.io/blog/google-design-tutorial-video",
+  "ok": true,
+  "chars": 1221,
+  "innerTextLen": 1234,
+  "ms": 6951
+ },
+ {
+  "url": "https://m3.material.io/blog/get-google-fonts-update",
+  "ok": true,
+  "chars": 5248,
+  "innerTextLen": 5281,
+  "ms": 6986
+ },
+ {
+  "url": "https://m3.material.io/blog/google-fonts-dark-theme",
+  "ok": true,
+  "chars": 7646,
+  "innerTextLen": 7686,
+  "ms": 7008
+ },
+ {
+  "url": "https://m3.material.io/blog/google-fonts-knowledge",
+  "ok": true,
+  "chars": 3300,
+  "innerTextLen": 3318,
+  "ms": 7098
+ },
+ {
+  "url": "https://m3.material.io/blog/google-fonts-material-icons",
+  "ok": true,
+  "chars": 3582,
+  "innerTextLen": 3617,
+  "ms": 7018
+ },
+ {
+  "url": "https://m3.material.io/blog/google-io-2024",
+  "ok": true,
+  "chars": 3757,
+  "innerTextLen": 3790,
+  "ms": 6990
+ },
+ {
+  "url": "https://m3.material.io/blog/google-fonts-pairing-figma",
+  "ok": true,
+  "chars": 4481,
+  "innerTextLen": 4507,
+  "ms": 6993
+ },
+ {
+  "url": "https://m3.material.io/blog/google-material-custom-theme",
+  "ok": true,
+  "chars": 10099,
+  "innerTextLen": 10139,
+  "ms": 6962
+ },
+ {
+  "url": "https://m3.material.io/blog/how-to-gemini-app-compose-material-design-3",
+  "ok": true,
+  "chars": 13574,
+  "innerTextLen": 13664,
+  "ms": 6949
+ },
+ {
+  "url": "https://m3.material.io/blog/get-started",
+  "ok": true,
+  "chars": 789,
+  "innerTextLen": 800,
+  "ms": 15130
+ },
+ {
+  "url": "https://m3.material.io/blog/how-to-make-text-more-accessible",
+  "ok": true,
+  "chars": 6999,
+  "innerTextLen": 7101,
+  "ms": 7001
+ },
+ {
+  "url": "https://m3.material.io/blog/interview-oddfellows-m3-art-style",
+  "ok": true,
+  "chars": 6788,
+  "innerTextLen": 6822,
+  "ms": 6977
+ },
+ {
+  "url": "https://m3.material.io/blog/inclusive-imagery-at-google",
+  "ok": true,
+  "chars": 7201,
+  "innerTextLen": 7229,
+  "ms": 6979
+ },
+ {
+  "url": "https://m3.material.io/blog/introducing-symbols",
+  "ok": true,
+  "chars": 6884,
+  "innerTextLen": 6927,
+  "ms": 6977
+ },
+ {
+  "url": "https://m3.material.io/blog/jamie-chung-photography-interview",
+  "ok": true,
+  "chars": 5713,
+  "innerTextLen": 5761,
+  "ms": 7002
+ },
+ {
+  "url": "https://m3.material.io/blog/jetpack-compose-beta",
+  "ok": true,
+  "chars": 10059,
+  "innerTextLen": 10536,
+  "ms": 6958
+ },
+ {
+  "url": "https://m3.material.io/blog/jetpack-compose-catalog",
+  "ok": true,
+  "chars": 4129,
+  "innerTextLen": 4167,
+  "ms": 7017
+ },
+ {
+  "url": "https://m3.material.io/blog/material-3-carousel-research-design",
+  "ok": true,
+  "chars": 11602,
+  "innerTextLen": 11645,
+  "ms": 6955
+ },
+ {
+  "url": "https://m3.material.io/blog/m3-a11y",
+  "ok": true,
+  "chars": 3295,
+  "innerTextLen": 3326,
+  "ms": 7016
+ },
+ {
+  "url": "https://m3.material.io/blog/localization-principles-techniques",
+  "ok": true,
+  "chars": 11572,
+  "innerTextLen": 11637,
+  "ms": 7019
+ },
+ {
+  "url": "https://m3.material.io/blog/material-3-compose-1-1",
+  "ok": true,
+  "chars": 12227,
+  "innerTextLen": 12924,
+  "ms": 6958
+ },
+ {
+  "url": "https://m3.material.io/blog/material-3-compose-1-2",
+  "ok": true,
+  "chars": 3957,
+  "innerTextLen": 3992,
+  "ms": 6988
+ },
+ {
+  "url": "https://m3.material.io/blog/material-3-compose-1-3",
+  "ok": true,
+  "chars": 11149,
+  "innerTextLen": 12126,
+  "ms": 6941
+ },
+ {
+  "url": "https://m3.material.io/blog/material-3-compose-stable",
+  "ok": true,
+  "chars": 9315,
+  "innerTextLen": 9818,
+  "ms": 6977
+ },
+ {
+  "url": "https://m3.material.io/blog/material-3-figma-design-kit",
+  "ok": true,
+  "chars": 3441,
+  "innerTextLen": 3471,
+  "ms": 6976
+ },
+ {
+  "url": "https://m3.material.io/blog/material-3-slot-components-figma",
+  "ok": true,
+  "chars": 4792,
+  "innerTextLen": 4827,
+  "ms": 6976
+ },
+ {
+  "url": "https://m3.material.io/blog/material-ads-2022",
+  "ok": true,
+  "chars": 4406,
+  "innerTextLen": 4442,
+  "ms": 7018
+ },
+ {
+  "url": "https://m3.material.io/blog/material-density-web",
+  "ok": true,
+  "chars": 6177,
+  "innerTextLen": 6231,
+  "ms": 6956
+ },
+ {
+  "url": "https://m3.material.io/blog/material-design-2022-roundup",
+  "ok": true,
+  "chars": 9984,
+  "innerTextLen": 10032,
+  "ms": 6978
+ },
+ {
+  "url": "https://m3.material.io/blog/material-design-awards-2021",
+  "ok": true,
+  "chars": 5029,
+  "innerTextLen": 5075,
+  "ms": 6959
+ },
+ {
+  "url": "https://m3.material.io/blog/material-design-blog-welcome",
+  "ok": true,
+  "chars": 2910,
+  "innerTextLen": 2946,
+  "ms": 6987
+ },
+ {
+  "url": "https://m3.material.io/blog/material-design-for-large-screens",
+  "ok": true,
+  "chars": 6989,
+  "innerTextLen": 7032,
+  "ms": 7004
+ },
+ {
+  "url": "https://m3.material.io/blog/material-design-wordpress-plugin",
+  "ok": true,
+  "chars": 3790,
+  "innerTextLen": 3821,
+  "ms": 6963
+ },
+ {
+  "url": "https://m3.material.io/blog/material-design-wordpress-plugin-030",
+  "ok": true,
+  "chars": 2874,
+  "innerTextLen": 2904,
+  "ms": 6952
+ },
+ {
+  "url": "https://m3.material.io/blog/material-design-xr-dev-preview",
+  "ok": true,
+  "chars": 7687,
+  "innerTextLen": 7734,
+  "ms": 6990
+ },
+ {
+  "url": "https://m3.material.io/blog/material-design-youtube-channel",
+  "ok": true,
+  "chars": 1868,
+  "innerTextLen": 1882,
+  "ms": 6992
+ },
+ {
+  "url": "https://m3.material.io/blog/material-google-io21",
+  "ok": true,
+  "chars": 5223,
+  "innerTextLen": 5280,
+  "ms": 6948
+ },
+ {
+  "url": "https://m3.material.io/blog/material-google-io22",
+  "ok": true,
+  "chars": 4871,
+  "innerTextLen": 4921,
+  "ms": 7056
+ },
+ {
+  "url": "https://m3.material.io/blog/material-google-io23",
+  "ok": true,
+  "chars": 5368,
+  "innerTextLen": 5403,
+  "ms": 6979
+ },
+ {
+  "url": "https://m3.material.io/blog/material-icons-sehee-lee-interview",
+  "ok": true,
+  "chars": 10036,
+  "innerTextLen": 10082,
+  "ms": 6960
+ },
+ {
+  "url": "https://m3.material.io/blog/material-io-redesign",
+  "ok": true,
+  "chars": 9587,
+  "innerTextLen": 9653,
+  "ms": 6988
+ },
+ {
+  "url": "https://m3.material.io/blog/material-partner-studies",
+  "ok": true,
+  "chars": 10111,
+  "innerTextLen": 10156,
+  "ms": 6976
+ },
+ {
+  "url": "https://m3.material.io/blog/material-theme-builder",
+  "ok": true,
+  "chars": 6081,
+  "innerTextLen": 6118,
+  "ms": 7004
+ },
+ {
+  "url": "https://m3.material.io/blog/material-theme-builder-2-color-match",
+  "ok": true,
+  "chars": 5379,
+  "innerTextLen": 5417,
+  "ms": 7005
+ },
+ {
+  "url": "https://m3.material.io/blog/material-you-large-screens",
+  "ok": true,
+  "chars": 4874,
+  "innerTextLen": 4907,
+  "ms": 6959
+ },
+ {
+  "url": "https://m3.material.io/blog/mda-2020-winners",
+  "ok": true,
+  "chars": 6299,
+  "innerTextLen": 6330,
+  "ms": 6954
+ },
+ {
+  "url": "https://m3.material.io/blog/mda-2021-winners",
+  "ok": true,
+  "chars": 6973,
+  "innerTextLen": 7008,
+  "ms": 6995
+ },
+ {
+  "url": "https://m3.material.io/blog/migrate-android-material-components",
+  "ok": true,
+  "chars": 28322,
+  "innerTextLen": 28680,
+  "ms": 6993
+ },
+ {
+  "url": "https://m3.material.io/blog/migrating-material-3",
+  "ok": true,
+  "chars": 11293,
+  "innerTextLen": 11708,
+  "ms": 7038
+ },
+ {
+  "url": "https://m3.material.io/blog/motion-research-container-transform",
+  "ok": true,
+  "chars": 4930,
+  "innerTextLen": 4957,
+  "ms": 6991
+ },
+ {
+  "url": "https://m3.material.io/blog/noto-announcement",
+  "ok": true,
+  "chars": 4818,
+  "innerTextLen": 4841,
+  "ms": 7005
+ },
+ {
+  "url": "https://m3.material.io/blog/readability-consortium",
+  "ok": true,
+  "chars": 3861,
+  "innerTextLen": 3880,
+  "ms": 6967
+ },
+ {
+  "url": "https://m3.material.io/blog/readability-research",
+  "ok": true,
+  "chars": 13971,
+  "innerTextLen": 14022,
+  "ms": 7045
+ },
+ {
+  "url": "https://m3.material.io/blog/readex-pro-legibility-arabic-type-design",
+  "ok": true,
+  "chars": 15845,
+  "innerTextLen": 15923,
+  "ms": 6984
+ },
+ {
+  "url": "https://m3.material.io/blog/reduce-reflow-with-web-fonts",
+  "ok": true,
+  "chars": 5735,
+  "innerTextLen": 5768,
+  "ms": 6984
+ },
+ {
+  "url": "https://m3.material.io/blog/relay-in-alpha",
+  "ok": true,
+  "chars": 2892,
+  "innerTextLen": 2914,
+  "ms": 6988
+ },
+ {
+  "url": "https://m3.material.io/blog/relay-ravn-case-study",
+  "ok": true,
+  "chars": 6558,
+  "innerTextLen": 6587,
+  "ms": 6974
+ },
+ {
+  "url": "https://m3.material.io/blog/research-state-of-design-systems-2020",
+  "ok": true,
+  "chars": 13663,
+  "innerTextLen": 13741,
+  "ms": 7050
+ },
+ {
+  "url": "https://m3.material.io/blog/roboto-flex",
+  "ok": true,
+  "chars": 14910,
+  "innerTextLen": 15006,
+  "ms": 6995
+ },
+ {
+  "url": "https://m3.material.io/blog/roboto-serif",
+  "ok": true,
+  "chars": 8531,
+  "innerTextLen": 8568,
+  "ms": 6980
+ },
+ {
+  "url": "https://m3.material.io/blog/science-of-color-design",
+  "ok": true,
+  "chars": 13030,
+  "innerTextLen": 13086,
+  "ms": 6995
+ },
+ {
+  "url": "https://m3.material.io/blog/shantell-martin-variable-font",
+  "ok": true,
+  "chars": 17363,
+  "innerTextLen": 17470,
+  "ms": 7024
+ },
+ {
+  "url": "https://m3.material.io/blog/sil-typefaces",
+  "ok": true,
+  "chars": 12123,
+  "innerTextLen": 12191,
+  "ms": 6951
+ },
+ {
+  "url": "https://m3.material.io/blog/start-building-with-material-you",
+  "ok": true,
+  "chars": 6885,
+  "innerTextLen": 6917,
+  "ms": 6974
+ },
+ {
+  "url": "https://m3.material.io/blog/ten-steps-ios-android-design",
+  "ok": true,
+  "chars": 10478,
+  "innerTextLen": 10540,
+  "ms": 6985
+ },
+ {
+  "url": "https://m3.material.io/blog/testing-material-3",
+  "ok": true,
+  "chars": 9769,
+  "innerTextLen": 9824,
+  "ms": 6986
+ },
+ {
+  "url": "https://m3.material.io/blog/tone-based-surface-color-m3",
+  "ok": true,
+  "chars": 3395,
+  "innerTextLen": 3420,
+  "ms": 6955
+ },
+ {
+  "url": "https://m3.material.io/blog/whats-new-design-kit",
+  "ok": true,
+  "chars": 5012,
+  "innerTextLen": 5054,
+  "ms": 6933
+ },
+ {
+  "url": "https://m3.material.io/blog/search.html",
+  "ok": true,
+  "chars": 789,
+  "innerTextLen": 800,
+  "ms": 15100
+ },
+ {
+  "url": "https://m3.material.io/blog/why-we-recommend-material-design-components-android",
+  "ok": true,
+  "chars": 5778,
+  "innerTextLen": 5835,
+  "ms": 6996
+ },
+ {
+  "url": "https://m3.material.io/blog/year-in-the-life-material-design-advocate",
+  "ok": true,
+  "chars": 11419,
+  "innerTextLen": 11461,
+  "ms": 6971
+ },
+ {
+  "url": "https://m3.material.io/components",
+  "ok": true,
+  "chars": 4140,
+  "innerTextLen": 4221,
+  "ms": 6959
+ },
+ {
+  "url": "https://m3.material.io/components/all-buttons",
+  "ok": true,
+  "chars": 4927,
+  "innerTextLen": 5139,
+  "ms": 6957
+ },
+ {
+  "url": "https://m3.material.io/components/app-bars/accessibility",
+  "ok": true,
+  "chars": 3637,
+  "innerTextLen": 3682,
+  "ms": 6962
+ },
+ {
+  "url": "https://m3.material.io/components/app-bars/guidelines",
+  "ok": true,
+  "chars": 10602,
+  "innerTextLen": 10797,
+  "ms": 6968
+ },
+ {
+  "url": "https://m3.material.io/components/app-bars/overview",
+  "ok": true,
+  "chars": 3379,
+  "innerTextLen": 3449,
+  "ms": 7354
+ },
+ {
+  "url": "https://m3.material.io/components/badges/accessibility",
+  "ok": true,
+  "chars": 2401,
+  "innerTextLen": 2426,
+  "ms": 6947
+ },
+ {
+  "url": "https://m3.material.io/components/app-bars/specs",
+  "ok": true,
+  "chars": 7176,
+  "innerTextLen": 7396,
+  "ms": 7787
+ },
+ {
+  "url": "https://m3.material.io/building-with-m3-expressive",
+  "ok": true,
+  "chars": 789,
+  "innerTextLen": 800,
+  "ms": 15098
+ },
+ {
+  "url": "https://m3.material.io/components/badges/guidelines",
+  "ok": true,
+  "chars": 4037,
+  "innerTextLen": 4099,
+  "ms": 6938
+ },
+ {
+  "url": "https://m3.material.io/components/badges/overview",
+  "ok": true,
+  "chars": 1829,
+  "innerTextLen": 1867,
+  "ms": 6973
+ },
+ {
+  "url": "https://m3.material.io/components/badges/specs",
+  "ok": true,
+  "chars": 3434,
+  "innerTextLen": 3537,
+  "ms": 6966
+ },
+ {
+  "url": "https://m3.material.io/components/bottom-sheets/accessibility",
+  "ok": true,
+  "chars": 2479,
+  "innerTextLen": 2507,
+  "ms": 7039
+ },
+ {
+  "url": "https://m3.material.io/components/bottom-sheets/guidelines",
+  "ok": true,
+  "chars": 8144,
+  "innerTextLen": 8241,
+  "ms": 7052
+ },
+ {
+  "url": "https://m3.material.io/components/bottom-sheets/specs",
+  "ok": true,
+  "chars": 2580,
+  "innerTextLen": 2646,
+  "ms": 7033
+ },
+ {
+  "url": "https://m3.material.io/components/bottom-sheets/overview",
+  "ok": true,
+  "chars": 1879,
+  "innerTextLen": 1913,
+  "ms": 7090
+ },
+ {
+  "url": "https://m3.material.io/components/button-groups/accessibility",
+  "ok": true,
+  "chars": 2447,
+  "innerTextLen": 2505,
+  "ms": 7037
+ },
+ {
+  "url": "https://m3.material.io/components/button-groups/guidelines",
+  "ok": true,
+  "chars": 6525,
+  "innerTextLen": 6620,
+  "ms": 6978
+ },
+ {
+  "url": "https://m3.material.io/components/button-groups/overview",
+  "ok": true,
+  "chars": 2221,
+  "innerTextLen": 2266,
+  "ms": 6942
+ },
+ {
+  "url": "https://m3.material.io/components/buttons/accessibility",
+  "ok": true,
+  "chars": 2677,
+  "innerTextLen": 2710,
+  "ms": 6977
+ },
+ {
+  "url": "https://m3.material.io/components/buttons/guidelines",
+  "ok": true,
+  "chars": 11172,
+  "innerTextLen": 11335,
+  "ms": 6956
+ },
+ {
+  "url": "https://m3.material.io/components/button-groups/specs",
+  "ok": true,
+  "chars": 5691,
+  "innerTextLen": 5866,
+  "ms": 7475
+ },
+ {
+  "url": "https://m3.material.io/components/buttons/overview",
+  "ok": true,
+  "chars": 2973,
+  "innerTextLen": 3055,
+  "ms": 6960
+ },
+ {
+  "url": "https://m3.material.io/components/buttons/specs",
+  "ok": true,
+  "chars": 6315,
+  "innerTextLen": 6663,
+  "ms": 6924
+ },
+ {
+  "url": "https://m3.material.io/components/cards/accessibility",
+  "ok": true,
+  "chars": 4904,
+  "innerTextLen": 4979,
+  "ms": 6966
+ },
+ {
+  "url": "https://m3.material.io/components/cards/guidelines",
+  "ok": true,
+  "chars": 11630,
+  "innerTextLen": 11812,
+  "ms": 6955
+ },
+ {
+  "url": "https://m3.material.io/components/cards/overview",
+  "ok": true,
+  "chars": 1917,
+  "innerTextLen": 1956,
+  "ms": 7435
+ },
+ {
+  "url": "https://m3.material.io/components/cards/specs",
+  "ok": true,
+  "chars": 3770,
+  "innerTextLen": 3826,
+  "ms": 7741
+ },
+ {
+  "url": "https://m3.material.io/components/carousel/accessibility",
+  "ok": true,
+  "chars": 4935,
+  "innerTextLen": 4996,
+  "ms": 6938
+ },
+ {
+  "url": "https://m3.material.io/components/carousel/guidelines",
+  "ok": true,
+  "chars": 9595,
+  "innerTextLen": 9716,
+  "ms": 6995
+ },
+ {
+  "url": "https://m3.material.io/components/carousel/overview",
+  "ok": true,
+  "chars": 3325,
+  "innerTextLen": 3385,
+  "ms": 6942
+ },
+ {
+  "url": "https://m3.material.io/components/carousel/specs",
+  "ok": true,
+  "chars": 5581,
+  "innerTextLen": 5637,
+  "ms": 7170
+ },
+ {
+  "url": "https://m3.material.io/components/checkbox/accessibility",
+  "ok": true,
+  "chars": 3065,
+  "innerTextLen": 3099,
+  "ms": 7099
+ },
+ {
+  "url": "https://m3.material.io/components/checkbox/guidelines",
+  "ok": true,
+  "chars": 3480,
+  "innerTextLen": 3528,
+  "ms": 6944
+ },
+ {
+  "url": "https://m3.material.io/components/checkbox/overview",
+  "ok": true,
+  "chars": 1805,
+  "innerTextLen": 1840,
+  "ms": 6961
+ },
+ {
+  "url": "https://m3.material.io/components/checkbox/specs",
+  "ok": true,
+  "chars": 2524,
+  "innerTextLen": 2591,
+  "ms": 6988
+ },
+ {
+  "url": "https://m3.material.io/components/chips/accessibility",
+  "ok": true,
+  "chars": 5728,
+  "innerTextLen": 5913,
+  "ms": 6994
+ },
+ {
+  "url": "https://m3.material.io/components/chips/guidelines",
+  "ok": true,
+  "chars": 13502,
+  "innerTextLen": 13773,
+  "ms": 6969
+ },
+ {
+  "url": "https://m3.material.io/components/chips/overview",
+  "ok": true,
+  "chars": 2192,
+  "innerTextLen": 2236,
+  "ms": 6932
+ },
+ {
+  "url": "https://m3.material.io/components/chips/specs",
+  "ok": true,
+  "chars": 6105,
+  "innerTextLen": 6226,
+  "ms": 6971
+ },
+ {
+  "url": "https://m3.material.io/components/date-pickers/accessibility",
+  "ok": true,
+  "chars": 6325,
+  "innerTextLen": 6391,
+  "ms": 7001
+ },
+ {
+  "url": "https://m3.material.io/components/date-pickers/guidelines",
+  "ok": true,
+  "chars": 7724,
+  "innerTextLen": 7837,
+  "ms": 6955
+ },
+ {
+  "url": "https://m3.material.io/components/date-pickers/overview",
+  "ok": true,
+  "chars": 2317,
+  "innerTextLen": 2357,
+  "ms": 6996
+ },
+ {
+  "url": "https://m3.material.io/components/date-pickers/specs",
+  "ok": true,
+  "chars": 5663,
+  "innerTextLen": 5729,
+  "ms": 7322
+ },
+ {
+  "url": "https://m3.material.io/components/dialogs/accessibility",
+  "ok": true,
+  "chars": 4210,
+  "innerTextLen": 4251,
+  "ms": 7089
+ },
+ {
+  "url": "https://m3.material.io/components/dialogs/guidelines",
+  "ok": true,
+  "chars": 12045,
+  "innerTextLen": 12194,
+  "ms": 7125
+ },
+ {
+  "url": "https://m3.material.io/components/dialogs/overview",
+  "ok": true,
+  "chars": 1968,
+  "innerTextLen": 2004,
+  "ms": 6925
+ },
+ {
+  "url": "https://m3.material.io/components/dialogs/specs",
+  "ok": true,
+  "chars": 3586,
+  "innerTextLen": 3649,
+  "ms": 7837
+ },
+ {
+  "url": "https://m3.material.io/components/divider/guidelines",
+  "ok": true,
+  "chars": 3559,
+  "innerTextLen": 3616,
+  "ms": 6973
+ },
+ {
+  "url": "https://m3.material.io/components/divider/overview",
+  "ok": true,
+  "chars": 1711,
+  "innerTextLen": 1743,
+  "ms": 6990
+ },
+ {
+  "url": "https://m3.material.io/components/divider/specs",
+  "ok": true,
+  "chars": 2017,
+  "innerTextLen": 2039,
+  "ms": 6975
+ },
+ {
+  "url": "https://m3.material.io/components/extended-fab/accessibility",
+  "ok": true,
+  "chars": 3169,
+  "innerTextLen": 3208,
+  "ms": 6984
+ },
+ {
+  "url": "https://m3.material.io/components/extended-fab/guidelines",
+  "ok": true,
+  "chars": 6906,
+  "innerTextLen": 7030,
+  "ms": 6979
+ },
+ {
+  "url": "https://m3.material.io/components/extended-fab/overview",
+  "ok": true,
+  "chars": 2841,
+  "innerTextLen": 2903,
+  "ms": 6955
+ },
+ {
+  "url": "https://m3.material.io/components/divider/accessibility",
+  "ok": true,
+  "chars": 1111,
+  "innerTextLen": 1127,
+  "ms": 15112
+ },
+ {
+  "url": "https://m3.material.io/components/fab-menu/accessibility",
+  "ok": true,
+  "chars": 3194,
+  "innerTextLen": 3261,
+  "ms": 6936
+ },
+ {
+  "url": "https://m3.material.io/components/extended-fab/specs",
+  "ok": true,
+  "chars": 5618,
+  "innerTextLen": 5770,
+  "ms": 8279
+ },
+ {
+  "url": "https://m3.material.io/components/fab-menu/guidelines",
+  "ok": true,
+  "chars": 5919,
+  "innerTextLen": 6024,
+  "ms": 6948
+ },
+ {
+  "url": "https://m3.material.io/components/fab-menu/overview",
+  "ok": true,
+  "chars": 2323,
+  "innerTextLen": 2361,
+  "ms": 6949
+ },
+ {
+  "url": "https://m3.material.io/components/fab-menu/specs",
+  "ok": true,
+  "chars": 3831,
+  "innerTextLen": 3947,
+  "ms": 6973
+ },
+ {
+  "url": "https://m3.material.io/components/floating-action-button/accessibility",
+  "ok": true,
+  "chars": 3558,
+  "innerTextLen": 3630,
+  "ms": 6955
+ },
+ {
+  "url": "https://m3.material.io/components/floating-action-button/guidelines",
+  "ok": true,
+  "chars": 6519,
+  "innerTextLen": 6622,
+  "ms": 6941
+ },
+ {
+  "url": "https://m3.material.io/components/floating-action-button/overview",
+  "ok": true,
+  "chars": 2622,
+  "innerTextLen": 2697,
+  "ms": 6946
+ },
+ {
+  "url": "https://m3.material.io/components/floating-action-button/specs",
+  "ok": true,
+  "chars": 4333,
+  "innerTextLen": 4476,
+  "ms": 6998
+ },
+ {
+  "url": "https://m3.material.io/components/icon-buttons/accessibility",
+  "ok": true,
+  "chars": 2929,
+  "innerTextLen": 2963,
+  "ms": 6984
+ },
+ {
+  "url": "https://m3.material.io/components/icon-buttons/guidelines",
+  "ok": true,
+  "chars": 7007,
+  "innerTextLen": 7108,
+  "ms": 6975
+ },
+ {
+  "url": "https://m3.material.io/components/icon-buttons/overview",
+  "ok": true,
+  "chars": 2777,
+  "innerTextLen": 2853,
+  "ms": 7487
+ },
+ {
+  "url": "https://m3.material.io/components/icon-buttons/specs",
+  "ok": true,
+  "chars": 6553,
+  "innerTextLen": 6897,
+  "ms": 7751
+ },
+ {
+  "url": "https://m3.material.io/components/lists/accessibility",
+  "ok": true,
+  "chars": 6767,
+  "innerTextLen": 7035,
+  "ms": 6967
+ },
+ {
+  "url": "https://m3.material.io/components/lists/guidelines",
+  "ok": true,
+  "chars": 11485,
+  "innerTextLen": 11686,
+  "ms": 6957
+ },
+ {
+  "url": "https://m3.material.io/components/lists/overview",
+  "ok": true,
+  "chars": 2922,
+  "innerTextLen": 2997,
+  "ms": 6938
+ },
+ {
+  "url": "https://m3.material.io/components/lists/specs",
+  "ok": true,
+  "chars": 10400,
+  "innerTextLen": 10858,
+  "ms": 7845
+ },
+ {
+  "url": "https://m3.material.io/components/loading-indicator/accessibility",
+  "ok": true,
+  "chars": 2708,
+  "innerTextLen": 2737,
+  "ms": 7028
+ },
+ {
+  "url": "https://m3.material.io/components/loading-indicator/guidelines",
+  "ok": true,
+  "chars": 6664,
+  "innerTextLen": 6756,
+  "ms": 6985
+ },
+ {
+  "url": "https://m3.material.io/components/loading-indicator/overview",
+  "ok": true,
+  "chars": 2220,
+  "innerTextLen": 2265,
+  "ms": 6936
+ },
+ {
+  "url": "https://m3.material.io/components/loading-indicator/specs",
+  "ok": true,
+  "chars": 2416,
+  "innerTextLen": 2522,
+  "ms": 6952
+ },
+ {
+  "url": "https://m3.material.io/components/menus/accessibility",
+  "ok": true,
+  "chars": 4241,
+  "innerTextLen": 4335,
+  "ms": 6921
+ },
+ {
+  "url": "https://m3.material.io/components/menus/overview",
+  "ok": true,
+  "chars": 2726,
+  "innerTextLen": 2784,
+  "ms": 6952
+ },
+ {
+  "url": "https://m3.material.io/components/menus/guidelines",
+  "ok": true,
+  "chars": 9550,
+  "innerTextLen": 9706,
+  "ms": 6973
+ },
+ {
+  "url": "https://m3.material.io/components/navigation-bar/accessibility",
+  "ok": true,
+  "chars": 4133,
+  "innerTextLen": 4185,
+  "ms": 6996
+ },
+ {
+  "url": "https://m3.material.io/components/menus/specs",
+  "ok": true,
+  "chars": 6345,
+  "innerTextLen": 6470,
+  "ms": 7087
+ },
+ {
+  "url": "https://m3.material.io/components/navigation-bar/guidelines",
+  "ok": true,
+  "chars": 9793,
+  "innerTextLen": 9936,
+  "ms": 6988
+ },
+ {
+  "url": "https://m3.material.io/components/navigation-bar/overview",
+  "ok": true,
+  "chars": 2867,
+  "innerTextLen": 2929,
+  "ms": 6935
+ },
+ {
+  "url": "https://m3.material.io/components/navigation-bar/specs",
+  "ok": true,
+  "chars": 5167,
+  "innerTextLen": 5349,
+  "ms": 6971
+ },
+ {
+  "url": "https://m3.material.io/components/navigation-drawer/accessibility",
+  "ok": true,
+  "chars": 4684,
+  "innerTextLen": 4728,
+  "ms": 7001
+ },
+ {
+  "url": "https://m3.material.io/components/navigation-drawer/guidelines",
+  "ok": true,
+  "chars": 10157,
+  "innerTextLen": 10282,
+  "ms": 7043
+ },
+ {
+  "url": "https://m3.material.io/components/navigation-drawer/overview",
+  "ok": true,
+  "chars": 2749,
+  "innerTextLen": 2794,
+  "ms": 7103
+ },
+ {
+  "url": "https://m3.material.io/components/navigation-drawer/specs",
+  "ok": true,
+  "chars": 3629,
+  "innerTextLen": 3693,
+  "ms": 6977
+ },
+ {
+  "url": "https://m3.material.io/components/navigation-rail/accessibility",
+  "ok": true,
+  "chars": 4590,
+  "innerTextLen": 4644,
+  "ms": 7004
+ },
+ {
+  "url": "https://m3.material.io/components/navigation-rail/guidelines",
+  "ok": true,
+  "chars": 11101,
+  "innerTextLen": 11255,
+  "ms": 6950
+ },
+ {
+  "url": "https://m3.material.io/components/navigation-rail/overview",
+  "ok": true,
+  "chars": 3164,
+  "innerTextLen": 3231,
+  "ms": 6981
+ },
+ {
+  "url": "https://m3.material.io/components/progress-indicators/accessibility",
+  "ok": true,
+  "chars": 3160,
+  "innerTextLen": 3198,
+  "ms": 6945
+ },
+ {
+  "url": "https://m3.material.io/components/navigation-rail/specs",
+  "ok": true,
+  "chars": 5564,
+  "innerTextLen": 5739,
+  "ms": 7377
+ },
+ {
+  "url": "https://m3.material.io/components/progress-indicators/guidelines",
+  "ok": true,
+  "chars": 8114,
+  "innerTextLen": 8231,
+  "ms": 7001
+ },
+ {
+  "url": "https://m3.material.io/components/progress-indicators/overview",
+  "ok": true,
+  "chars": 2910,
+  "innerTextLen": 2971,
+  "ms": 6964
+ },
+ {
+  "url": "https://m3.material.io/components/progress-indicators/specs",
+  "ok": true,
+  "chars": 3464,
+  "innerTextLen": 3615,
+  "ms": 6981
+ },
+ {
+  "url": "https://m3.material.io/components/radio-button/accessibility",
+  "ok": true,
+  "chars": 3710,
+  "innerTextLen": 3749,
+  "ms": 7014
+ },
+ {
+  "url": "https://m3.material.io/components/radio-button/guidelines",
+  "ok": true,
+  "chars": 3571,
+  "innerTextLen": 3633,
+  "ms": 6954
+ },
+ {
+  "url": "https://m3.material.io/components/radio-button/overview",
+  "ok": true,
+  "chars": 1668,
+  "innerTextLen": 1702,
+  "ms": 6957
+ },
+ {
+  "url": "https://m3.material.io/components/radio-button/specs",
+  "ok": true,
+  "chars": 2504,
+  "innerTextLen": 2540,
+  "ms": 7029
+ },
+ {
+  "url": "https://m3.material.io/components/scroll-fields/accessibility",
+  "ok": true,
+  "chars": 2094,
+  "innerTextLen": 2145,
+  "ms": 6926
+ },
+ {
+  "url": "https://m3.material.io/components/scroll-fields/guidelines",
+  "ok": true,
+  "chars": 5525,
+  "innerTextLen": 5610,
+  "ms": 6977
+ },
+ {
+  "url": "https://m3.material.io/components/scroll-fields/overview",
+  "ok": true,
+  "chars": 1797,
+  "innerTextLen": 1834,
+  "ms": 6960
+ },
+ {
+  "url": "https://m3.material.io/components/scroll-fields/specs",
+  "ok": true,
+  "chars": 2820,
+  "innerTextLen": 2867,
+  "ms": 6996
+ },
+ {
+  "url": "https://m3.material.io/components/search/accessibility",
+  "ok": true,
+  "chars": 2887,
+  "innerTextLen": 2955,
+  "ms": 6976
+ },
+ {
+  "url": "https://m3.material.io/components/search/guidelines",
+  "ok": true,
+  "chars": 9005,
+  "innerTextLen": 9177,
+  "ms": 7011
+ },
+ {
+  "url": "https://m3.material.io/components/search/overview",
+  "ok": true,
+  "chars": 2903,
+  "innerTextLen": 2975,
+  "ms": 6928
+ },
+ {
+  "url": "https://m3.material.io/components/search/specs",
+  "ok": true,
+  "chars": 6203,
+  "innerTextLen": 6557,
+  "ms": 6950
+ },
+ {
+  "url": "https://m3.material.io/components/segmented-buttons/accessibility",
+  "ok": true,
+  "chars": 3629,
+  "innerTextLen": 3703,
+  "ms": 7027
+ },
+ {
+  "url": "https://m3.material.io/components/segmented-buttons/guidelines",
+  "ok": true,
+  "chars": 5235,
+  "innerTextLen": 5311,
+  "ms": 6940
+ },
+ {
+  "url": "https://m3.material.io/components/segmented-buttons/overview",
+  "ok": true,
+  "chars": 2764,
+  "innerTextLen": 2810,
+  "ms": 6955
+ },
+ {
+  "url": "https://m3.material.io/components/segmented-buttons/specs",
+  "ok": true,
+  "chars": 3204,
+  "innerTextLen": 3245,
+  "ms": 6943
+ },
+ {
+  "url": "https://m3.material.io/components/side-sheets/accessibility",
+  "ok": true,
+  "chars": 2094,
+  "innerTextLen": 2145,
+  "ms": 6950
+ },
+ {
+  "url": "https://m3.material.io/components/side-sheets/guidelines",
+  "ok": true,
+  "chars": 6006,
+  "innerTextLen": 6092,
+  "ms": 6963
+ },
+ {
+  "url": "https://m3.material.io/components/side-sheets/overview",
+  "ok": true,
+  "chars": 1888,
+  "innerTextLen": 1927,
+  "ms": 6931
+ },
+ {
+  "url": "https://m3.material.io/components/side-sheets/specs",
+  "ok": true,
+  "chars": 3343,
+  "innerTextLen": 3396,
+  "ms": 7023
+ },
+ {
+  "url": "https://m3.material.io/components/sliders/accessibility",
+  "ok": true,
+  "chars": 3440,
+  "innerTextLen": 3483,
+  "ms": 6945
+ },
+ {
+  "url": "https://m3.material.io/components/sliders/guidelines",
+  "ok": true,
+  "chars": 7543,
+  "innerTextLen": 7661,
+  "ms": 6974
+ },
+ {
+  "url": "https://m3.material.io/components/sliders/overview",
+  "ok": true,
+  "chars": 3204,
+  "innerTextLen": 3275,
+  "ms": 6915
+ },
+ {
+  "url": "https://m3.material.io/components/snackbar/accessibility",
+  "ok": true,
+  "chars": 4406,
+  "innerTextLen": 4455,
+  "ms": 7078
+ },
+ {
+  "url": "https://m3.material.io/components/sliders/specs",
+  "ok": true,
+  "chars": 3523,
+  "innerTextLen": 3738,
+  "ms": 7451
+ },
+ {
+  "url": "https://m3.material.io/components/snackbar/guidelines",
+  "ok": true,
+  "chars": 8706,
+  "innerTextLen": 8820,
+  "ms": 6956
+ },
+ {
+  "url": "https://m3.material.io/components/snackbar/overview",
+  "ok": true,
+  "chars": 1789,
+  "innerTextLen": 1820,
+  "ms": 6939
+ },
+ {
+  "url": "https://m3.material.io/components/snackbar/specs",
+  "ok": true,
+  "chars": 2181,
+  "innerTextLen": 2204,
+  "ms": 6999
+ },
+ {
+  "url": "https://m3.material.io/components/split-button/accessibility",
+  "ok": true,
+  "chars": 2791,
+  "innerTextLen": 2822,
+  "ms": 6966
+ },
+ {
+  "url": "https://m3.material.io/components/split-button/guidelines",
+  "ok": true,
+  "chars": 3885,
+  "innerTextLen": 3951,
+  "ms": 6950
+ },
+ {
+  "url": "https://m3.material.io/components/split-button/overview",
+  "ok": true,
+  "chars": 2004,
+  "innerTextLen": 2040,
+  "ms": 6976
+ },
+ {
+  "url": "https://m3.material.io/components/switch/accessibility",
+  "ok": true,
+  "chars": 3355,
+  "innerTextLen": 3392,
+  "ms": 7036
+ },
+ {
+  "url": "https://m3.material.io/components/split-button/specs",
+  "ok": true,
+  "chars": 4091,
+  "innerTextLen": 4226,
+  "ms": 7467
+ },
+ {
+  "url": "https://m3.material.io/components/switch/guidelines",
+  "ok": true,
+  "chars": 4428,
+  "innerTextLen": 4501,
+  "ms": 6948
+ },
+ {
+  "url": "https://m3.material.io/components/switch/overview",
+  "ok": true,
+  "chars": 2076,
+  "innerTextLen": 2118,
+  "ms": 6923
+ },
+ {
+  "url": "https://m3.material.io/components/switch/specs",
+  "ok": true,
+  "chars": 3203,
+  "innerTextLen": 3420,
+  "ms": 7080
+ },
+ {
+  "url": "https://m3.material.io/components/tabs/accessibility",
+  "ok": true,
+  "chars": 4654,
+  "innerTextLen": 4694,
+  "ms": 6943
+ },
+ {
+  "url": "https://m3.material.io/components/tabs/guidelines",
+  "ok": true,
+  "chars": 7866,
+  "innerTextLen": 7979,
+  "ms": 6939
+ },
+ {
+  "url": "https://m3.material.io/components/tabs/overview",
+  "ok": true,
+  "chars": 1785,
+  "innerTextLen": 1820,
+  "ms": 6929
+ },
+ {
+  "url": "https://m3.material.io/components/tabs/specs",
+  "ok": true,
+  "chars": 3830,
+  "innerTextLen": 3855,
+  "ms": 6962
+ },
+ {
+  "url": "https://m3.material.io/components/text-fields/accessibility",
+  "ok": true,
+  "chars": 4283,
+  "innerTextLen": 4343,
+  "ms": 6957
+ },
+ {
+  "url": "https://m3.material.io/components/text-fields/guidelines",
+  "ok": true,
+  "chars": 11424,
+  "innerTextLen": 11578,
+  "ms": 7019
+ },
+ {
+  "url": "https://m3.material.io/components/text-fields/overview",
+  "ok": true,
+  "chars": 1754,
+  "innerTextLen": 1790,
+  "ms": 6940
+ },
+ {
+  "url": "https://m3.material.io/components/text-fields/specs",
+  "ok": true,
+  "chars": 5982,
+  "innerTextLen": 6088,
+  "ms": 6938
+ },
+ {
+  "url": "https://m3.material.io/components/time-pickers/accessibility",
+  "ok": true,
+  "chars": 4732,
+  "innerTextLen": 5019,
+  "ms": 6932
+ },
+ {
+  "url": "https://m3.material.io/components/time-pickers/guidelines",
+  "ok": true,
+  "chars": 8621,
+  "innerTextLen": 8736,
+  "ms": 6945
+ },
+ {
+  "url": "https://m3.material.io/components/time-pickers/overview",
+  "ok": true,
+  "chars": 2930,
+  "innerTextLen": 2996,
+  "ms": 6915
+ },
+ {
+  "url": "https://m3.material.io/components/time-pickers/specs",
+  "ok": true,
+  "chars": 9417,
+  "innerTextLen": 10160,
+  "ms": 6944
+ },
+ {
+  "url": "https://m3.material.io/components/toolbars/accessibility",
+  "ok": true,
+  "chars": 2463,
+  "innerTextLen": 2506,
+  "ms": 6962
+ },
+ {
+  "url": "https://m3.material.io/components/toolbars/guidelines",
+  "ok": true,
+  "chars": 12324,
+  "innerTextLen": 12526,
+  "ms": 6950
+ },
+ {
+  "url": "https://m3.material.io/components/toolbars/overview",
+  "ok": true,
+  "chars": 3324,
+  "innerTextLen": 3392,
+  "ms": 6986
+ },
+ {
+  "url": "https://m3.material.io/components/toolbars/specs",
+  "ok": true,
+  "chars": 5373,
+  "innerTextLen": 5569,
+  "ms": 7416
+ },
+ {
+  "url": "https://m3.material.io/components/tooltips/accessibility",
+  "ok": true,
+  "chars": 2694,
+  "innerTextLen": 2748,
+  "ms": 6939
+ },
+ {
+  "url": "https://m3.material.io/components/tooltips/guidelines",
+  "ok": true,
+  "chars": 5039,
+  "innerTextLen": 5109,
+  "ms": 6958
+ },
+ {
+  "url": "https://m3.material.io/components/tooltips/overview",
+  "ok": true,
+  "chars": 1926,
+  "innerTextLen": 1966,
+  "ms": 6958
+ },
+ {
+  "url": "https://m3.material.io/components/tooltips/specs",
+  "ok": true,
+  "chars": 3033,
+  "innerTextLen": 3082,
+  "ms": 6942
+ },
+ {
+  "url": "https://m3.material.io/develop",
+  "ok": true,
+  "chars": 2330,
+  "innerTextLen": 2359,
+  "ms": 6986
+ },
+ {
+  "url": "https://m3.material.io/develop/android/jetpack-compose",
+  "ok": true,
+  "chars": 3294,
+  "innerTextLen": 3341,
+  "ms": 6981
+ },
+ {
+  "url": "https://m3.material.io/develop/android/mdc-android",
+  "ok": true,
+  "chars": 2584,
+  "innerTextLen": 2617,
+  "ms": 6981
+ },
+ {
+  "url": "https://m3.material.io/develop/flutter",
+  "ok": true,
+  "chars": 2462,
+  "innerTextLen": 2495,
+  "ms": 6947
+ },
+ {
+  "url": "https://m3.material.io/develop/web",
+  "ok": true,
+  "chars": 1797,
+  "innerTextLen": 1822,
+  "ms": 6954
+ },
+ {
+  "url": "https://m3.material.io/compose-material-3-is-stable",
+  "ok": true,
+  "chars": 789,
+  "innerTextLen": 800,
+  "ms": 15068
+ },
+ {
+  "url": "https://m3.material.io/foundations",
+  "ok": true,
+  "chars": 1660,
+  "innerTextLen": 1685,
+  "ms": 6939
+ },
+ {
+  "url": "https://m3.material.io/foundations/building-for-all/co-design",
+  "ok": true,
+  "chars": 2384,
+  "innerTextLen": 2405,
+  "ms": 6960
+ },
+ {
+  "url": "https://m3.material.io/foundations/building-for-all/user-needs",
+  "ok": true,
+  "chars": 1905,
+  "innerTextLen": 1920,
+  "ms": 6976
+ },
+ {
+  "url": "https://m3.material.io/foundations/content-design/alt-text",
+  "ok": true,
+  "chars": 10443,
+  "innerTextLen": 10752,
+  "ms": 6970
+ },
+ {
+  "url": "https://m3.material.io/foundations/content-design/global-writing/overview",
+  "ok": true,
+  "chars": 1350,
+  "innerTextLen": 1361,
+  "ms": 6979
+ },
+ {
+  "url": "https://m3.material.io/foundations/content-design/global-writing/word-choice",
+  "ok": true,
+  "chars": 4682,
+  "innerTextLen": 4742,
+  "ms": 6955
+ },
+ {
+  "url": "https://m3.material.io/enhance-your-component-designs-with-parametric-prototyping",
+  "ok": true,
+  "chars": 789,
+  "innerTextLen": 800,
+  "ms": 15111
+ },
+ {
+  "url": "https://m3.material.io/foundations/content-design/notifications",
+  "ok": true,
+  "chars": 6816,
+  "innerTextLen": 6915,
+  "ms": 7006
+ },
+ {
+  "url": "https://m3.material.io/foundations/content-design/overview",
+  "ok": true,
+  "chars": 1254,
+  "innerTextLen": 1267,
+  "ms": 6989
+ },
+ {
+  "url": "https://m3.material.io/foundations/content-design/style-guide/grammar-and-punctuation",
+  "ok": true,
+  "chars": 7395,
+  "innerTextLen": 7510,
+  "ms": 6993
+ },
+ {
+  "url": "https://m3.material.io/foundations/content-design/style-guide/ux-writing-best-practices",
+  "ok": true,
+  "chars": 2728,
+  "innerTextLen": 2759,
+  "ms": 6958
+ },
+ {
+  "url": "https://m3.material.io/foundations/content-design/style-guide/word-choice",
+  "ok": true,
+  "chars": 2714,
+  "innerTextLen": 2749,
+  "ms": 6970
+ },
+ {
+  "url": "https://m3.material.io/foundations/customization",
+  "ok": true,
+  "chars": 6037,
+  "innerTextLen": 6092,
+  "ms": 6965
+ },
+ {
+  "url": "https://m3.material.io/foundations/design-tokens/how-to-use-tokens",
+  "ok": true,
+  "chars": 3579,
+  "innerTextLen": 3617,
+  "ms": 6983
+ },
+ {
+  "url": "https://m3.material.io/foundations/design-tokens/overview",
+  "ok": true,
+  "chars": 9926,
+  "innerTextLen": 10009,
+  "ms": 6967
+ },
+ {
+  "url": "https://m3.material.io/foundations/designing/color-contrast",
+  "ok": true,
+  "chars": 4217,
+  "innerTextLen": 4261,
+  "ms": 7009
+ },
+ {
+  "url": "https://m3.material.io/foundations/designing/elements",
+  "ok": true,
+  "chars": 4853,
+  "innerTextLen": 4893,
+  "ms": 6934
+ },
+ {
+  "url": "https://m3.material.io/foundations/designing/flow",
+  "ok": true,
+  "chars": 5108,
+  "innerTextLen": 5149,
+  "ms": 6977
+ },
+ {
+  "url": "https://m3.material.io/foundations/designing/overview",
+  "ok": true,
+  "chars": 2160,
+  "innerTextLen": 2186,
+  "ms": 6963
+ },
+ {
+  "url": "https://m3.material.io/foundations/designing/structure",
+  "ok": true,
+  "chars": 8205,
+  "innerTextLen": 8275,
+  "ms": 6945
+ },
+ {
+  "url": "https://m3.material.io/foundations/desktop/components",
+  "ok": true,
+  "chars": 3982,
+  "innerTextLen": 4036,
+  "ms": 6962
+ },
+ {
+  "url": "https://m3.material.io/foundations/desktop/interaction",
+  "ok": true,
+  "chars": 5165,
+  "innerTextLen": 5237,
+  "ms": 6943
+ },
+ {
+  "url": "https://m3.material.io/foundations/desktop/layout",
+  "ok": true,
+  "chars": 2637,
+  "innerTextLen": 2666,
+  "ms": 6926
+ },
+ {
+  "url": "https://m3.material.io/foundations/desktop/overview",
+  "ok": true,
+  "chars": 3783,
+  "innerTextLen": 3887,
+  "ms": 6978
+ },
+ {
+  "url": "https://m3.material.io/foundations/glossary",
+  "ok": true,
+  "chars": 13909,
+  "innerTextLen": 14069,
+  "ms": 6976
+ },
+ {
+  "url": "https://m3.material.io/foundations/interaction/gestures",
+  "ok": true,
+  "chars": 3095,
+  "innerTextLen": 3184,
+  "ms": 6972
+ },
+ {
+  "url": "https://m3.material.io/foundations/interaction/inputs",
+  "ok": true,
+  "chars": 9006,
+  "innerTextLen": 9118,
+  "ms": 7014
+ },
+ {
+  "url": "https://m3.material.io/foundations/interaction/selection",
+  "ok": true,
+  "chars": 3609,
+  "innerTextLen": 3652,
+  "ms": 6989
+ },
+ {
+  "url": "https://m3.material.io/foundations/interaction/states/applying-states",
+  "ok": true,
+  "chars": 8226,
+  "innerTextLen": 8360,
+  "ms": 6943
+ },
+ {
+  "url": "https://m3.material.io/foundations/interaction/states/overview",
+  "ok": true,
+  "chars": 1830,
+  "innerTextLen": 1860,
+  "ms": 6972
+ },
+ {
+  "url": "https://m3.material.io/foundations/interaction/states/state-layers",
+  "ok": true,
+  "chars": 3095,
+  "innerTextLen": 3135,
+  "ms": 6970
+ },
+ {
+  "url": "https://m3.material.io/foundations/layout/bidirectionality-rtl",
+  "ok": true,
+  "chars": 8740,
+  "innerTextLen": 8856,
+  "ms": 6933
+ },
+ {
+  "url": "https://m3.material.io/foundations/layout/breakpoints/compact",
+  "ok": true,
+  "chars": 2137,
+  "innerTextLen": 2168,
+  "ms": 6936
+ },
+ {
+  "url": "https://m3.material.io/foundations/layout/breakpoints/expanded",
+  "ok": true,
+  "chars": 2934,
+  "innerTextLen": 2979,
+  "ms": 6999
+ },
+ {
+  "url": "https://m3.material.io/foundations/layout/breakpoints/large-extra-large",
+  "ok": true,
+  "chars": 3881,
+  "innerTextLen": 3943,
+  "ms": 6957
+ },
+ {
+  "url": "https://m3.material.io/foundations/layout/breakpoints/medium",
+  "ok": true,
+  "chars": 3737,
+  "innerTextLen": 3796,
+  "ms": 6969
+ },
+ {
+  "url": "https://m3.material.io/foundations/layout/breakpoints/overview",
+  "ok": true,
+  "chars": 9399,
+  "innerTextLen": 9797,
+  "ms": 6953
+ },
+ {
+  "url": "https://m3.material.io/foundations/layout/canonical-examples/feed",
+  "ok": true,
+  "chars": 2854,
+  "innerTextLen": 2902,
+  "ms": 6966
+ },
+ {
+  "url": "https://m3.material.io/foundations/layout/canonical-examples/list-detail",
+  "ok": true,
+  "chars": 5072,
+  "innerTextLen": 5199,
+  "ms": 6923
+ },
+ {
+  "url": "https://m3.material.io/foundations/layout/canonical-examples/overview",
+  "ok": true,
+  "chars": 3239,
+  "innerTextLen": 3321,
+  "ms": 6963
+ },
+ {
+  "url": "https://m3.material.io/foundations/layout/canonical-examples/supporting-pane",
+  "ok": true,
+  "chars": 2785,
+  "innerTextLen": 2866,
+  "ms": 6981
+ },
+ {
+  "url": "https://m3.material.io/foundations/layout/grids-spacing/density",
+  "ok": true,
+  "chars": 6634,
+  "innerTextLen": 6767,
+  "ms": 6991
+ },
+ {
+  "url": "https://m3.material.io/foundations/layout/grids-spacing/grids",
+  "ok": true,
+  "chars": 4616,
+  "innerTextLen": 4685,
+  "ms": 6965
+ },
+ {
+  "url": "https://m3.material.io/foundations/layout/grids-spacing/overview",
+  "ok": true,
+  "chars": 1743,
+  "innerTextLen": 1804,
+  "ms": 6960
+ },
+ {
+  "url": "https://m3.material.io/foundations/layout/grids-spacing/spacing",
+  "ok": true,
+  "chars": 4238,
+  "innerTextLen": 4291,
+  "ms": 7021
+ },
+ {
+  "url": "https://m3.material.io/foundations/layout/layout-overview/adaptive-design",
+  "ok": true,
+  "chars": 6404,
+  "innerTextLen": 6471,
+  "ms": 6954
+ },
+ {
+  "url": "https://m3.material.io/foundations/layout/layout-overview/overview",
+  "ok": true,
+  "chars": 4315,
+  "innerTextLen": 4437,
+  "ms": 6951
+ },
+ {
+  "url": "https://m3.material.io/foundations/layout/layout-overview/parts-of-layout",
+  "ok": true,
+  "chars": 4345,
+  "innerTextLen": 4411,
+  "ms": 6960
+ },
+ {
+  "url": "https://m3.material.io/foundations/layout/scaffold/bars",
+  "ok": true,
+  "chars": 1978,
+  "innerTextLen": 2003,
+  "ms": 6948
+ },
+ {
+  "url": "https://m3.material.io/foundations/layout/scaffold/overview",
+  "ok": true,
+  "chars": 1609,
+  "innerTextLen": 1671,
+  "ms": 6975
+ },
+ {
+  "url": "https://m3.material.io/foundations/layout/scaffold/panes",
+  "ok": true,
+  "chars": 10340,
+  "innerTextLen": 10566,
+  "ms": 6926
+ },
+ {
+  "url": "https://m3.material.io/foundations/layout/scaffold/rails",
+  "ok": true,
+  "chars": 2207,
+  "innerTextLen": 2239,
+  "ms": 6929
+ },
+ {
+  "url": "https://m3.material.io/foundations/overview/assistive-technology",
+  "ok": true,
+  "chars": 2650,
+  "innerTextLen": 2668,
+  "ms": 6933
+ },
+ {
+  "url": "https://m3.material.io/foundations/overview/principles",
+  "ok": true,
+  "chars": 3740,
+  "innerTextLen": 3766,
+  "ms": 7031
+ },
+ {
+  "url": "https://m3.material.io/foundations/usability/applying-m3-expressive",
+  "ok": true,
+  "chars": 6633,
+  "innerTextLen": 6702,
+  "ms": 6991
+ },
+ {
+  "url": "https://m3.material.io/foundations/usability/overview",
+  "ok": true,
+  "chars": 6633,
+  "innerTextLen": 6702,
+  "ms": 6994
+ },
+ {
+  "url": "https://m3.material.io/foundations/watches/foundations",
+  "ok": true,
+  "chars": 4046,
+  "innerTextLen": 4128,
+  "ms": 7026
+ },
+ {
+  "url": "https://m3.material.io/foundations/watches/layout",
+  "ok": true,
+  "chars": 4430,
+  "innerTextLen": 4527,
+  "ms": 6991
+ },
+ {
+  "url": "https://m3.material.io/foundations/watches/overview",
+  "ok": true,
+  "chars": 2657,
+  "innerTextLen": 2727,
+  "ms": 6937
+ },
+ {
+  "url": "https://m3.material.io/foundations/watches/styles",
+  "ok": true,
+  "chars": 4495,
+  "innerTextLen": 4596,
+  "ms": 6970
+ },
+ {
+  "url": "https://m3.material.io/foundations/writing/best-practices",
+  "ok": true,
+  "chars": 3724,
+  "innerTextLen": 3753,
+  "ms": 6936
+ },
+ {
+  "url": "https://m3.material.io/foundations/writing/text-resizing",
+  "ok": true,
+  "chars": 5208,
+  "innerTextLen": 5267,
+  "ms": 6961
+ },
+ {
+  "url": "https://m3.material.io/foundations/writing/text-truncation",
+  "ok": true,
+  "chars": 3112,
+  "innerTextLen": 3139,
+  "ms": 6994
+ },
+ {
+  "url": "https://m3.material.io/foundations/xr/components/app-bars",
+  "ok": true,
+  "chars": 5682,
+  "innerTextLen": 5767,
+  "ms": 6931
+ },
+ {
+  "url": "https://m3.material.io/foundations/xr/components/dialogs",
+  "ok": true,
+  "chars": 5022,
+  "innerTextLen": 5092,
+  "ms": 6977
+ },
+ {
+  "url": "https://m3.material.io/foundations/xr/components/nav-bar",
+  "ok": true,
+  "chars": 5217,
+  "innerTextLen": 5268,
+  "ms": 6931
+ },
+ {
+  "url": "https://m3.material.io/foundations/xr/components/nav-rail",
+  "ok": true,
+  "chars": 7159,
+  "innerTextLen": 7234,
+  "ms": 6944
+ },
+ {
+  "url": "https://m3.material.io/foundations/xr/components/overview",
+  "ok": true,
+  "chars": 1631,
+  "innerTextLen": 1656,
+  "ms": 6946
+ },
+ {
+  "url": "https://m3.material.io/foundations/xr/components/toolbars",
+  "ok": true,
+  "chars": 5708,
+  "innerTextLen": 5794,
+  "ms": 6943
+ },
+ {
+  "url": "https://m3.material.io/foundations/xr/design/accessibility",
+  "ok": true,
+  "chars": 3243,
+  "innerTextLen": 3293,
+  "ms": 6911
+ },
+ {
+  "url": "https://m3.material.io/foundations/xr/design/interaction",
+  "ok": true,
+  "chars": 4656,
+  "innerTextLen": 4739,
+  "ms": 6916
+ },
+ {
+  "url": "https://m3.material.io/foundations/xr/design/layout",
+  "ok": true,
+  "chars": 5457,
+  "innerTextLen": 5538,
+  "ms": 6990
+ },
+ {
+  "url": "https://m3.material.io/foundations/xr/design/overview",
+  "ok": true,
+  "chars": 3939,
+  "innerTextLen": 4057,
+  "ms": 6924
+ },
+ {
+  "url": "https://m3.material.io/styles",
+  "ok": true,
+  "chars": 1799,
+  "innerTextLen": 1820,
+  "ms": 6936
+ },
+ {
+  "url": "https://m3.material.io/styles/color/advanced/adjust-existing-colors",
+  "ok": true,
+  "chars": 8419,
+  "innerTextLen": 8459,
+  "ms": 6988
+ },
+ {
+  "url": "https://m3.material.io/styles/color/advanced/apply-colors",
+  "ok": true,
+  "chars": 6994,
+  "innerTextLen": 7022,
+  "ms": 6998
+ },
+ {
+  "url": "https://m3.material.io/styles/color/advanced/define-new-colors",
+  "ok": true,
+  "chars": 5748,
+  "innerTextLen": 5784,
+  "ms": 6988
+ },
+ {
+  "url": "https://m3.material.io/styles/color/advanced/overview",
+  "ok": true,
+  "chars": 2635,
+  "innerTextLen": 2661,
+  "ms": 7010
+ },
+ {
+  "url": "https://m3.material.io/m3-expressive-motion-theming",
+  "ok": true,
+  "chars": 789,
+  "innerTextLen": 800,
+  "ms": 15063
+ },
+ {
+  "url": "https://m3.material.io/material-is-compose-first",
+  "ok": true,
+  "chars": 789,
+  "innerTextLen": 800,
+  "ms": 15097
+ },
+ {
+  "url": "https://m3.material.io/styles/color/choosing-a-scheme",
+  "ok": true,
+  "chars": 3834,
+  "innerTextLen": 3876,
+  "ms": 6967
+ },
+ {
+  "url": "https://m3.material.io/styles/color/dynamic/choosing-a-source",
+  "ok": true,
+  "chars": 2807,
+  "innerTextLen": 2837,
+  "ms": 7010
+ },
+ {
+  "url": "https://m3.material.io/styles/color/dynamic/content-based-source",
+  "ok": true,
+  "chars": 2578,
+  "innerTextLen": 2595,
+  "ms": 6980
+ },
+ {
+  "url": "https://m3.material.io/styles/color/dynamic/user-generated-source",
+  "ok": true,
+  "chars": 6138,
+  "innerTextLen": 6180,
+  "ms": 7012
+ },
+ {
+  "url": "https://m3.material.io/styles/color/resources",
+  "ok": true,
+  "chars": 1792,
+  "innerTextLen": 1807,
+  "ms": 6944
+ },
+ {
+  "url": "https://m3.material.io/styles/color/roles",
+  "ok": true,
+  "chars": 15741,
+  "innerTextLen": 15980,
+  "ms": 6941
+ },
+ {
+  "url": "https://m3.material.io/styles/color/static/baseline",
+  "ok": true,
+  "chars": 4413,
+  "innerTextLen": 4458,
+  "ms": 6963
+ },
+ {
+  "url": "https://m3.material.io/styles/color/static/custom-brand",
+  "ok": true,
+  "chars": 5549,
+  "innerTextLen": 5590,
+  "ms": 6992
+ },
+ {
+  "url": "https://m3.material.io/styles/color/system/how-the-system-works",
+  "ok": true,
+  "chars": 12999,
+  "innerTextLen": 13145,
+  "ms": 6964
+ },
+ {
+  "url": "https://m3.material.io/styles/color/system/overview",
+  "ok": true,
+  "chars": 4261,
+  "innerTextLen": 4388,
+  "ms": 6924
+ },
+ {
+  "url": "https://m3.material.io/styles/elevation/applying-elevation",
+  "ok": true,
+  "chars": 5379,
+  "innerTextLen": 5431,
+  "ms": 6936
+ },
+ {
+  "url": "https://m3.material.io/styles/elevation/overview",
+  "ok": true,
+  "chars": 3807,
+  "innerTextLen": 3905,
+  "ms": 6987
+ },
+ {
+  "url": "https://m3.material.io/styles/elevation/tokens",
+  "ok": true,
+  "chars": 2347,
+  "innerTextLen": 2476,
+  "ms": 7205
+ },
+ {
+  "url": "https://m3.material.io/styles/icons/applying-icons",
+  "ok": true,
+  "chars": 9563,
+  "innerTextLen": 9688,
+  "ms": 7129
+ },
+ {
+  "url": "https://m3.material.io/styles/icons/designing-icons",
+  "ok": true,
+  "chars": 6595,
+  "innerTextLen": 6697,
+  "ms": 6975
+ },
+ {
+  "url": "https://m3.material.io/styles/icons/overview",
+  "ok": true,
+  "chars": 2432,
+  "innerTextLen": 2496,
+  "ms": 7005
+ },
+ {
+  "url": "https://m3.material.io/styles/motion/easing-and-duration/applying-easing-and-duration",
+  "ok": true,
+  "chars": 5580,
+  "innerTextLen": 5644,
+  "ms": 7009
+ },
+ {
+  "url": "https://m3.material.io/styles/motion/easing-and-duration/tokens-specs",
+  "ok": true,
+  "chars": 5354,
+  "innerTextLen": 5401,
+  "ms": 6980
+ },
+ {
+  "url": "https://m3.material.io/styles/motion/overview/how-it-works",
+  "ok": true,
+  "chars": 7510,
+  "innerTextLen": 7651,
+  "ms": 6965
+ },
+ {
+  "url": "https://m3.material.io/styles/motion/overview/specs",
+  "ok": true,
+  "chars": 3477,
+  "innerTextLen": 3541,
+  "ms": 7051
+ },
+ {
+  "url": "https://m3.material.io/styles/motion/transitions/applying-transitions",
+  "ok": true,
+  "chars": 9078,
+  "innerTextLen": 9174,
+  "ms": 7004
+ },
+ {
+  "url": "https://m3.material.io/styles/motion/transitions/transition-patterns",
+  "ok": true,
+  "chars": 9342,
+  "innerTextLen": 9451,
+  "ms": 7005
+ },
+ {
+  "url": "https://m3.material.io/styles/shape/corner-radius-scale",
+  "ok": true,
+  "chars": 5949,
+  "innerTextLen": 6018,
+  "ms": 7007
+ },
+ {
+  "url": "https://m3.material.io/styles/shape/overview-principles",
+  "ok": true,
+  "chars": 5594,
+  "innerTextLen": 5702,
+  "ms": 6954
+ },
+ {
+  "url": "https://m3.material.io/styles/shape/shape-morph",
+  "ok": true,
+  "chars": 1906,
+  "innerTextLen": 1930,
+  "ms": 6960
+ },
+ {
+  "url": "https://m3.material.io/styles/spacing/applying-spacing",
+  "ok": true,
+  "chars": 3786,
+  "innerTextLen": 3831,
+  "ms": 7000
+ },
+ {
+  "url": "https://m3.material.io/styles/spacing/overview",
+  "ok": true,
+  "chars": 4953,
+  "innerTextLen": 5061,
+  "ms": 6940
+ },
+ {
+  "url": "https://m3.material.io/styles/spacing/tokens",
+  "ok": true,
+  "chars": 2730,
+  "innerTextLen": 2753,
+  "ms": 6980
+ },
+ {
+  "url": "https://m3.material.io/styles/typography/applying-type",
+  "ok": true,
+  "chars": 9202,
+  "innerTextLen": 9335,
+  "ms": 6964
+ },
+ {
+  "url": "https://m3.material.io/styles/typography/editorial-treatments",
+  "ok": true,
+  "chars": 6551,
+  "innerTextLen": 6625,
+  "ms": 7062
+ },
+ {
+  "url": "https://m3.material.io/styles/typography/fonts",
+  "ok": true,
+  "chars": 4119,
+  "innerTextLen": 4167,
+  "ms": 6954
+ },
+ {
+  "url": "https://m3.material.io/styles/typography/overview",
+  "ok": true,
+  "chars": 4164,
+  "innerTextLen": 4301,
+  "ms": 7152
+ },
+ {
+  "url": "https://m3.material.io/styles/typography/type-scale-tokens",
+  "ok": true,
+  "chars": 9050,
+  "innerTextLen": 9137,
+  "ms": 6976
+ },
+ {
+  "url": "https://m3.material.io/whats-new-at-io26",
+  "ok": true,
+  "chars": 789,
+  "innerTextLen": 800,
+  "ms": 15090
+ }
+]

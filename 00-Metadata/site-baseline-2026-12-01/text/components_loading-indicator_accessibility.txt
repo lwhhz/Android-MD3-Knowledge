@@ -1,0 +1,104 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Loading indicator
+Loading indicators show the progress of a process for a short wait time
+Resources
+android
+android
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+Loading indicator
+Use cases
+Interaction & style
+Labeling elements
+link
+Copy link
+Use cases
+link
+Copy link
+People should be able to do the following with assistive technology:
+Navigate to the loading indicator
+Understand what progress the indicator is communicating
+Initiate a content refresh without relying on a gesture
+link
+Copy link
+Interaction & style
+link
+Copy link
+The active indicator, which displays progress, provides visual contrast of at least 3:1 against most container and surface colors.
+The indicator itself must have 3:1 contrast with the background, but the container does not.
+The loading indicator provides visual contrast of at least 3:1 against most background colors
+link
+Copy link
+When integrated into another component, such as a button, make sure that the active indicator provides a visual contrast of at least 3:1 against the other component.
+check
+Do
+Ensure at least 3:1 contrast between the indicator and the surface it's on
+close
+Don’t
+Avoid using when the contrast is under 3:1
+link
+Copy link
+Pull-to-refresh interactions can’t be accessible by just swiping. Provide an alternate way to refresh the content with a single pointer, such as placing a refresh button in a menu or directly alongside the content.
+pause
+The refresh action can be in an app bar
+link
+Copy link
+Labeling elements
+link
+Copy link
+Since the loading indicator is a visual cue, it needs an accessibility label to assist people who can't rely on visuals.
+It should use the progress bar accessibility role. Write a label describing the purpose of the loading indicator, such as loading news article or refreshing page.
+Loading indicator labels should explain which items are loading
+arrow_left_alt
+Previous
+Loading indicator: Guidelines
+Up next
+arrow_right_alt
+Progress indicators: Overview
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

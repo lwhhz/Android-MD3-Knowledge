@@ -1,0 +1,285 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Text fields
+Text fields let users enter text into a UI
+Resources
+android
+flutter
++2
+info
+Overview
+style
+Specs
+design_services
+Guidelines
+accessibility_new
+Accessibility
+On this page
+Text fields
+Tokens & specs
+Filled text field
+Outlined text field
+link
+Copy link
+Tokens & specs
+Browse the component elements, attributes, tokens, and their values. Learn about design tokens
+link
+Copy link
+search
+visibility
+grid_view
+Token
+Value
+link
+Copy link
+Filled text field
+link
+Copy link
+Container
+Leading icon (optional)
+Label text in empty field
+Label text in populated field
+Trailing icon (optional)
+Focused active Indicator
+Caret
+Input text
+Supporting text (optional)
+Enabled active indicator
+link
+Copy link
+Filled text field color
+Color values are implemented through design tokens. For design, this means working with color values that correspond with tokens. For implementation, a color value will be a token that references a value. Learn more about design tokens
+link
+Copy link
+Filled text field color roles used for light and dark schemes:
+Surface container highest
+On surface variant
+On surface variant
+Primary
+On surface variant
+Primary
+Primary
+On surface
+On surface variant
+On surface
+link
+Copy link
+Filled text field states
+States are visual representations used to communicate the status of a component or interactive element. Learn more about interaction states
+link
+Copy link
+Enabled (empty)
+Focused (empty)
+Hovered (empty)
+Disabled (empty)
+Enabled (populated)
+Focused (populated)
+Hovered (populated)
+Disabled (populated)
+link
+Copy link
+Filled text field error states
+Error states are visual representations used to communicate the status of a component or interactive element. An error message can display instructions on how to fix it. Error messages are displayed below the text field as supporting text until fixed.
+link
+Copy link
+Enabled (empty)
+Focused (empty)
+Hovered (empty)
+Enabled (populated)
+Focused (populated)
+Hovered (populated)
+link
+Copy link
+Filled text field measurements
+link
+Copy link
+Padding and size measurements without icons
+link
+Copy link
+Padding and size measurements with icons
+link
+Copy link
+Padding and size measurements with supporting text and character count
+link
+Copy link
+Attribute	Value
+Default container height
+56dp
+Label alignment (unpopulated)
+Vertically centered
+Top/bottom padding
+8dp
+Left/right padding without icons
+16dp
+Left/right padding with icons
+12dp
+Icon alignment
+Vertically centered
+Padding between icons and text
+16dp
+Supporting text and character counter top padding
+4dp
+Padding between supporting text and character counter
+16dp
+Target size	56dp
+link
+Copy link
+Filled text field configurations
+link
+Copy link
+Empty and populated filled text fields with:
+Supporting text
+Trailing icon
+Leading icon
+Leading and trailing icons
+Prefix
+Suffix
+Multi-line text field
+link
+Copy link
+Outlined text field
+link
+Copy link
+Enabled container outline
+Leading icon (optional)
+Label text in empty field
+Label text in populated field
+Trailing icon (optional)
+Focused container outline
+Caret
+Input text
+Supporting text (optional)
+link
+Copy link
+Outlined text field color
+Color values are implemented through design tokens. For design, this means working with color values that correspond with tokens. For implementation, a color value will be a token that references a value. Learn more about design tokens
+link
+Copy link
+Outlined text field color roles used for light and dark schemes:
+Outline
+On surface variant
+On surface variant
+Primary
+On surface variant
+Primary
+Primary
+On surface
+On surface variant
+link
+Copy link
+Outlined text field states
+States are visual representations used to communicate the status of a component or interactive element. Learn more about interaction states
+link
+Copy link
+Enabled (empty)
+Focused (empty)
+Hovered (empty)
+Disabled (empty)
+Enabled (populated)
+Focused (populated)
+Hovered (populated)
+Disabled (populated)
+link
+Copy link
+Outlined text field error states
+Error states are visual representations used to communicate the status of a component or interactive element. An error message can display instructions on how to fix it. Error messages are displayed below the text field as supporting text until fixed.
+link
+Copy link
+Enabled (empty)
+Focused (empty)
+Hovered (empty)
+Enabled (populated)
+Focused (populated)
+Hovered (populated)
+link
+Copy link
+Outlined text field measurements
+link
+Copy link
+Padding and size measurements without icons
+link
+Copy link
+Padding and size measurements with icons
+link
+Copy link
+Padding and size measurements with supporting text and character count
+link
+Copy link
+Attribute	Value
+Container height
+56dp
+Left/right padding without icons
+16dp
+Left/right padding with icons
+12dp
+Padding between icons and text
+16dp
+Icon alignment
+Vertically centered
+Supporting text and character counter top padding
+4dp
+Padding between supporting text and character counter
+16dp
+Label alignment
+Vertically centered
+Left/right padding populated label text
+4dp
+Target size	56dp
+link
+Copy link
+Outlined text field configurations
+link
+Copy link
+Empty and populated outlined text fields with:
+Supporting text
+Trailing icon
+Leading icon
+Leading and trailing icons
+Prefix
+Suffix
+Multi-line text field
+arrow_left_alt
+Previous
+Text fields: Overview
+Up next
+arrow_right_alt
+Text fields: Guidelines
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback

@@ -1,0 +1,132 @@
+Skip to main content
+search
+material_design
+Home
+apps
+Get started
+code
+Develop
+book
+Foundations
+palette
+Styles
+add_circle
+Components
+pages
+Blog
+play_arrow
+pause
+dark_mode
+light_mode
+Breakpoints
+Breakpoints ensure layouts work across a wide range of devices
+Overview
+Compact
+Medium
+Expanded
+Large & extra-large
+On this page
+Breakpoints
+Navigation
+Panes
+Spacing
+Special considerations
+link
+Copy link
+Layouts for medium breakpoints are for screen widths from 600dp to 839dp.
+link
+Copy link
+Single-pane layouts can focus attention on one action or view, such as a video call
+link
+Copy link
+Navigation
+link
+Copy link
+Place navigation components close to edges of the window where they’re easier to reach:
+Single-pane layouts: Navigation rail
+Two-pane layouts: Navigation bar
+The navigation rail can be hidden in secondary destinations as long as the primary destination can still be accessed using a back button.
+Navigation area
+Single pane
+link
+Copy link
+Panes
+link
+Copy link
+Single-pane layout
+In a medium layout, a single pane is recommended because of limited screen width.
+A single-pane layout is recommended for medium breakpoints
+link
+Copy link
+Two-pane layout
+Limit use of two panes for content with lower information density, such as a settings screen.
+Each pane in a two-pane layout should take up 50% of the window width. Avoid setting custom widths. A drag handle can be used to expand or collapse panes to be 100% of the window width.
+Two-pane layouts should use 50% widths for each pane by default
+link
+Copy link
+When adding navigation to a two-pane layout, use a navigation bar. This allows the panes to fully use the available window width.
+Two-pane layout with:
+Navigation bar
+link
+Copy link
+Spacing
+link
+Copy link
+Medium layouts have margins of 24dp.
+The spacer between panes is also 24dp.
+Use 24dp for margins and spacer in a medium layout
+link
+Copy link
+Special considerations
+link
+Copy link
+A medium layout will need to transition dynamically to a compact or expanded layout when:
+A foldable device is folded
+A tablet is rotated from portrait to landscape
+A product goes from full-screen to split-screen
+Multi-window mode is initiated
+A free-form window is resized
+Think of how a medium layout should change to a compact or expanded layout
+link
+Copy link
+Reachability
+For horizontal tablets and unfolded foldables, the top 25% of the screen is likely out of reach, unless the grip is adjusted. To accommodate device and hand sizes, limit the amount of interactions that are placed in the upper 25% of the screen.
+Limit interactions in the upper quarter of a screen, as they can be hard to reach
+link
+Copy link
+Avoid placing essential interactive elements too close to the bottom edge of the screen. Some users, particularly those with larger hands, might struggle to reach this area.
+Specify interactions in a layout with these ergonomic regions in mind:
+Users can reach this area by extending their fingers, which makes it inconvenient
+Users can reach this area comfortably
+Reaching this area is challenging when holding the device
+Medium breakpoint ergonomic regions:
+Inconvenient
+Comfortable
+Challenging
+arrow_left_alt
+Previous
+Breakpoints: Compact
+Up next
+arrow_right_alt
+Breakpoints: Expanded
+material_design
+Material Design is an adaptable system of guidelines, components, and tools that support the best practices of user interface design. Backed by open-source code, Material Design streamlines collaboration between designers and developers, and helps teams quickly build beautiful products.
+Social
+GitHub
+X
+YouTube
+Blog RSS
+Libraries
+Android
+Compose
+Flutter
+Web
+More Google sites
+Google Design
+Archived versions
+Material Design 1
+Material Design 2
+Privacy Policy
+Terms of Service
+Join research studies
+Feedback
