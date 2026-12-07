@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>弹簧取代缓动：动效范式的更换 · Expressive Journal</title>
+<meta name="description" content="M3 Expressive 的 motion physics system：spatial 与 effects 两个轴、令牌命名、速度选择，以及 Expressive 与 standard 的真实参数差异。">
+<meta name="theme-color" content="#fbf8ff">
+<script>try{var m=location.search.match(/[?&]theme=(dark|light)/);var t=m?m[1]:localStorage.getItem('ej-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Inter:wght@300..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/tokens.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+<link rel="stylesheet" href="../assets/css/pages.css">
+</head>
+<body>
+<a class="skip-link" href="#main">跳到正文</a>
+<div class="progress" aria-hidden="true"></div>
+<div class="ambient" aria-hidden="true"><div class="ambient__grain"></div></div>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="../index.html"><span class="brand__mark" aria-hidden="true"></span><span>Expressive&nbsp;Journal</span></a>
+    <ul class="nav__links" id="nav-links">
+      <li><a class="nav__link" href="../index.html">首页</a></li>
+      <li><a class="nav__link" href="../articles.html" aria-current="page">全部文章</a></li>
+      <li><a class="nav__link" href="../about.html">关于这个站</a></li>
+    </ul>
+    <div class="nav__actions">
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="切换深色主题" aria-pressed="false">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.2A8.6 8.6 0 1 1 9.8 3.5a6.9 6.9 0 0 0 10.7 10.7Z"/></svg>
+      </button>
+      <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="nav-links" aria-label="打开导航菜单">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <article>
+    <header class="article-hero">
+      <div class="container"><div class="article-hero__inner">
+        <span class="eyebrow">动效</span>
+        <h1>弹簧取代缓动：动效范式的更换</h1>
+        <p class="article-hero__lead">动效不再用「曲线 + 时长」描述，而是用刚度和阻尼。真正变的是 spatial 的弹簧参数；effects 一条没改。</p>
+        <div class="article-meta">
+          <span>8 分钟阅读</span><span class="dot"></span>
+          <span>核验日期 2026-11-16</span><span class="dot"></span>
+          <span>来源：m3.material.io/styles/shape</span>
+        </div>
+      </div></div>
+    </header>
+    <figure class="article-cover container" style="background-image:url('../assets/img/art-motion.svg');background-size:cover;background-position:center;background-repeat:no-repeat">
+      <img src="https://images.unsplash.com/photo-1604871000636-074fa5117945?auto=format&fit=crop&w=1600&q=72" alt="流动的光影与运动的痕迹" data-fallback loading="eager" decoding="async">
+      <figcaption>配图：Unsplash 免费授权 · 加载失败时回退为站内生成图形</figcaption>
+    </figure>
+    <div class="container article-layout" style="margin-top: var(--sp-7)">
+      <nav class="toc" aria-label="本文目录">
+        <div class="toc__title">目录</div>
+        <ol>
+          <li><a href="#shift"><span style="opacity:.5;margin-right:6px">01</span>动效范式已经换了</a></li>
+          <li><a href="#axis"><span style="opacity:.5;margin-right:6px">02</span>弹簧的两个轴</a></li>
+          <li><a href="#token"><span style="opacity:.5;margin-right:6px">03</span>令牌怎么命名</a></li>
+          <li><a href="#speed"><span style="opacity:.5;margin-right:6px">04</span>速度怎么选</a></li>
+          <li><a href="#diff"><span style="opacity:.5;margin-right:6px">05</span>差异在参数，不在时长</a></li>
+          <li><a href="#web"><span style="opacity:.5;margin-right:6px">06</span>网页怎么近似</a></li>
+        </ol>
+      </nav>
+      <div class="prose">
+        <h2 id="shift"><span class="num">01</span>动效范式已经换了</h2>
+        <p>官网原文：<strong>「Material introduced the motion physics system with M3 Expressive. ... The physics system is replacing the previous system based on easing and duration.」</strong></p>
+        <p>更狠的一句在后面：</p>
+        <blockquote><p>「The easing and duration system is still used for transitions and can be used by teams that haven't yet updated to GM3 Expressive, but is no longer maintained.」</p></blockquote>
+        <p>所以现在的分工是：</p>
+        <table>
+          <thead><tr><th>你在做什么</th><th>该用什么</th></tr></thead>
+          <tbody>
+            <tr><td>组件内动效（按下、展开、状态切换、形状变化）</td><td><strong>弹簧（spring）</strong></td></tr>
+            <tr><td>平台级转场（页面进出、共享元素）</td><td>目前仍是 easing + duration（官方说将来也会换）</td></tr>
+            <tr><td>老项目还没上 Expressive</td><td>可以继续用 easing + duration，但不会有新维护</td></tr>
+          </tbody>
+        </table>
+        <p>新项目直接按弹簧写，不要从 easing 表里抄数值——那是给存量代码用的。</p>
+
+        <h2 id="axis"><span class="num">02</span>弹簧的两个轴</h2>
+        <table>
+          <thead><tr><th>轴</th><th>取值</th><th>含义</th></tr></thead>
+          <tbody>
+            <tr><td>运动类型</td><td><code>spatial</code></td><td>屏幕上移动的东西：位置、旋转、尺寸、圆角。<strong>会过冲并弹到位</strong></td></tr>
+            <tr><td></td><td><code>effects</code></td><td>颜色、透明度。<strong>不允许过冲</strong></td></tr>
+            <tr><td>速度</td><td><code>fast</code> / <code>default</code> / <code>slow</code></td><td>小元素用 fast，大范围用 slow，大多数用 default</td></tr>
+          </tbody>
+        </table>
+        <p>「effects 不允许过冲」是个很实用的约束：透明度过冲到负值、颜色过冲到色域外，在实现上都会出问题。这条规则把两类完全不同的物理行为分开了。</p>
+
+        <h2 id="token"><span class="num">03</span>令牌怎么命名</h2>
+        <div class="code-block"><button class="copy" type="button">复制</button><pre><code>md.sys.motion.spring.{speed}.{type}
+
+// 例：
+md.sys.motion.spring.fast.spatial
+md.sys.motion.spring.default.effects</code></pre></div>
+        <p>关键细节：<strong>scheme（expressive / standard）不在令牌名里</strong>。它在产品层统一指定，作用于所有令牌。这样切换 scheme 不用改代码里的令牌引用——和色彩系统「角色名稳定、取值可换」是同一套思路。</p>
+
+        <h2 id="speed"><span class="num">04</span>速度怎么选</h2>
+        <table>
+          <thead><tr><th>速度</th><th>spatial 例子</th><th>effects 例子</th></tr></thead>
+          <tbody>
+            <tr><td>default</td><td>部分覆盖屏幕：底部弹层、展开的导航栏</td><td>导航栏内内容的透明度</td></tr>
+            <tr><td>fast</td><td>小组件：开关、按钮</td><td>开关滑杆的颜色变化</td></tr>
+            <tr><td>slow</td><td>全屏动画</td><td>全屏内容刷新</td></tr>
+          </tbody>
+        </table>
+
+        <h2 id="diff"><span class="num">05</span>差异在参数，不在时长</h2>
+        <p>读 <code>ExpressiveMotionTokens.kt</code> 与 <code>StandardMotionTokens.kt</code> 得到的结论，和「Expressive 更慢更弹」这个直觉不太一样：</p>
+        <ul>
+          <li><strong>effects 完全相同</strong>：damping 1.0，stiffness 1600 / 3800 / 800。</li>
+          <li><strong>差异全在 spatial</strong>：damping 0.9 → 0.8 / 0.6，stiffness 700 → 380 / 800。</li>
+        </ul>
+        <p>没有「推荐时长差异」，差异就是弹簧参数。这解释了为什么 Expressive 的按钮按下去会「回弹」：damping 更低，过冲更明显。</p>
+
+        <h2 id="web"><span class="num">06</span>网页怎么近似</h2>
+        <p>CSS 的 <code>cubic-bezier()</code> 不是弹簧——它没有刚度与阻尼，无法真正过冲后被拉回平衡位置。能做的是用带过冲的贝塞尔曲线做视觉近似：</p>
+        <div class="code-block"><button class="copy" type="button">复制</button><pre><code>/* 近似，不是等价 */
+--spring-fast-spatial: 420ms cubic-bezier(0.34, 1.56, 0.64, 1);
+--spring-default-spatial: 620ms cubic-bezier(0.22, 1.4, 0.36, 1);
+--spring-slow-spatial: 900ms cubic-bezier(0.18, 1.24, 0.32, 1);
+--ease-effects: 240ms cubic-bezier(0.2, 0, 0, 1);</code></pre></div>
+        <div class="spring-demo">
+          <div class="spring-track" aria-hidden="true"><div class="spring-ball"></div></div>
+          <div class="spring-track" aria-hidden="true" style="--spring: var(--spring-fast-spatial)"><div class="spring-ball"></div></div>
+          <div class="spring-note">进入视口时自动跑一次；把鼠标移到轨道上也能触发。三条轨道用的是同一个 CSS 过渡，真实弹簧需要逐帧积分，这里只是近似。</div>
+        </div>
+        <div class="callout callout--warn">
+          <div class="callout__icon">!</div>
+          <div>
+            <h4>明说这是近似</h4>
+            <p>要拿到真实弹簧，得用 Web Animations API 或 JS 逐帧积分。本站选择近似，因为这里的动效只解释「状态变了」，不承担关键信息——这也符合「关掉动效后界面还成立」那条判断。</p>
+          </div>
+        </div>
+        <p>另外，<code>prefers-reduced-motion</code> 打开时，首屏形状动画、跑马灯、滚动进入全部停止，弹簧演示不自动播放。</p>
+
+        <div class="callout callout--ok">
+          <div class="callout__icon">✓</div>
+          <div>
+            <h4>关键结论</h4>
+            <p>动效范式从「曲线 + 时长」换成了「刚度 + 阻尼」。分 spatial 与 effects 两个轴，scheme 写在产品层而不是令牌名里。</p>
+          </div>
+        </div>
+        <p class="muted" style="font-size:.875rem">依据 <code>01-Foundations/motion.md</code>，核验日期 2026-11-14 / 2026-11-16；令牌与参数来自官方正文与 Compose 源码。</p>
+        <div class="article-nav">
+          <a href="shape.html"><span>← 上一篇</span><strong>十档圆角，不是七档</strong></a>
+          <a href="components.html"><span>下一篇 →</span><strong>37 个组件的状态地图</strong></a>
+        </div>
+      </div>
+    </div>
+  </article>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer__bottom" style="margin-top:0;border-top:none">
+      <span>© <span data-year>2026</span> Expressive Journal · 示例项目，非 Google 官方</span>
+      <span><a href="../articles.html">全部文章</a> · <a href="../about.html">关于这个站</a></span>
+    </div>
+  </div>
+</footer>
+<button class="to-top" type="button" aria-label="回到顶部">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+</button>
+<script src="../assets/js/site.js" defer></script>
+</body>
+</html>

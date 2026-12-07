@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>26 个角色，不是 26 个颜色 · Expressive Journal</title>
+<meta name="description" content="Material 3 色彩系统的 26 个标准角色、四个易混词、三个常见错误，以及动态取色到底改了什么。">
+<meta name="theme-color" content="#fbf8ff">
+<script>try{var m=location.search.match(/[?&]theme=(dark|light)/);var t=m?m[1]:localStorage.getItem('ej-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Inter:wght@300..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/tokens.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+<link rel="stylesheet" href="../assets/css/pages.css">
+</head>
+<body>
+<a class="skip-link" href="#main">跳到正文</a>
+<div class="progress" aria-hidden="true"></div>
+<div class="ambient" aria-hidden="true"><div class="ambient__grain"></div></div>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="../index.html"><span class="brand__mark" aria-hidden="true"></span><span>Expressive&nbsp;Journal</span></a>
+    <ul class="nav__links" id="nav-links">
+      <li><a class="nav__link" href="../index.html">首页</a></li>
+      <li><a class="nav__link" href="../articles.html" aria-current="page">全部文章</a></li>
+      <li><a class="nav__link" href="../about.html">关于这个站</a></li>
+    </ul>
+    <div class="nav__actions">
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="切换深色主题" aria-pressed="false">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.2A8.6 8.6 0 1 1 9.8 3.5a6.9 6.9 0 0 0 10.7 10.7Z"/></svg>
+      </button>
+      <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="nav-links" aria-label="打开导航菜单">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <article>
+    <header class="article-hero">
+      <div class="container"><div class="article-hero__inner">
+        <span class="eyebrow">色彩</span>
+        <h1>26 个角色，不是 26 个颜色</h1>
+        <p class="article-hero__lead">色彩系统里最重要的是角色，不是色值。角色名是稳定接口，色值是可能被替换的实现——想清楚这一点，深色主题和动态取色都不用返工。</p>
+        <div class="article-meta">
+          <span>7 分钟阅读</span><span class="dot"></span>
+          <span>核验日期 2026-11-16</span><span class="dot"></span>
+          <span>来源：m3.material.io/styles/color</span>
+        </div>
+      </div></div>
+    </header>
+    <figure class="article-cover container" style="background-image:url('../assets/img/art-color.svg');background-size:cover;background-position:center;background-repeat:no-repeat">
+      <img src="https://images.unsplash.com/photo-1557683316-973673baf926?auto=format&fit=crop&w=1600&q=72" alt="彩色渐变抽象背景" data-fallback loading="eager" decoding="async">
+      <figcaption>配图：Unsplash 免费授权 · 加载失败时回退为站内生成图形</figcaption>
+    </figure>
+    <div class="container article-layout" style="margin-top: var(--sp-7)">
+      <nav class="toc" aria-label="本文目录">
+        <div class="toc__title">目录</div>
+        <ol>
+          <li><a href="#roles"><span style="opacity:.5;margin-right:6px">01</span>26 个角色，六组</a></li>
+          <li><a href="#words"><span style="opacity:.5;margin-right:6px">02</span>先分清四个词</a></li>
+          <li><a href="#wrong"><span style="opacity:.5;margin-right:6px">03</span>三个常见错误</a></li>
+          <li><a href="#static"><span style="opacity:.5;margin-right:6px">04</span>error 是静态色</a></li>
+          <li><a href="#dynamic"><span style="opacity:.5;margin-right:6px">05</span>动态取色改的是取值</a></li>
+          <li><a href="#site"><span style="opacity:.5;margin-right:6px">06</span>本站怎么用这些角色</a></li>
+        </ol>
+      </nav>
+      <div class="prose">
+        <h2 id="roles"><span class="num">01</span>26 个角色，六组</h2>
+        <p>官网原文：<strong>「There are 26 standard color roles organized into six groups: primary, secondary, tertiary, error, surface, and outline.」</strong></p>
+        <p>再加一组<strong>可选的 add-on 角色</strong>。add-on 不是「高级用法」，而是「大多数产品不需要」——官网说得很直白：不确定要不要用，就是不需要。</p>
+        <p>官网有「26」与「26+」两种写法：26 是标准角色数；「26+」出现在 overview 与 advanced 页，指加上 add-on 之后的规模。</p>
+        <table>
+          <thead><tr><th>角色</th><th>用途（官网表述）</th></tr></thead>
+          <tbody>
+            <tr><td><code>primary</code></td><td>最重要的组件：FAB、高强调按钮、激活态</td></tr>
+            <tr><td><code>secondary</code></td><td>不那么突出的组件：Filter Chip、导航图标选中态、次要按钮</td></tr>
+            <tr><td><code>tertiary</code></td><td>需要特别强调但不需要立即注意的小元素：badge、通知</td></tr>
+            <tr><td><code>error</code></td><td>错误与危险操作的强调色，静态色</td></tr>
+            <tr><td><code>surface</code></td><td>背景、大面积低强调区域</td></tr>
+            <tr><td><code>outline</code></td><td>边界与分隔线</td></tr>
+          </tbody>
+        </table>
+
+        <h3>每组有四个位置</h3>
+        <p>强调三组各 4 个：<code>primary</code> / <code>onPrimary</code> / <code>primaryContainer</code> / <code>onPrimaryContainer</code>，secondary 与 tertiary 同理。error 也是 4 个。剩下的 surface 家族与 outline 各司其职。</p>
+
+        <h2 id="words"><span class="num">02</span>先分清四个词</h2>
+        <table>
+          <thead><tr><th>词</th><th>含义</th><th>常见误用</th></tr></thead>
+          <tbody>
+            <tr><td>Surface</td><td>背景、大面积低强调区域</td><td>当成卡片专用色</td></tr>
+            <tr><td>Container</td><td><strong>前景元素的填充色</strong>（按钮底、Chip 底）</td><td><strong>拿它当文字色</strong>——官方明确禁止</td></tr>
+            <tr><td>On</td><td>画在配对颜色之上的文字 / 图标色</td><td>自己拿白或黑硬顶</td></tr>
+            <tr><td>Variant</td><td>同名角色的低强调版本</td><td>用 <code>outlineVariant</code> 定义可点击边界</td></tr>
+          </tbody>
+        </table>
+
+        <h2 id="wrong"><span class="num">03</span>三个常见错误</h2>
+        <ol>
+          <li><strong>把 Container 当文字色。</strong>Container 是填充色，画在它上面的字必须用配对的 <code>on*Container</code>。</li>
+          <li><strong>用 <code>outlineVariant</code> 画可点击边界。</strong>Variant 是低强调版本，用它做按钮描边会让边界感知不到；可点击边界用 <code>outline</code>。</li>
+          <li><strong>把「输入框用 tertiary」记成结论。</strong>官网分层是：tertiary 用于 badge、通知这类小元素；<strong>输入框用的是 <code>tertiaryContainer</code></strong>。这一条在知识库里做过一次修正。</li>
+        </ol>
+
+        <div class="callout">
+          <div class="callout__icon">i</div>
+          <div>
+            <h4>四层强调的顺序</h4>
+            <p>primary 是最重要的操作与元素；secondary 不需要立即注意、也不需要强调；tertiary 需要特别强调但不需要立即注意，且作用在较小的元素上。</p>
+          </div>
+        </div>
+
+        <h2 id="static"><span class="num">04</span>error 是静态色</h2>
+        <p>error 是静态色——在任意 dynamic color scheme 中都默认保持不变（但仍随浅色 / 深色主题适配）。所以「错误必须显眼」这件事，不依赖品牌色，也不该被动态取色改掉。</p>
+        <p>这条对实现有直接影响：不要给 error 绑定品牌调色板。它属于系统语义，不属于品牌表达。</p>
+
+        <h2 id="dynamic"><span class="num">05</span>动态取色改的是取值，不是名字</h2>
+        <p>这是整个系统最容易被忽略的抽象：<strong>角色名是稳定的接口，色值是可能被替换的实现</strong>。动态取色换的是后者。</p>
+        <p>因此当你要写一套主题时，正确的单位是「角色」，不是「十六进制值」。本站的深色主题就是照这个思路做的：角色名一个不改，只重写取值。</p>
+        <div class="code-block"><button class="copy" type="button">复制</button><pre><code>:root {
+  --md-primary: #5b34e8;
+  --md-on-primary: #ffffff;
+  --md-primary-container: #e7deff;
+}
+
+/* 深色主题：名字相同，取值重写 */
+[data-theme="dark"] {
+  --md-primary: #c9b8ff;
+  --md-on-primary: #2b0f79;
+  --md-primary-container: #4527c9;
+}</code></pre></div>
+
+        <h2 id="site"><span class="num">06</span>本站怎么用这些角色</h2>
+        <p>下面这些色块直接读当前主题的 CSS 变量。切换右上角的主题按钮，它们会一起变——因为它们引用的是角色，不是写死的颜色。</p>
+        <div class="swatches">
+          <div class="swatch"><div class="swatch__chip" style="background:var(--md-primary); border-bottom:1px solid var(--md-outline-variant)"></div><div class="swatch__meta"><strong>primary</strong><code>var(--md-primary)</code></div></div>
+          <div class="swatch"><div class="swatch__chip" style="background:var(--md-primary-container); border-bottom:1px solid var(--md-outline-variant)"></div><div class="swatch__meta"><strong>primaryContainer</strong><code>var(--md-primary-container)</code></div></div>
+          <div class="swatch"><div class="swatch__chip" style="background:var(--md-secondary-container); border-bottom:1px solid var(--md-outline-variant)"></div><div class="swatch__meta"><strong>secondaryContainer</strong><code>var(--md-secondary-container)</code></div></div>
+          <div class="swatch"><div class="swatch__chip" style="background:var(--md-tertiary-container); border-bottom:1px solid var(--md-outline-variant)"></div><div class="swatch__meta"><strong>tertiaryContainer</strong><code>var(--md-tertiary-container)</code></div></div>
+          <div class="swatch"><div class="swatch__chip" style="background:var(--md-surface); border-bottom:1px solid var(--md-outline-variant)"></div><div class="swatch__meta"><strong>surface</strong><code>var(--md-surface)</code></div></div>
+          <div class="swatch"><div class="swatch__chip" style="background:var(--md-surface-container); border-bottom:1px solid var(--md-outline-variant)"></div><div class="swatch__meta"><strong>surfaceContainer</strong><code>var(--md-surface-container)</code></div></div>
+          <div class="swatch"><div class="swatch__chip" style="background:var(--md-outline); border-bottom:1px solid var(--md-outline-variant)"></div><div class="swatch__meta"><strong>outline</strong><code>var(--md-outline)</code></div></div>
+          <div class="swatch"><div class="swatch__chip" style="background:var(--md-error); border-bottom:1px solid var(--md-outline-variant)"></div><div class="swatch__meta"><strong>error</strong><code>var(--md-error)</code></div></div>
+        </div>
+        <p class="muted" style="font-size:.875rem">本站配色是「按角色名组织的网页实现」，不是官方色板导出，也不是动态取色算法的复原。想看官方取值，请用 Material Theme Builder 导出后对照。</p>
+
+        <div class="callout callout--ok">
+          <div class="callout__icon">✓</div>
+          <div>
+            <h4>关键结论</h4>
+            <p>写颜色时问自己一句：我现在选的是一个<strong>角色</strong>，还是一个<strong>色值</strong>？如果是后者，深色主题和动态取色都会让你返工。</p>
+          </div>
+        </div>
+        <p class="muted" style="font-size:.875rem">依据 <code>01-Foundations/color-system.md</code>，核验日期 2026-11-16；26 个角色与六组分组按官网原文核对。</p>
+        <div class="article-nav">
+          <a href="expressive.html"><span>← 上一篇</span><strong>Expressive 全景</strong></a>
+          <a href="typography.html"><span>下一篇 →</span><strong>30 档字阶，不是 15 档</strong></a>
+        </div>
+      </div>
+    </div>
+  </article>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer__bottom" style="margin-top:0;border-top:none">
+      <span>© <span data-year>2026</span> Expressive Journal · 示例项目，非 Google 官方</span>
+      <span><a href="../articles.html">全部文章</a> · <a href="../about.html">关于这个站</a></span>
+    </div>
+  </div>
+</footer>
+<button class="to-top" type="button" aria-label="回到顶部">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+</button>
+<script src="../assets/js/site.js" defer></script>
+</body>
+</html>

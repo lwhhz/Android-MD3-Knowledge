@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>关于这个站 · Expressive Journal</title>
+<meta name="description" content="Expressive Journal 的定位、技术实现、配图授权与来源原则：一个零构建的 Material 3 Expressive 网页示例。">
+<meta name="theme-color" content="#fbf8ff">
+<script>try{var m=location.search.match(/[?&]theme=(dark|light)/);var t=m?m[1]:localStorage.getItem('ej-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Inter:wght@300..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body>
+<a class="skip-link" href="#main">跳到正文</a>
+<div class="ambient" aria-hidden="true"><div class="ambient__grain"></div></div>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html">
+      <span class="brand__mark" aria-hidden="true"></span>
+      <span>Expressive&nbsp;Journal</span>
+    </a>
+    <ul class="nav__links" id="nav-links">
+      <li><a class="nav__link" href="index.html">首页</a></li>
+      <li><a class="nav__link" href="articles.html">全部文章</a></li>
+      <li><a class="nav__link" href="about.html" aria-current="page">关于这个站</a></li>
+    </ul>
+    <div class="nav__actions">
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="切换深色主题" aria-pressed="false">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.2A8.6 8.6 0 1 1 9.8 3.5a6.9 6.9 0 0 0 10.7 10.7Z"/></svg>
+      </button>
+      <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="nav-links" aria-label="打开导航菜单">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-head">
+    <div class="container">
+      <span class="eyebrow">About</span>
+      <h1>用一套设计规范，写另一个界面</h1>
+      <p>这个站是知识库的第二个示例：第一个（PrismGallery）证明了规范能落进 Android 原生代码，这一个证明同一套规范也能落进网页。</p>
+    </div>
+  </section>
+
+  <figure class="article-cover container" style="margin-bottom: var(--sp-7)">
+    <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=1600&q=72" alt="复古键盘与屏幕的暖色照片" data-fallback loading="eager" decoding="async">
+    <figcaption>配图来自 Unsplash，免费授权</figcaption>
+  </figure>
+
+  <section class="section section--tight">
+    <div class="container about-grid">
+      <div class="prose" style="max-width: 66ch">
+        <h2 style="border-top: none; padding-top: 0; margin-top: 0">它想说明什么</h2>
+        <p>知识库里的每一条结论都带着核验日期与核验方式。这个博客把它们改写成可以顺读的文章，同时让页面本身成为论据：如果 26 个色彩角色、30 档字阶、10 档圆角真的能组成一个好看的界面，那这套系统就是可用的。</p>
+        <p>所以这里没有「设计师风格」的随意取值。圆角用的是官方十档里的 4 / 8 / 12 / 16 / 20 / 28 / 32 / 48；字阶按 baseline 15 档映射到 <code>rem</code>；色彩用角色名组织，浅色和深色主题共用同一套角色，只换取值。</p>
+
+        <h2>三条自我约束</h2>
+        <ul>
+          <li><strong>不做构建。</strong>没有 <code>npm install</code>，没有打包器。双击 <code>index.html</code> 就能看，部署到任何静态托管也能看。</li>
+          <li><strong>不引第三方库。</strong>没有 UI 框架、没有动画库、没有图标包。图标是内联 SVG，滚动动画是 <code>IntersectionObserver</code>。</li>
+          <li><strong>不假装官方。</strong>这是个人整理与实现，不是 Google 发布的模板。规范原文与个人推论在文章里分开标注。</li>
+        </ul>
+
+        <h2>怎么读这里的结论</h2>
+        <p>文章里的数值分三档可信度：</p>
+        <table>
+          <thead><tr><th>标记</th><th>含义</th><th>例子</th></tr></thead>
+          <tbody>
+            <tr><td>官方原文</td><td>从 m3.material.io 渲染后的正文里取到</td><td>十档圆角的 dp 值</td></tr>
+            <tr><td>源码实证</td><td>读官方 Maven artifact 的 <code>sources.jar</code> 得到</td><td><code>@ExperimentalMaterial3ExpressiveApi</code> 的逐项标注</td></tr>
+            <tr><td>⚠️ 推断</td><td>由二手材料或经验归纳，不代表规范</td><td>「M3 三原则」这类二手归纳</td></tr>
+          </tbody>
+        </table>
+        <p>看到第三种，请当参考看，不要当需求写进 PRD。</p>
+
+        <h2>站点的技术实现</h2>
+        <p>三个 CSS 文件、一个 JS 文件、九个 HTML 页面：</p>
+        <ul>
+          <li><code>tokens.css</code> — 设计令牌：色彩角色、字阶、形状、间距、层级、动效曲线。</li>
+          <li><code>site.css</code> — 基础与组件：导航、按钮、Chip、卡片、首屏形状舞台、页脚。</li>
+          <li><code>pages.css</code> — 二级页面：归档工具条、正文排版、目录、色板、字阶取样、圆角与弹簧演示。</li>
+          <li><code>site.js</code> — 主题切换、移动端菜单、滚动进入、阅读进度、目录高亮、代码复制、归档筛选与搜索。</li>
+        </ul>
+        <p>首屏的形状是纯 CSS 动画的 <code>border-radius</code> 插值，不是 Lottie、不是视频、不是 Canvas。它每秒都在花 GPU 的钱，所以只在首屏出现一次，进入视口后跑，离开也不额外计算。</p>
+
+        <h2 id="credits">配图与授权</h2>
+        <p>所有照片来自 <a href="https://unsplash.com/license" target="_blank" rel="noopener noreferrer">Unsplash</a>，按 Unsplash License 免费使用（可商用、无需署名，保留原始照片 ID 便于回溯）。站内的抽象图形、色板、圆角与弹簧演示，全部由 CSS 与内联 SVG 现场生成。</p>
+        <p>用到的照片 ID：</p>
+        <ul>
+          <li><code>1618005182384-a83a8bd57fbe</code> · 首页头图</li>
+          <li><code>1550684376-efcbd6e3f031</code> · 表现力</li>
+          <li><code>1557683316-973673baf926</code> · 色彩</li>
+          <li><code>1620121692029-d088224ddc74</code> · 字体</li>
+          <li><code>1635776062127-d379bfcba9f8</code> · 形状</li>
+          <li><code>1604871000636-074fa5117945</code> · 动效</li>
+          <li><code>1519681393784-d120267933ba</code> · 组件</li>
+          <li><code>1550745165-9bc0b252726f</code> · 本页</li>
+        </ul>
+        <p>如果网络无法访问图片 CDN，卡片会自动退回到预设的渐变底，不出现破图占位符。</p>
+      </div>
+
+      <aside style="display: grid; gap: var(--sp-5)">
+        <div class="about-card reveal">
+          <h3>一句话</h3>
+          <ul>
+            <li><b>定位</b><span>知识库的网页示例，非官方模板</span></li>
+            <li><b>形态</b><span>纯静态多页站点，零依赖零构建</span></li>
+            <li><b>页面</b><span>首页 + 归档 + 6 篇专题 + 关于</span></li>
+            <li><b>主题</b><span>浅色 / 深色，跟随系统、可手动切换，偏好写入 localStorage 跨页保持</span></li>
+            <li><b>动效</b><span>CSS 弹簧近似 + IntersectionObserver</span></li>
+          </ul>
+        </div>
+
+        <div class="about-card reveal" data-delay="80">
+          <h3>构建顺序</h3>
+          <ol class="timeline">
+            <li><strong>定令牌</strong>色彩角色 → 字阶 → 形状 → 间距 → 动效</li>
+            <li><strong>搭骨架</strong>顶栏与首屏，先把「形状舞台」跑通</li>
+            <li><strong>写组件</strong>按钮、Chip、卡片、引用块、页脚</li>
+            <li><strong>做二级页</strong>归档 + 文章模板 + 关于</li>
+            <li><strong>补交互</strong>主题、筛搜、进度、目录高亮</li>
+          </ol>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="container">
+      <div class="quote reveal">
+        <p>如果关掉动效之后界面还成立，说明信息没有绑在动效上。</p>
+        <cite>—— 这条规则同样适用于本站：<code>prefers-reduced-motion</code> 打开时，所有形状与跑马灯停止。</cite>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a class="brand" href="index.html">
+          <span class="brand__mark" aria-hidden="true"></span>
+          <span>Expressive Journal</span>
+        </a>
+        <p>一份 Material Design 3 知识库的网页示例。所有结论标注核验日期；标着「⚠️ 推断」的就是推断，不当规范用。</p>
+      </div>
+      <div class="footer__col">
+        <h3>阅读</h3>
+        <ul>
+          <li><a href="articles.html">全部文章</a></li>
+          <li><a href="article/expressive.html">表现力总览</a></li>
+          <li><a href="article/components.html">组件地图</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h3>关于</h3>
+        <ul>
+          <li><a href="about.html">这个站怎么做的</a></li>
+          <li><a href="about.html#credits">配图与授权</a></li>
+          <li><a href="../../README.md">回到知识库仓库</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© <span data-year>2026</span> Expressive Journal · 示例项目，非 Google 官方</span>
+      <span>Material Design 3 与 Expressive 是 Google 的设计体系；本站为个人整理与实现。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" type="button" aria-label="回到顶部">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+</button>
+
+<script src="assets/js/site.js" defer></script>
+</body>
+</html>

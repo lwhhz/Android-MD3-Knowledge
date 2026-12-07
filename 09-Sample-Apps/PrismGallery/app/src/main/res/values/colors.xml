@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="prism_window_background">#FFFBFE</color>
+    <color name="prism_launcher_background">#3F2A6B</color>
+</resources>

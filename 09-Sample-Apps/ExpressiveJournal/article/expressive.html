@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Expressive 全景：一次可以选择不接入的扩张 · Expressive Journal</title>
+<meta name="description" content="Material 3 Expressive 的主题入口、五个新组件、1.5.0 的 API 状态，以及三条判断该不该用的规则。">
+<meta name="theme-color" content="#fbf8ff">
+<script>try{var m=location.search.match(/[?&]theme=(dark|light)/);var t=m?m[1]:localStorage.getItem('ej-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Inter:wght@300..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/tokens.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+<link rel="stylesheet" href="../assets/css/pages.css">
+</head>
+<body>
+<a class="skip-link" href="#main">跳到正文</a>
+<div class="progress" aria-hidden="true"></div>
+<div class="ambient" aria-hidden="true"><div class="ambient__grain"></div></div>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="../index.html">
+      <span class="brand__mark" aria-hidden="true"></span>
+      <span>Expressive&nbsp;Journal</span>
+    </a>
+    <ul class="nav__links" id="nav-links">
+      <li><a class="nav__link" href="../index.html">首页</a></li>
+      <li><a class="nav__link" href="../articles.html" aria-current="page">全部文章</a></li>
+      <li><a class="nav__link" href="../about.html">关于这个站</a></li>
+    </ul>
+    <div class="nav__actions">
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="切换深色主题" aria-pressed="false">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.2A8.6 8.6 0 1 1 9.8 3.5a6.9 6.9 0 0 0 10.7 10.7Z"/></svg>
+      </button>
+      <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="nav-links" aria-label="打开导航菜单">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <article>
+    <header class="article-hero">
+      <div class="container">
+        <div class="article-hero__inner">
+          <span class="eyebrow">表现力 · 总览</span>
+          <h1>Expressive 全景：一次可以选择不接入的扩张</h1>
+          <p class="article-hero__lead">它改的是主题默认值、动效强度、形状幅度和字阶，而不是逼你重做一遍界面。但「换个主题」这四个字背后的视觉回归，比想象中重。</p>
+          <div class="article-meta">
+            <span>9 分钟阅读</span><span class="dot"></span>
+            <span>核验日期 2026-11-22</span><span class="dot"></span>
+            <span>来源：m3.material.io · Android Developers</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <figure class="article-cover container" style="background-image:url('../assets/img/art-expressive.svg');background-size:cover;background-position:center;background-repeat:no-repeat">
+      <img src="https://images.unsplash.com/photo-1550684376-efcbd6e3f031?auto=format&fit=crop&w=1600&q=72" alt="紫色抽象纹理" data-fallback loading="eager" decoding="async">
+      <figcaption>配图：Unsplash 免费授权 · 加载失败时回退为站内生成图形</figcaption>
+    </figure>
+
+    <div class="container article-layout" style="margin-top: var(--sp-7)">
+      <nav class="toc" aria-label="本文目录">
+        <div class="toc__title">目录</div>
+        <ol>
+          <li><a href="#what"><span style="opacity:.5;margin-right:6px">01</span>它是扩张，不是新版本</a></li>
+          <li><a href="#theme"><span style="opacity:.5;margin-right:6px">02</span>主题入口只有一层</a></li>
+          <li><a href="#status"><span style="opacity:.5;margin-right:6px">03</span>组件状态怎么查</a></li>
+          <li><a href="#judge"><span style="opacity:.5;margin-right:6px">04</span>三条判断</a></li>
+          <li><a href="#avoid"><span style="opacity:.5;margin-right:6px">05</span>四种明确别用的场景</a></li>
+          <li><a href="#steps"><span style="opacity:.5;margin-right:6px">06</span>渐进接入四步</a></li>
+        </ol>
+      </nav>
+
+      <div class="prose">
+        <h2 id="what"><span class="num">01</span>它是扩张，不是新版本</h2>
+        <p>Material 3 Expressive 的官方定位是「expansion pack」——表现力扩展包，不是 M4。它改变的是四件事：主题默认值、动效强度、形状变化幅度、字阶扩展，再加上一批新组件。不接入的代码不受影响。</p>
+        <p>这个定位很关键：它意味着你可以只把它当成一次可选升级，而不必把整个产品的设计语言重做一遍。</p>
+        <blockquote><p>官方把 Expressive 描述成「可以选择性接入」的扩展，而不是一次强制迁移。</p></blockquote>
+        <p>版本线上，<strong>material3 1.5.0 已于 2026-11-18 转为 stable</strong>（官方版本表、正文条目、Maven 三方一致）。下一轮 alpha 是 1.6.0-alpha01。</p>
+
+        <h2 id="theme"><span class="num">02</span>主题入口只有一层</h2>
+        <p>接入方式是换外层，不是逐组件改样式：</p>
+        <div class="code-block"><button class="copy" type="button">复制</button><pre><code>MaterialExpressiveTheme(
+    colorScheme = expressiveLightColorScheme(),
+    typography = AppTypography,
+    shapes = AppShapes
+) {
+    AppContent()
+}</code></pre></div>
+        <p>两个事实让迁移变得机械：</p>
+        <ul>
+          <li><code>MaterialExpressiveTheme</code> 的颜色槽位与 M3 完全一致，只是构造器换成了 <code>expressiveLightColorScheme()</code> / <code>expressiveDarkColorScheme()</code>。</li>
+          <li>变的是默认形状（更圆）、组件内部动效规格、部分组件的默认样式。</li>
+        </ul>
+        <div class="callout callout--warn">
+          <div class="callout__icon">!</div>
+          <div>
+            <h4>风险：一次性改掉所有组件的默认外观</h4>
+            <p>换成 expressive 主题会同时改变你<strong>没打算改</strong>的那些组件。上线前要全量回归一遍视觉；如果项目已经在 <code>MaterialTheme</code> 下定制了大量 shape，切换后这些定制可能失效或叠加出错，先在测试分支验证。</p>
+          </div>
+        </div>
+
+        <h2 id="status"><span class="num">03</span>组件状态怎么查</h2>
+        <p>不要凭记忆判断 API 是否稳定。下面是读 <code>material3-1.5.0-rc01-sources.jar</code> 逐项核对的结果，1.5.0 GA 的 release notes 与之一致：</p>
+        <table>
+          <thead><tr><th>组件</th><th>Compose 入口</th><th>注释状态</th></tr></thead>
+          <tbody>
+            <tr><td>波浪进度条</td><td><code>LinearWavyProgressIndicator</code></td><td>✅ 已转正</td></tr>
+            <tr><td>加载指示器</td><td><code>LoadingIndicator</code></td><td>⚠️ 仍需 <code>@OptIn</code></td></tr>
+            <tr><td>悬浮工具栏</td><td><code>HorizontalFloatingToolbar</code></td><td>✅ 无实验注解，但有必填 <code>expanded</code></td></tr>
+            <tr><td>切换按钮</td><td><code>ToggleButton</code></td><td>✅ 无实验注解</td></tr>
+            <tr><td>按钮组</td><td><code>ButtonGroup</code></td><td>✅ 无实验注解</td></tr>
+            <tr><td>主题入口</td><td><code>MaterialExpressiveTheme</code></td><td>✅ 无实验注解</td></tr>
+            <tr><td>形状 morph</td><td><code>MaterialShapes</code> / <code>RoundedPolygon.toShape()</code></td><td>⚠️ 仍标注实验注解</td></tr>
+          </tbody>
+        </table>
+        <p>每一行都要在当前依赖版本里确认三件事：类是否存在、是否标注 <code>@ExperimentalMaterial3ExpressiveApi</code>、API reference 是否已标稳定。升级版本后必须重查。</p>
+
+        <h2 id="judge"><span class="num">04</span>三条判断</h2>
+        <p>Expressive 的价值在于<strong>表达状态的连续变化</strong>——按下时形状收缩、展开时工具栏变形——而不是让界面更花。落地前问三个问题：</p>
+        <ol>
+          <li><strong>这个动效在解释什么？</strong>如果只是好看，不用。</li>
+          <li><strong>关掉动效后还成立吗？</strong>不成立，说明信息被绑在动效上了。</li>
+          <li><strong>低端机上还流畅吗？</strong>Expressive 动效幅度大、涉及形状插值，比普通过渡更吃性能。</li>
+        </ol>
+
+        <h2 id="avoid"><span class="num">05</span>四种明确别用的场景</h2>
+        <table>
+          <thead><tr><th>场景</th><th>原因</th></tr></thead>
+          <tbody>
+            <tr><td>表单、设置、金融操作</td><td>这类界面以准确和稳定为第一优先</td></tr>
+            <tr><td>已有成熟视觉规范且与 Expressive 圆角冲突</td><td>两套形状语言同屏会不协调</td></tr>
+            <tr><td>需要与 Web / iOS 保持一致</td><td>跨端一致性优先于单端表现力</td></tr>
+            <tr><td>无障碍要求高、团队没精力做双重验证</td><td>形状 morph 与过冲动效需要额外回归</td></tr>
+          </tbody>
+        </table>
+
+        <h2 id="steps"><span class="num">06</span>渐进接入四步</h2>
+        <ol>
+          <li>先只换主题，不改任何组件，观察全站视觉偏移量。</li>
+          <li>挑一个低风险页面（关于页、空态页）试用 expressive 组件。</li>
+          <li>确认性能和回归成本后，再考虑进入主流程。</li>
+          <li>任何 expressive 用法都在代码里注释：为什么用、依赖哪个版本、转正后要做什么。</li>
+        </ol>
+
+        <div class="callout callout--ok">
+          <div class="callout__icon">✓</div>
+          <div>
+            <h4>关键结论</h4>
+            <p>Expressive 是一次可以选择不接入的扩张。它在颜色上是兼容的，在形状和动效上是不兼容的——所以「换主题」的实际代价集中在视觉回归，而不是代码改写。</p>
+          </div>
+        </div>
+        <p class="muted" style="font-size:.875rem">本文数值来自 <code>02-Components/expressive-components.md</code>，核验日期 2026-11-16 / 2026-11-22。想核对原文，见 <a href="https://m3.material.io/" target="_blank" rel="noopener noreferrer">m3.material.io</a> 与 Android Developers 的 Material 3 指南。</p>
+        <div class="article-nav">
+          <a href="../articles.html"><span>← 上一篇</span><strong>全部文章</strong></a>
+          <a href="color.html"><span>下一篇 →</span><strong>26 个角色，不是 26 个颜色</strong></a>
+        </div>
+      </div>
+    </div>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer__bottom" style="margin-top:0;border-top:none">
+      <span>© <span data-year>2026</span> Expressive Journal · 示例项目，非 Google 官方</span>
+      <span><a href="../articles.html">全部文章</a> · <a href="../about.html">关于这个站</a></span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" type="button" aria-label="回到顶部">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+</button>
+
+<script src="../assets/js/site.js" defer></script>
+</body>
+</html>

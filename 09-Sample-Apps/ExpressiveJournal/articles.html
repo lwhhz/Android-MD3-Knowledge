@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>全部文章 · Expressive Journal</title>
+<meta name="description" content="Expressive Journal 的全部专题文章，可按标签筛选、按关键词即时搜索。">
+<meta name="theme-color" content="#fbf8ff">
+<script>try{var m=location.search.match(/[?&]theme=(dark|light)/);var t=m?m[1]:localStorage.getItem('ej-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Inter:wght@300..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body>
+<a class="skip-link" href="#main">跳到正文</a>
+<div class="ambient" aria-hidden="true"><div class="ambient__grain"></div></div>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html">
+      <span class="brand__mark" aria-hidden="true"></span>
+      <span>Expressive&nbsp;Journal</span>
+    </a>
+    <ul class="nav__links" id="nav-links">
+      <li><a class="nav__link" href="index.html">首页</a></li>
+      <li><a class="nav__link" href="articles.html" aria-current="page">全部文章</a></li>
+      <li><a class="nav__link" href="about.html">关于这个站</a></li>
+    </ul>
+    <div class="nav__actions">
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="切换深色主题" aria-pressed="false">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.2A8.6 8.6 0 1 1 9.8 3.5a6.9 6.9 0 0 0 10.7 10.7Z"/></svg>
+      </button>
+      <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="nav-links" aria-label="打开导航菜单">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-head">
+    <div class="container">
+      <span class="eyebrow">Archive</span>
+      <h1>六篇专题，一条从规范到实现的路径</h1>
+      <p>每一篇都来自知识库里的一个真实文件。想按顺序读，就从「表现力全景」开始；想找某个具体问题，直接搜。</p>
+    </div>
+  </section>
+
+  <div class="archive-bar">
+    <div class="container archive-bar__row">
+      <label class="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+        <span class="sr-only">搜索文章</span>
+        <input type="search" data-search placeholder="搜索标题或关键词，例如「弹簧」「Container」">
+      </label>
+      <div class="chip-row" role="group" aria-label="按标签筛选">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="expressive" aria-pressed="false">表现力</button>
+        <button class="chip" type="button" data-filter="color" aria-pressed="false">色彩</button>
+        <button class="chip" type="button" data-filter="typography" aria-pressed="false">字体</button>
+        <button class="chip" type="button" data-filter="shape" aria-pressed="false">形状</button>
+        <button class="chip" type="button" data-filter="motion" aria-pressed="false">动效</button>
+        <button class="chip" type="button" data-filter="components" aria-pressed="false">组件</button>
+      </div>
+      <span class="archive-count" data-count aria-live="polite">显示 6 / 6 篇</span>
+    </div>
+  </div>
+
+  <section class="section section--tight">
+    <div class="container" data-archive>
+      <div class="card-grid">
+        <article class="card reveal" data-card data-tags="expressive components" data-title="Expressive 全景：一次可以选择不接入的扩张" data-text="主题入口、五个新组件、以及 1.5.0 里哪些 API 仍带实验注解。">
+          <div class="card__media" style="background-image:url('assets/img/art-expressive.svg');background-size:cover;background-position:center;background-repeat:no-repeat">
+            <span class="card__tag">表现力</span>
+            <img src="https://images.unsplash.com/photo-1550684376-efcbd6e3f031?auto=format&fit=crop&w=1000&q=70" alt="紫色抽象纹理" data-fallback decoding="async">
+          </div>
+          <div class="card__body">
+            <h3 class="card__title"><a href="article/expressive.html">Expressive 全景：一次可以选择不接入的扩张</a></h3>
+            <p class="card__excerpt">主题入口、五个新组件、以及 1.5.0 里哪些 API 仍带实验注解。</p>
+            <div class="card__meta"><span>表现力</span><span class="dot"></span><span>9 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-card data-tags="color" data-title="26 个角色，不是 26 个颜色" data-text="Container 不能当文字色；输入框用 tertiaryContainer；error 是静态色。">
+          <div class="card__media" style="background-image:url('assets/img/art-color.svg');background-size:cover;background-position:center;background-repeat:no-repeat">
+            <span class="card__tag">色彩</span>
+            <img src="https://images.unsplash.com/photo-1557683316-973673baf926?auto=format&fit=crop&w=1000&q=70" alt="彩色渐变" data-fallback decoding="async">
+          </div>
+          <div class="card__body">
+            <h3 class="card__title"><a href="article/color.html">26 个角色，不是 26 个颜色</a></h3>
+            <p class="card__excerpt">Container 不能当文字色；输入框用 tertiaryContainer；error 是静态色。</p>
+            <div class="card__meta"><span>色彩</span><span class="dot"></span><span>7 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-card data-tags="typography" data-title="30 档字阶，不是 15 档" data-text="Baseline 与 Emphasized 同属一套字阶；Emphasized 只改字重，字号行高不变。">
+          <div class="card__media" style="background-image:url('assets/img/art-typography.svg');background-size:cover;background-position:center;background-repeat:no-repeat">
+            <span class="card__tag">字体</span>
+            <img src="https://images.unsplash.com/photo-1620121692029-d088224ddc74?auto=format&fit=crop&w=1000&q=70" alt="印刷排版细节" data-fallback decoding="async">
+          </div>
+          <div class="card__body">
+            <h3 class="card__title"><a href="article/typography.html">30 档字阶，不是 15 档</a></h3>
+            <p class="card__excerpt">Baseline 与 Emphasized 同属一套字阶；Emphasized 只改字重，字号行高不变。</p>
+            <div class="card__meta"><span>字体</span><span class="dot"></span><span>6 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-card data-tags="shape" data-title="十档圆角，不是七档" data-text="0 / 4 / 8 / 12 / 16 / 20 / 28 / 32 / 48 / Full，以及 Compose 的五个槽位。">
+          <div class="card__media" style="background-image:url('assets/img/art-shape.svg');background-size:cover;background-position:center;background-repeat:no-repeat">
+            <span class="card__tag">形状</span>
+            <img src="https://images.unsplash.com/photo-1635776062127-d379bfcba9f8?auto=format&fit=crop&w=1000&q=70" alt="几何形状与光影" data-fallback decoding="async">
+          </div>
+          <div class="card__body">
+            <h3 class="card__title"><a href="article/shape.html">十档圆角，不是七档</a></h3>
+            <p class="card__excerpt">0 / 4 / 8 / 12 / 16 / 20 / 28 / 32 / 48 / Full，以及 Compose 的五个槽位。</p>
+            <div class="card__meta"><span>形状</span><span class="dot"></span><span>5 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-card data-tags="motion" data-title="弹簧取代缓动：动效范式的更换" data-text="spatial 允许过冲，effects 不允许；差异在弹簧参数，不在时长。">
+          <div class="card__media" style="background-image:url('assets/img/art-motion.svg');background-size:cover;background-position:center;background-repeat:no-repeat">
+            <span class="card__tag">动效</span>
+            <img src="https://images.unsplash.com/photo-1604871000636-074fa5117945?auto=format&fit=crop&w=1000&q=70" alt="流动的光影" data-fallback decoding="async">
+          </div>
+          <div class="card__body">
+            <h3 class="card__title"><a href="article/motion.html">弹簧取代缓动：动效范式的更换</a></h3>
+            <p class="card__excerpt">spatial 允许过冲，effects 不允许；差异在弹簧参数，不在时长。</p>
+            <div class="card__meta"><span>动效</span><span class="dot"></span><span>8 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-card data-tags="components expressive" data-title="37 个组件的状态地图" data-text="哪些稳定、哪些实验、哪个官方已不再推荐，以及这个站用了其中哪些。">
+          <div class="card__media" style="background-image:url('assets/img/art-components.svg');background-size:cover;background-position:center;background-repeat:no-repeat">
+            <span class="card__tag">组件</span>
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=70" alt="层叠的山脊" data-fallback decoding="async">
+          </div>
+          <div class="card__body">
+            <h3 class="card__title"><a href="article/components.html">37 个组件的状态地图</a></h3>
+            <p class="card__excerpt">哪些稳定、哪些实验、哪个官方已不再推荐，以及这个站用了其中哪些。</p>
+            <div class="card__meta"><span>组件</span><span class="dot"></span><span>10 分钟</span></div>
+          </div>
+        </article>
+      </div>
+      <div class="empty-state">
+        <h3>没有匹配的文章</h3>
+        <p>换个关键词，或者点「全部」看完整列表。</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a class="brand" href="index.html">
+          <span class="brand__mark" aria-hidden="true"></span>
+          <span>Expressive Journal</span>
+        </a>
+        <p>一份 Material Design 3 知识库的网页示例。所有结论标注核验日期；标着「⚠️ 推断」的就是推断，不当规范用。</p>
+      </div>
+      <div class="footer__col">
+        <h3>阅读</h3>
+        <ul>
+          <li><a href="articles.html">全部文章</a></li>
+          <li><a href="article/expressive.html">表现力总览</a></li>
+          <li><a href="article/components.html">组件地图</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h3>关于</h3>
+        <ul>
+          <li><a href="about.html">这个站怎么做的</a></li>
+          <li><a href="about.html#credits">配图与授权</a></li>
+          <li><a href="../../README.md">回到知识库仓库</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© <span data-year>2026</span> Expressive Journal · 示例项目，非 Google 官方</span>
+      <span>Material Design 3 与 Expressive 是 Google 的设计体系；本站为个人整理与实现。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" type="button" aria-label="回到顶部">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+</button>
+
+<script src="assets/js/site.js" defer></script>
+</body>
+</html>

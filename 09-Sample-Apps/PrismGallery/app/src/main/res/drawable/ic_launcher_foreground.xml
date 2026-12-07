@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 棱镜：一束白光折射成三段色带 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,30 L74,66 L34,66 Z" />
+    <path
+        android:fillColor="#F2B8FF"
+        android:pathData="M74,66 L84,84 L62,84 Z" />
+    <path
+        android:fillColor="#9FE8FF"
+        android:pathData="M64,66 L70,84 L54,84 Z" />
+    <path
+        android:fillColor="#FFE08A"
+        android:pathData="M54,66 L54,84 L44,84 Z" />
+</vector>

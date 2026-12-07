@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img">
+  <defs>
+    <linearGradient id="bg-typ" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3b2f2f"/>
+      <stop offset="0.5" stop-color="#7c4a25"/>
+      <stop offset="1" stop-color="#e0a458"/>
+    </linearGradient>
+    <filter id="soft-typ" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="52"/>
+    </filter>
+    <pattern id="dots-typ" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.3" fill="#ffffff" opacity="0.30"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg-typ)"/>
+  <g filter="url(#soft-typ)" opacity="0.92">
+    <circle cx="420" cy="360" r="280" fill="#f59e0b"/>
+    <circle cx="1050" cy="600" r="320" fill="#fb7185"/>
+  </g>
+  <rect width="1600" height="1000" fill="url(#dots-typ)"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.28" stroke-width="2">
+    <rect x="200" y="200" width="520" height="120" rx="16" stroke-opacity="0.45"/>
+    <rect x="200" y="360" width="380" height="80" rx="14" stroke-opacity="0.35"/>
+    <rect x="880" y="740" width="520" height="110" rx="16" stroke-opacity="0.35"/>
+  </g>
+</svg>

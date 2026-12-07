@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>37 个组件的状态地图 · Expressive Journal</title>
+<meta name="description" content="Material 3 的 37 个组件、五个 Expressive 新增、稳定与实验状态，以及官方已经不再推荐的组件该怎么换。">
+<meta name="theme-color" content="#fbf8ff">
+<script>try{var m=location.search.match(/[?&]theme=(dark|light)/);var t=m?m[1]:localStorage.getItem('ej-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Inter:wght@300..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/tokens.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+<link rel="stylesheet" href="../assets/css/pages.css">
+</head>
+<body>
+<a class="skip-link" href="#main">跳到正文</a>
+<div class="progress" aria-hidden="true"></div>
+<div class="ambient" aria-hidden="true"><div class="ambient__grain"></div></div>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="../index.html"><span class="brand__mark" aria-hidden="true"></span><span>Expressive&nbsp;Journal</span></a>
+    <ul class="nav__links" id="nav-links">
+      <li><a class="nav__link" href="../index.html">首页</a></li>
+      <li><a class="nav__link" href="../articles.html" aria-current="page">全部文章</a></li>
+      <li><a class="nav__link" href="../about.html">关于这个站</a></li>
+    </ul>
+    <div class="nav__actions">
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="切换深色主题" aria-pressed="false">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.2A8.6 8.6 0 1 1 9.8 3.5a6.9 6.9 0 0 0 10.7 10.7Z"/></svg>
+      </button>
+      <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="nav-links" aria-label="打开导航菜单">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <article>
+    <header class="article-hero">
+      <div class="container"><div class="article-hero__inner">
+        <span class="eyebrow">组件</span>
+        <h1>37 个组件的状态地图</h1>
+        <p class="article-hero__lead">组件文档真正的价值不在「有哪些」，而在「哪些现在能用、哪些还得 OptIn、哪个官方已经劝你别用了」。</p>
+        <div class="article-meta">
+          <span>10 分钟阅读</span><span class="dot"></span>
+          <span>核验日期 2026-11-22</span><span class="dot"></span>
+          <span>来源：m3.material.io/components</span>
+        </div>
+      </div></div>
+    </header>
+    <figure class="article-cover container" style="background-image:url('../assets/img/art-components.svg');background-size:cover;background-position:center;background-repeat:no-repeat">
+      <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1600&q=72" alt="层叠的山脊线条" data-fallback loading="eager" decoding="async">
+      <figcaption>配图：Unsplash 免费授权 · 加载失败时回退为站内生成图形</figcaption>
+    </figure>
+    <div class="container article-layout" style="margin-top: var(--sp-7)">
+      <nav class="toc" aria-label="本文目录">
+        <div class="toc__title">目录</div>
+        <ol>
+          <li><a href="#index"><span style="opacity:.5;margin-right:6px">01</span>37 个组件，385 个页面</a></li>
+          <li><a href="#new"><span style="opacity:.5;margin-right:6px">02</span>五个 Expressive 新增</a></li>
+          <li><a href="#status"><span style="opacity:.5;margin-right:6px">03</span>状态地图</a></li>
+          <li><a href="#deprecated"><span style="opacity:.5;margin-right:6px">04</span>官方已不再推荐的组件</a></li>
+          <li><a href="#site"><span style="opacity:.5;margin-right:6px">05</span>本站用了哪些</a></li>
+          <li><a href="#structure"><span style="opacity:.5;margin-right:6px">06</span>每页的固定结构</a></li>
+        </ol>
+      </nav>
+      <div class="prose">
+        <h2 id="index"><span class="num">01</span>37 个组件，385 个页面</h2>
+        <p>官方组件目录有 <strong>37 个组件</strong>，多数组件拆成 4 个子页（用法、规格、无障碍、动效之类）。知识库用 <strong>35 篇笔记</strong>把它们折叠进来，逐页核对的覆盖映射记在 <code>00-Metadata/site-map.md</code> 里。</p>
+        <p>为什么值得把「页面数」也记下来？因为组件的坑往往不在主页面，而在子页：主页面写用途，规格页才有 dp 值，无障碍页才有 touch target 与语义要求。只读主页面，会漏掉一半。</p>
+
+        <h2 id="new"><span class="num">02</span>五个 Expressive 新增</h2>
+        <table>
+          <thead><tr><th>组件</th><th>Compose 入口</th><th>它解决什么</th></tr></thead>
+          <tbody>
+            <tr><td>Split Button</td><td><code>SplitButton</code></td><td>一个主操作 + 一组次级操作，不用再拼 FAB + 菜单</td></tr>
+            <tr><td>FAB Menu</td><td><code>FloatingActionButtonMenu</code></td><td>把多个动作收进 FAB 展开后的一组按钮</td></tr>
+            <tr><td>Loading Indicator</td><td><code>LoadingIndicator</code></td><td>形状 morph 的加载态，替代传统转圈</td></tr>
+            <tr><td>Button Group</td><td><code>ButtonGroup</code></td><td>标准 / connected 两种形态，替代部分 Segmented Button 用法</td></tr>
+            <tr><td>Scroll Fields</td><td><code>ScrollField</code></td><td>滚动选值与单位输入（2026-11 上线）</td></tr>
+          </tbody>
+        </table>
+        <p>其中 Button Group 与 Segmented Button 的关系值得单独说，见下一节。</p>
+
+        <h2 id="status"><span class="num">03</span>状态地图</h2>
+        <p>「这个组件能不能上生产」取决于三件事：类是否存在、是否带实验注解、API reference 是否已标稳定。下面是知识库当前记录的状态：</p>
+        <table>
+          <thead><tr><th>类别</th><th>组件</th><th>状态</th></tr></thead>
+          <tbody>
+            <tr><td>稳定</td><td>Button / Card / Chip / Dialog / Bottom sheet / Snackbar / Tabs / Slider…</td><td>✅ 可用</td></tr>
+            <tr><td>稳定</td><td>Wavy 进度条（<code>LinearWavyProgressIndicator</code>）</td><td>✅ 已转正</td></tr>
+            <tr><td>稳定但签名有坑</td><td><code>HorizontalFloatingToolbar</code></td><td>✅ 无实验注解，但 <code>expanded</code> 必填</td></tr>
+            <tr><td>实验性</td><td><code>LoadingIndicator</code> / <code>ContainedLoadingIndicator</code></td><td>⚠️ 需 <code>@OptIn</code></td></tr>
+            <tr><td>实验性</td><td><code>MaterialShapes</code> / <code>Morph</code></td><td>⚠️ 需 <code>@OptIn</code></td></tr>
+            <tr><td>官方不再推荐</td><td><code>SegmentedButton</code></td><td>❌ 改用 connected button group</td></tr>
+            <tr><td>规格为图</td><td>Date picker / Navigation rail</td><td>⚠️ 官方只给测量图</td></tr>
+          </tbody>
+        </table>
+        <div class="callout">
+          <div class="callout__icon">i</div>
+          <div>
+            <h4>「规格为图」是什么意思</h4>
+            <p>官方该页只放带标注的图片，正文里没有可直接抄的数值。知识库在这种地方会明确写「官方未给 dp」，而不是编一个数字出来。</p>
+          </div>
+        </div>
+
+        <h2 id="deprecated"><span class="num">04</span>官方已不再推荐的组件</h2>
+        <p><code>SegmentedButton</code> 被官方标为「不再推荐」，替代方案是 <strong>connected button group</strong>。这不是样式微调，是语义上的替换：</p>
+        <ul>
+          <li>Segmented Button 的分段是可互斥选择的一组；</li>
+          <li>connected button group 用 <code>ButtonGroupDefaults.connected*ButtonShapes()</code> 把按钮连成一体，选择语义由业务自己用 ToggleButton 组合表达。</li>
+        </ul>
+        <p>迁移时不要只换外观，要重新想清楚「这是一次选择，还是一组动作」。</p>
+
+        <h2 id="site"><span class="num">05</span>本站用了哪些</h2>
+        <div class="callout callout--warn">
+          <div class="callout__icon">!</div>
+          <div>
+            <h4>先说清楚：这不是等价映射</h4>
+            <p>本站是网页，没有 Compose 组件，也没有 Android 的语义树。下表只说明「网页里承担相似角色的是哪个部件」，方便对照阅读，不代表规范要求。</p>
+          </div>
+        </div>
+        <table>
+          <thead><tr><th>本站部件</th><th>最接近的 M3 组件</th><th>做了什么取舍</th></tr></thead>
+          <tbody>
+            <tr><td>顶栏胶囊导航</td><td>Top app bar + Navigation bar</td><td>网页是横向滚动，用 sticky 胶囊代替底部栏</td></tr>
+            <tr><td>标签筛选按钮</td><td>Filter chip</td><td>保留 pill 形状与选中态填充，去掉图标位</td></tr>
+            <tr><td>文章卡片</td><td>Card（elevated）</td><td>悬停抬升用阴影模拟层级，未用真实 elevation</td></tr>
+            <tr><td>主按钮 / 次按钮</td><td>Filled / Tonal button</td><td>保留五档尺寸里的默认档，去掉 ripple</td></tr>
+            <tr><td>阅读进度条</td><td>Linear progress indicator</td><td>用普通线性条，没有做 wavy 形态</td></tr>
+            <tr><td>主题切换按钮</td><td>Icon button</td><td>44px 触控区，与官方最小触控目标对齐</td></tr>
+            <tr><td>目录锚点</td><td>—</td><td>网页特有的结构，M3 没有对应组件</td></tr>
+          </tbody>
+        </table>
+        <p>注意最后一行：遇到没有对应组件的东西，正确做法是承认它没有，而不是硬找一个最像的套上去。</p>
+
+        <h2 id="structure"><span class="num">06</span>每页的固定结构</h2>
+        <p>知识库里每个组件笔记都按同样的顺序写，理由是「查的时候不用重新找入口」：</p>
+        <ol>
+          <li>元信息：官方指南 / Compose API / 核验日期 / 状态。</li>
+          <li>用途——以及<strong>什么时候不该用它</strong>。</li>
+          <li>变体与层级。</li>
+          <li>结构 / 尺寸（官方数值带 dp；测量为图时明确标注）。</li>
+          <li>交互状态与颜色角色。</li>
+        </ol>
+        <p>第 2 条的后半句最重要。多数组件文档只写「什么时候用它」，而实际决策更多发生在「什么时候不用它」。</p>
+
+        <div class="callout callout--ok">
+          <div class="callout__icon">✓</div>
+          <div>
+            <h4>关键结论</h4>
+            <p>组件不是一张列表，是一张状态地图：稳定 / 实验 / 不再推荐三态，加上「规格是图还是数值」这个第四维。</p>
+          </div>
+        </div>
+        <p class="muted" style="font-size:.875rem">依据 <code>02-Components/README.md</code> 与 <code>expressive-components.md</code>，核验日期 2026-11-22；37 个组件与 385 页为官方目录与 sitemap 口径。</p>
+        <div class="article-nav">
+          <a href="motion.html"><span>← 上一篇</span><strong>弹簧取代缓动</strong></a>
+          <a href="../articles.html"><span>下一篇 →</span><strong>返回全部文章</strong></a>
+        </div>
+      </div>
+    </div>
+  </article>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer__bottom" style="margin-top:0;border-top:none">
+      <span>© <span data-year>2026</span> Expressive Journal · 示例项目，非 Google 官方</span>
+      <span><a href="../articles.html">全部文章</a> · <a href="../about.html">关于这个站</a></span>
+    </div>
+  </div>
+</footer>
+<button class="to-top" type="button" aria-label="回到顶部">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+</button>
+<script src="../assets/js/site.js" defer></script>
+</body>
+</html>

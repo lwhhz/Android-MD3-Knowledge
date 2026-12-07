@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Expressive Journal · 用 Material 3 Expressive 写的博客</title>
+<meta name="description" content="从一份 Material Design 3 知识库长出来的网页博客示例：26 个色彩角色、30 档字阶、10 档形状、弹簧动效，以及 37 个组件的状态地图。">
+<meta name="theme-color" content="#fbf8ff">
+<script>try{var m=location.search.match(/[?&]theme=(dark|light)/);var t=m?m[1]:localStorage.getItem('ej-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Inter:wght@300..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/tokens.css">
+<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/pages.css">
+</head>
+<body>
+<a class="skip-link" href="#main">跳到正文</a>
+
+<div class="ambient" aria-hidden="true"><div class="ambient__grain"></div></div>
+
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="index.html" aria-label="Expressive Journal 首页">
+      <span class="brand__mark" aria-hidden="true"></span>
+      <span>Expressive&nbsp;Journal</span>
+    </a>
+    <ul class="nav__links" id="nav-links">
+      <li><a class="nav__link" href="index.html" aria-current="page">首页</a></li>
+      <li><a class="nav__link" href="articles.html">全部文章</a></li>
+      <li><a class="nav__link" href="about.html">关于这个站</a></li>
+    </ul>
+    <div class="nav__actions">
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="切换深色主题" aria-pressed="false">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.2A8.6 8.6 0 1 1 9.8 3.5a6.9 6.9 0 0 0 10.7 10.7Z"/></svg>
+      </button>
+      <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="nav-links" aria-label="打开导航菜单">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="container hero__grid">
+      <div class="hero__copy">
+        <span class="eyebrow">Material 3 Expressive · 网页实现</span>
+        <h1 class="hero__title">
+          一份知识库，<br>
+          <span class="accent">长成</span>一个<br>
+          会呼吸的博客。
+        </h1>
+        <p class="hero__lead">
+          没有框架、没有构建步骤，只有 HTML、CSS 和原生 JS。视觉按 Material 3 Expressive 的规格重新落到网页上：26 个色彩角色、30 档字阶、10 档圆角，以及一套用弹簧参数描述、而不是用缓动曲线描述的动效。
+        </p>
+        <div class="hero__actions">
+          <a class="btn" href="articles.html">
+            开始阅读
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn--tonal" href="article/expressive.html">先看「Expressive 是什么」</a>
+        </div>
+        <div class="hero__meta">
+          <div><strong>30</strong>档字阶</div>
+          <div><strong>26</strong>个色彩角色</div>
+          <div><strong>10</strong>档圆角</div>
+          <div><strong>37</strong>个组件</div>
+        </div>
+      </div>
+
+      <div class="stage" aria-hidden="true">
+        <div class="blob blob--a"></div>
+        <div class="blob blob--b"></div>
+        <div class="blob blob--c"></div>
+        <div class="blob blob--d"></div>
+        <div class="stage__badge">
+          M3 Expressive
+          <span>Material 3 · 2026</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 跑马灯 ================= -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span class="marquee__item">MaterialExpressiveTheme</span>
+      <span class="marquee__item">ToggleButton</span>
+      <span class="marquee__item">HorizontalFloatingToolbar</span>
+      <span class="marquee__item">ButtonGroup</span>
+      <span class="marquee__item">LoadingIndicator</span>
+      <span class="marquee__item">MaterialShapes</span>
+      <span class="marquee__item">Split Button</span>
+      <span class="marquee__item">Scroll Fields</span>
+      <span class="marquee__item">WavyProgressIndicator</span>
+      <span class="marquee__item">MaterialExpressiveTheme</span>
+      <span class="marquee__item">ToggleButton</span>
+      <span class="marquee__item">HorizontalFloatingToolbar</span>
+      <span class="marquee__item">ButtonGroup</span>
+      <span class="marquee__item">LoadingIndicator</span>
+      <span class="marquee__item">MaterialShapes</span>
+      <span class="marquee__item">Split Button</span>
+      <span class="marquee__item">Scroll Fields</span>
+      <span class="marquee__item">WavyProgressIndicator</span>
+    </div>
+  </div>
+
+  <!-- ================= 数据 ================= -->
+  <section class="section section--tight">
+    <div class="container">
+      <div class="stats">
+        <div class="stat reveal">
+          <div class="stat__num">16</div>
+          <div class="stat__label">基础系统条目：色彩 / 字体 / 形状 / 层级 / 动效 / 间距 / 图标 / 布局…</div>
+        </div>
+        <div class="stat reveal" data-delay="80">
+          <div class="stat__num">385</div>
+          <div class="stat__label">官方站点页面已逐页核对，覆盖映射见 00-Metadata/site-map.md</div>
+        </div>
+        <div class="stat reveal" data-delay="160">
+          <div class="stat__num">35</div>
+          <div class="stat__label">组件笔记，覆盖官方 37 个组件（含 Expressive 新增五项）</div>
+        </div>
+        <div class="stat reveal" data-delay="240">
+          <div class="stat__num">11</div>
+          <div class="stat__label">Compose 实现指南：API 状态、迁移与平台对照</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 头图文章 ================= -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-head__text">
+          <span class="eyebrow">本期头图</span>
+          <h2>Expressive 不是 M4，是一次可以选择不接入的扩张</h2>
+          <p>它改的是主题默认值、动效强度、形状幅度和字阶，而不是逼你重做一遍界面。</p>
+        </div>
+        <a class="link-arrow" href="article/expressive.html">读这一篇 →</a>
+      </div>
+
+      <article class="feature reveal">
+        <div class="feature__media" style="background-image:url('assets/img/art-home.svg');background-size:cover;background-position:center;background-repeat:no-repeat">
+          <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1400&q=72" alt="抽象渐变的紫色三维形态" data-fallback loading="eager" decoding="async">
+        </div>
+        <div class="feature__body">
+          <div class="chip-row">
+            <span class="chip chip--filled chip--static">表现力</span>
+            <span class="chip chip--static">组件状态</span>
+          </div>
+          <h3 class="feature__title"><a href="article/expressive.html">Material 3 Expressive：一次扩张，五种新组件，以及三条别用它的理由</a></h3>
+          <p class="feature__excerpt">
+            2026-11-18，material3 1.5.0 转 stable。Wavy 进度条已经转正，Loading Indicator 和 MaterialShapes 仍然带着实验注解。这一篇把「哪些能上生产、哪些还得 @OptIn」逐项摊开。
+          </p>
+          <div class="feature__meta">
+            <span>9 分钟</span><span class="dot"></span>
+            <span>核验 2026-11-22</span><span class="dot"></span>
+            <span>来源：m3.material.io + 1.5.0-rc01 sources jar</span>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ================= 文章网格 ================= -->
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-head__text">
+          <span class="eyebrow">六篇专题</span>
+          <h2>把规范拆成可以照着写的东西</h2>
+          <p>每一篇都对应知识库里的一个真实文件，结论后面标着核验日期和核验方式。</p>
+        </div>
+        <a class="link-arrow" href="articles.html">全部文章 →</a>
+      </div>
+
+      <div class="card-grid">
+        <article class="card reveal">
+          <div class="card__media" style="background-image:url('assets/img/art-expressive.svg');background-size:cover;background-position:center;background-repeat:no-repeat">
+            <span class="card__tag">表现力</span>
+            <img src="https://images.unsplash.com/photo-1550684376-efcbd6e3f031?auto=format&fit=crop&w=1000&q=70" alt="紫色抽象纹理" data-fallback decoding="async">
+          </div>
+          <div class="card__body">
+            <h3 class="card__title"><a href="article/expressive.html">Expressive 全景：从主题入口到五个新组件</a></h3>
+            <p class="card__excerpt">MaterialExpressiveTheme 怎么接、接了会改掉什么、哪些 API 还在实验期。</p>
+            <div class="card__meta"><span>表现力</span><span class="dot"></span><span>9 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-delay="80">
+          <div class="card__media" style="background-image:url('assets/img/art-color.svg');background-size:cover;background-position:center;background-repeat:no-repeat">
+            <span class="card__tag">色彩</span>
+            <img src="https://images.unsplash.com/photo-1557683316-973673baf926?auto=format&fit=crop&w=1000&q=70" alt="彩色渐变" data-fallback decoding="async">
+          </div>
+          <div class="card__body">
+            <h3 class="card__title"><a href="article/color.html">26 个角色，不是 26 个颜色</a></h3>
+            <p class="card__excerpt">Container 不能当文字色、输入框用的是 tertiaryContainer、error 是静态色。</p>
+            <div class="card__meta"><span>色彩</span><span class="dot"></span><span>7 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-delay="160">
+          <div class="card__media" style="background-image:url('assets/img/art-typography.svg');background-size:cover;background-position:center;background-repeat:no-repeat">
+            <span class="card__tag">字体</span>
+            <img src="https://images.unsplash.com/photo-1620121692029-d088224ddc74?auto=format&fit=crop&w=1000&q=70" alt="印刷排版细节" data-fallback decoding="async">
+          </div>
+          <div class="card__body">
+            <h3 class="card__title"><a href="article/typography.html">30 档字阶，不是 15 档</a></h3>
+            <p class="card__excerpt">Baseline 与 Emphasized 是同一套字阶的两种风格，而 Emphasized 只改字重。</p>
+            <div class="card__meta"><span>字体</span><span class="dot"></span><span>6 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card__media" style="background-image:url('assets/img/art-shape.svg');background-size:cover;background-position:center;background-repeat:no-repeat">
+            <span class="card__tag">形状</span>
+            <img src="https://images.unsplash.com/photo-1635776062127-d379bfcba9f8?auto=format&fit=crop&w=1000&q=70" alt="几何形状与光影" data-fallback decoding="async">
+          </div>
+          <div class="card__body">
+            <h3 class="card__title"><a href="article/shape.html">十档圆角，不是七档</a></h3>
+            <p class="card__excerpt">0 / 4 / 8 / 12 / 16 / 20 / 28 / 32 / 48 / Full，以及 Compose 只有五个槽位这件事。</p>
+            <div class="card__meta"><span>形状</span><span class="dot"></span><span>5 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-delay="80">
+          <div class="card__media" style="background-image:url('assets/img/art-motion.svg');background-size:cover;background-position:center;background-repeat:no-repeat">
+            <span class="card__tag">动效</span>
+            <img src="https://images.unsplash.com/photo-1604871000636-074fa5117945?auto=format&fit=crop&w=1000&q=70" alt="流动的光影" data-fallback decoding="async">
+          </div>
+          <div class="card__body">
+            <h3 class="card__title"><a href="article/motion.html">弹簧取代缓动：动效范式的更换</a></h3>
+            <p class="card__excerpt">spatial 允许过冲、effects 不允许；差异不在时长，而在弹簧参数。</p>
+            <div class="card__meta"><span>动效</span><span class="dot"></span><span>8 分钟</span></div>
+          </div>
+        </article>
+
+        <article class="card reveal" data-delay="160">
+          <div class="card__media" style="background-image:url('assets/img/art-components.svg');background-size:cover;background-position:center;background-repeat:no-repeat">
+            <span class="card__tag">组件</span>
+            <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=1000&q=70" alt="层叠的山脊" data-fallback decoding="async">
+          </div>
+          <div class="card__body">
+            <h3 class="card__title"><a href="article/components.html">37 个组件的状态地图</a></h3>
+            <p class="card__excerpt">哪些稳定、哪些实验、哪个官方已经不再推荐——以及这个站用了其中哪些。</p>
+            <div class="card__meta"><span>组件</span><span class="dot"></span><span>10 分钟</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 引用 ================= -->
+  <section class="section">
+    <div class="container">
+      <div class="quote reveal">
+        <p>Expressive 的价值在于表达状态的连续变化，而不是让界面更花。</p>
+        <cite>—— 知识库 02-Components/expressive-components.md 的使用判断</cite>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 结尾 CTA ================= -->
+  <section class="section section--tight">
+    <div class="container">
+      <div class="section-head">
+        <div class="section-head__text">
+          <span class="eyebrow">继续</span>
+          <h2>按主题找，或者按顺序读</h2>
+          <p>归档页支持标签筛选和即时搜索，全部是原生 JS，没有请求、没有索引服务。</p>
+        </div>
+        <a class="btn btn--outline btn--sm" href="articles.html">打开归档页</a>
+      </div>
+      <div class="chip-row reveal">
+        <a class="chip" href="articles.html?tag=expressive">表现力</a>
+        <a class="chip" href="articles.html?tag=color">色彩</a>
+        <a class="chip" href="articles.html?tag=typography">字体</a>
+        <a class="chip" href="articles.html?tag=shape">形状</a>
+        <a class="chip" href="articles.html?tag=motion">动效</a>
+        <a class="chip" href="articles.html?tag=components">组件</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <a class="brand" href="index.html">
+          <span class="brand__mark" aria-hidden="true"></span>
+          <span>Expressive Journal</span>
+        </a>
+        <p>一份 Material Design 3 知识库的网页示例。所有结论标注核验日期；标着「⚠️ 推断」的就是推断，不当规范用。</p>
+      </div>
+      <div class="footer__col">
+        <h3>阅读</h3>
+        <ul>
+          <li><a href="articles.html">全部文章</a></li>
+          <li><a href="article/expressive.html">表现力总览</a></li>
+          <li><a href="article/components.html">组件地图</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h3>关于</h3>
+        <ul>
+          <li><a href="about.html">这个站怎么做的</a></li>
+          <li><a href="about.html#credits">配图与授权</a></li>
+          <li><a href="../../README.md">回到知识库仓库</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© <span data-year>2026</span> Expressive Journal · 示例项目，非 Google 官方</span>
+      <span>Material Design 3 与 Expressive 是 Google 的设计体系；本站为个人整理与实现。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" type="button" aria-label="回到顶部">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+</button>
+
+<script src="assets/js/site.js" defer></script>
+</body>
+</html>

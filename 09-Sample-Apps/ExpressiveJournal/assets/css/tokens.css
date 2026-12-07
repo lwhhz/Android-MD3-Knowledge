@@ -1,0 +1,201 @@
+/* ==========================================================================
+   Expressive Journal — 设计令牌 (design tokens)
+   --------------------------------------------------------------------------
+   取值依据本知识库：
+   · 01-Foundations/color-system.md   26 个标准角色、六组分组
+   · 01-Foundations/typography.md     15 baseline + 15 emphasized
+   · 01-Foundations/shape-system.md   十档圆角 0/4/8/12/16/20/28/32/48/full
+   · 01-Foundations/motion.md         弹簧 spatial / effects 两轴
+   · 05-Design-Tokens/                字阶与形状的落地数值
+   注意：本站是「用角色名做的网页实现」，不是 Material 官方色板导出。
+   ========================================================================== */
+
+:root {
+  color-scheme: light;
+
+  /* ---------- 强调三组：primary ---------- */
+  --md-primary: #5b34e8;
+  --md-on-primary: #ffffff;
+  --md-primary-container: #e7deff;
+  --md-on-primary-container: #1b0066;
+
+  /* ---------- secondary ---------- */
+  --md-secondary: #00696d;
+  --md-on-secondary: #ffffff;
+  --md-secondary-container: #b0edef;
+  --md-on-secondary-container: #002021;
+
+  /* ---------- tertiary ---------- */
+  --md-tertiary: #b1005b;
+  --md-on-tertiary: #ffffff;
+  --md-tertiary-container: #ffd9e4;
+  --md-on-tertiary-container: #3f001f;
+
+  /* ---------- error：静态色，不随动态取色漂移 ---------- */
+  --md-error: #ba1a1a;
+  --md-on-error: #ffffff;
+  --md-error-container: #ffdad6;
+  --md-on-error-container: #410002;
+
+  /* ---------- surface 家族 ---------- */
+  --md-surface: #fbf8ff;
+  --md-surface-dim: #dbd8e3;
+  --md-surface-bright: #fbf8ff;
+  --md-surface-container-lowest: #ffffff;
+  --md-surface-container-low: #f5f1fb;
+  --md-surface-container: #efe9f6;
+  --md-surface-container-high: #e9e3f0;
+  --md-surface-container-highest: #e3dde9;
+  --md-on-surface: #1c1a21;
+  --md-on-surface-variant: #494551;
+  --md-outline: #7a757f;
+  --md-outline-variant: #cbc4d0;
+  --md-scrim: #000000;
+  --md-inverse-surface: #312e36;
+  --md-inverse-on-surface: #f4eef7;
+  --md-inverse-primary: #c9b8ff;
+
+  /* ---------- Expressive 附加强调色（本站自定义，非 MD 角色） ---------- */
+  --accent-lime: #c8f04a;
+  --accent-coral: #ff6b4a;
+  --accent-sky: #7cc7ff;
+  --accent-sun: #ffc93c;
+
+  /* ---------- 形状：官方十档 ---------- */
+  --shape-none: 0px;
+  --shape-xs: 4px;
+  --shape-sm: 8px;
+  --shape-md: 12px;
+  --shape-lg: 16px;
+  --shape-lg-inc: 20px;
+  --shape-xl: 28px;
+  --shape-xl-inc: 32px;
+  --shape-xxl: 48px;
+  --shape-full: 9999px;
+
+  /* 非对称：同一套十档作用在部分角上 */
+  --shape-xl-top: 28px 28px 0 0;
+
+  /* ---------- 间距（4dp 基准） ---------- */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 24px;
+  --sp-6: 32px;
+  --sp-7: 48px;
+  --sp-8: 64px;
+  --sp-9: 96px;
+  --sp-10: 128px;
+
+  /* ---------- 层级 ---------- */
+  --elev-0: none;
+  --elev-1: 0 1px 2px rgba(28, 26, 33, 0.16), 0 1px 3px 1px rgba(28, 26, 33, 0.08);
+  --elev-2: 0 2px 6px rgba(28, 26, 33, 0.14), 0 1px 2px rgba(28, 26, 33, 0.1);
+  --elev-3: 0 8px 24px rgba(28, 26, 33, 0.12), 0 2px 6px rgba(28, 26, 33, 0.08);
+  --elev-4: 0 20px 48px rgba(28, 26, 33, 0.16), 0 4px 12px rgba(28, 26, 33, 0.08);
+
+  /* ---------- 字体 ---------- */
+  --font-display: "Bricolage Grotesque", "Space Grotesk", "PingFang SC",
+    "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", ui-sans-serif, system-ui, sans-serif;
+  --font-text: "Inter", "PingFang SC", "Hiragino Sans GB", "Noto Sans SC",
+    "Microsoft YaHei", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  /* ---------- 字阶：baseline 15 档的网页映射 ---------- */
+  /* display 用 clamp 做流体缩放，行高按中文放宽 */
+  --type-display-l: clamp(2.9rem, 6.2vw, 4.9rem);
+  --type-display-m: clamp(2.6rem, 6vw, 4.6rem);
+  --type-display-s: clamp(2.2rem, 4.6vw, 3.4rem);
+  --type-headline-l: clamp(1.9rem, 3.4vw, 2.6rem);
+  --type-headline-m: clamp(1.6rem, 2.6vw, 2rem);
+  --type-headline-s: 1.5rem;
+  --type-title-l: 1.375rem;
+  --type-title-m: 1rem;
+  --type-title-s: 0.875rem;
+  --type-body-l: 1rem;
+  --type-body-m: 0.875rem;
+  --type-body-s: 0.75rem;
+  --type-label-l: 0.875rem;
+  --type-label-m: 0.75rem;
+  --type-label-s: 0.6875rem;
+
+  --lh-display: 0.98;
+  --lh-headline: 1.16;
+  --lh-title: 1.35;
+  --lh-body: 1.72;      /* 中文正文放宽，官方口径：CJK 行高 +7% */
+  --lh-label: 1.4;
+
+  --ls-display: -0.035em;
+  --ls-headline: -0.02em;
+  --ls-title: 0;
+  --ls-body: 0.01em;
+  --ls-label: 0.12em;
+
+  /* ---------- 动效：弹簧近似 ---------- */
+  /* 官网已转入 motion physics；CSS 只能近似，见 motion 文章里的说明 */
+  --spring-fast-spatial: 420ms cubic-bezier(0.34, 1.56, 0.64, 1);
+  --spring-default-spatial: 620ms cubic-bezier(0.22, 1.4, 0.36, 1);
+  --spring-slow-spatial: 900ms cubic-bezier(0.18, 1.24, 0.32, 1);
+  --ease-effects: 240ms cubic-bezier(0.2, 0, 0, 1);
+  --ease-effects-slow: 420ms cubic-bezier(0.2, 0, 0, 1);
+
+  /* ---------- 布局 ---------- */
+  --page-max: 1240px;
+  --prose-max: 72ch;
+  --header-h: 76px;
+}
+
+/* ==========================================================================
+   深色主题：角色名不变，只换取值
+   ========================================================================== */
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --md-primary: #c9b8ff;
+  --md-on-primary: #2b0f79;
+  --md-primary-container: #4527c9;
+  --md-on-primary-container: #e7deff;
+
+  --md-secondary: #4cd9d4;
+  --md-on-secondary: #003737;
+  --md-secondary-container: #004f51;
+  --md-on-secondary-container: #b0edef;
+
+  --md-tertiary: #ffb0c8;
+  --md-on-tertiary: #62003a;
+  --md-tertiary-container: #8a0051;
+  --md-on-tertiary-container: #ffd9e4;
+
+  --md-error: #ffb4ab;
+  --md-on-error: #690005;
+  --md-error-container: #93000a;
+  --md-on-error-container: #ffdad6;
+
+  --md-surface: #131118;
+  --md-surface-dim: #131118;
+  --md-surface-bright: #3a3741;
+  --md-surface-container-lowest: #0d0b11;
+  --md-surface-container-low: #1b1921;
+  --md-surface-container: #1f1d25;
+  --md-surface-container-high: #2a282f;
+  --md-surface-container-highest: #35323a;
+  --md-on-surface: #e7e1e9;
+  --md-on-surface-variant: #c9c3d0;
+  --md-outline: #938f99;
+  --md-outline-variant: #49454f;
+  --md-scrim: #000000;
+  --md-inverse-surface: #e7e1e9;
+  --md-inverse-on-surface: #312e36;
+  --md-inverse-primary: #5b34e8;
+
+  --accent-lime: #d6ff5c;
+  --accent-coral: #ff8a6b;
+  --accent-sky: #8fd0ff;
+  --accent-sun: #ffd35c;
+
+  --elev-1: 0 1px 2px rgba(0, 0, 0, 0.5), 0 1px 3px 1px rgba(0, 0, 0, 0.32);
+  --elev-2: 0 2px 6px rgba(0, 0, 0, 0.48), 0 1px 2px rgba(0, 0, 0, 0.36);
+  --elev-3: 0 8px 24px rgba(0, 0, 0, 0.5), 0 2px 6px rgba(0, 0, 0, 0.32);
+  --elev-4: 0 20px 48px rgba(0, 0, 0, 0.6), 0 4px 12px rgba(0, 0, 0, 0.36);
+}

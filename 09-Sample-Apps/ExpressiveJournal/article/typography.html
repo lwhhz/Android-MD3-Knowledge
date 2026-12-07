@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>30 档字阶，不是 15 档 · Expressive Journal</title>
+<meta name="description" content="Material 3 字阶的 30 档结构、Baseline 通行值、Emphasized 只改字重的实证，以及中文行高的处理。">
+<meta name="theme-color" content="#fbf8ff">
+<script>try{var m=location.search.match(/[?&]theme=(dark|light)/);var t=m?m[1]:localStorage.getItem('ej-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Inter:wght@300..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/tokens.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+<link rel="stylesheet" href="../assets/css/pages.css">
+</head>
+<body>
+<a class="skip-link" href="#main">跳到正文</a>
+<div class="progress" aria-hidden="true"></div>
+<div class="ambient" aria-hidden="true"><div class="ambient__grain"></div></div>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="../index.html"><span class="brand__mark" aria-hidden="true"></span><span>Expressive&nbsp;Journal</span></a>
+    <ul class="nav__links" id="nav-links">
+      <li><a class="nav__link" href="../index.html">首页</a></li>
+      <li><a class="nav__link" href="../articles.html" aria-current="page">全部文章</a></li>
+      <li><a class="nav__link" href="../about.html">关于这个站</a></li>
+    </ul>
+    <div class="nav__actions">
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="切换深色主题" aria-pressed="false">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.2A8.6 8.6 0 1 1 9.8 3.5a6.9 6.9 0 0 0 10.7 10.7Z"/></svg>
+      </button>
+      <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="nav-links" aria-label="打开导航菜单">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <article>
+    <header class="article-hero">
+      <div class="container"><div class="article-hero__inner">
+        <span class="eyebrow">字体</span>
+        <h1>30 档字阶，不是 15 档</h1>
+        <p class="article-hero__lead">一套字阶，两种风格。Baseline 与 Emphasized 可以同时使用，而 Emphasized 改变的是字重，不是字号——这一点决定了你要不要额外调大小。</p>
+        <div class="article-meta">
+          <span>6 分钟阅读</span><span class="dot"></span>
+          <span>核验日期 2026-11-16</span><span class="dot"></span>
+          <span>来源：m3.material.io/styles/typography</span>
+        </div>
+      </div></div>
+    </header>
+    <figure class="article-cover container" style="background-image:url('../assets/img/art-typography.svg');background-size:cover;background-position:center;background-repeat:no-repeat">
+      <img src="https://images.unsplash.com/photo-1620121692029-d088224ddc74?auto=format&fit=crop&w=1600&q=72" alt="印刷排版的细节特写" data-fallback loading="eager" decoding="async">
+      <figcaption>配图：Unsplash 免费授权 · 加载失败时回退为站内生成图形</figcaption>
+    </figure>
+    <div class="container article-layout" style="margin-top: var(--sp-7)">
+      <nav class="toc" aria-label="本文目录">
+        <div class="toc__title">目录</div>
+        <ol>
+          <li><a href="#thirty"><span style="opacity:.5;margin-right:6px">01</span>30 档，不是 15 档</a></li>
+          <li><a href="#baseline"><span style="opacity:.5;margin-right:6px">02</span>Baseline 15 档的通行值</a></li>
+          <li><a href="#emphasized"><span style="opacity:.5;margin-right:6px">03</span>Emphasized 只改字重</a></li>
+          <li><a href="#lang"><span style="opacity:.5;margin-right:6px">04</span>行高按语言伸缩</a></li>
+          <li><a href="#map"><span style="opacity:.5;margin-right:6px">05</span>本站的网页映射</a></li>
+          <li><a href="#pool"><span style="opacity:.5;margin-right:6px">06</span>选择池，不是清单</a></li>
+        </ol>
+      </nav>
+      <div class="prose">
+        <h2 id="thirty"><span class="num">01</span>30 档，不是 15 档</h2>
+        <p>官网原文：<strong>「Material 3 has one type scale containing two sets of type styles: 15 baseline and 15 emphasized. Both of these style sets follow the same scale from Display Large to Label Small.」</strong></p>
+        <p>注意两个容易被漏掉的前提：</p>
+        <ul>
+          <li>它是<strong>一套</strong>字阶，不是两套。baseline 与 emphasized 是同一套字阶的两种风格，设计意图是<strong>一起用</strong>。</li>
+          <li>30 档每档都有一个<strong>复合令牌</strong>（一个令牌包含全部默认属性）；font、line height、size、tracking、weight 每个轴另有单属性令牌，供细调。</li>
+        </ul>
+        <div class="code-block"><button class="copy" type="button">复制</button><pre><code>Display   Large / Medium / Small   × {Baseline, Emphasized}
+Headline  Large / Medium / Small   × {Baseline, Emphasized}
+Title     Large / Medium / Small   × {Baseline, Emphasized}
+Body      Large / Medium / Small   × {Baseline, Emphasized}
+Label     Large / Medium / Small   × {Baseline, Emphasized}</code></pre></div>
+
+        <h2 id="baseline"><span class="num">02</span>Baseline 15 档的通行值</h2>
+        <p>下面的数值是 M3 长期通行值（多为 2021 年起的规格）。但要说明白：<strong>2026-11-16 的核验仍然取不到官网正文里的数值表</strong>——<code>type-scale-tokens</code> 页在「Baseline type style tokens」与「Emphasized type style tokens」两处只留下折叠容器的入口，正文里没有任何数字。</p>
+        <div class="callout callout--warn">
+          <div class="callout__icon">!</div>
+          <div>
+            <h4>用于生产前请再确认一次</h4>
+            <p>下表请对照官网 token 模块、或 Material Theme Builder 的导出值确认。知识库把它标为「⚠️ 未在官网正文取到」，不是「官方已确认」。</p>
+          </div>
+        </div>
+        <table>
+          <thead><tr><th>样式</th><th>字号</th><th>行高</th><th>字重</th><th>字距</th></tr></thead>
+          <tbody>
+            <tr><td>Display Large</td><td>57sp</td><td>64sp</td><td>400</td><td>-0.25sp</td></tr>
+            <tr><td>Display Medium</td><td>45sp</td><td>52sp</td><td>400</td><td>0sp</td></tr>
+            <tr><td>Display Small</td><td>36sp</td><td>44sp</td><td>400</td><td>0sp</td></tr>
+            <tr><td>Headline Large</td><td>32sp</td><td>40sp</td><td>400</td><td>0sp</td></tr>
+            <tr><td>Headline Medium</td><td>28sp</td><td>36sp</td><td>400</td><td>0sp</td></tr>
+            <tr><td>Headline Small</td><td>24sp</td><td>32sp</td><td>400</td><td>0sp</td></tr>
+            <tr><td>Title Large</td><td>22sp</td><td>28sp</td><td>400</td><td>0sp</td></tr>
+            <tr><td>Title Medium</td><td>16sp</td><td>24sp</td><td>500</td><td>0.15sp</td></tr>
+            <tr><td>Title Small</td><td>14sp</td><td>20sp</td><td>500</td><td>0.1sp</td></tr>
+            <tr><td>Body Large</td><td>16sp</td><td>24sp</td><td>400</td><td>0.5sp</td></tr>
+            <tr><td>Body Medium</td><td>14sp</td><td>20sp</td><td>400</td><td>0.25sp</td></tr>
+            <tr><td>Body Small</td><td>12sp</td><td>16sp</td><td>400</td><td>0.4sp</td></tr>
+          </tbody>
+        </table>
+
+        <h2 id="emphasized"><span class="num">03</span>Emphasized 只改字重</h2>
+        <p>这是读 <code>material3-1.5.0-rc01-sources.jar</code> 里的 <code>TypeScaleTokens.kt</code> 得到的实证结论：15 个 <code>*Emphasized</code> 样式的<strong>字号与行高与 baseline 完全相同</strong>，只有字重变化——400 的档到 500，500 / 700 的档到 700。</p>
+        <p>换句话说，Emphasized 不是「更大」，是「更重」。用它强调层级时，不要额外加字号，否则会同时破坏两套字阶的对齐关系。</p>
+        <div class="type-specimen">
+          <div class="type-row">
+            <div class="type-row__label">Body Large · baseline</div>
+            <div class="type-row__sample" style="font-size:1rem;font-weight:400">用字重而不是字号来表达强调</div>
+          </div>
+          <div class="type-row">
+            <div class="type-row__label">Body Large · emphasized</div>
+            <div class="type-row__sample" style="font-size:1rem;font-weight:500">用字重而不是字号来表达强调</div>
+          </div>
+        </div>
+
+        <h2 id="lang"><span class="num">04</span>行高按语言伸缩</h2>
+        <p>官网给了一个容易忽略的维度：行高按语言自动伸缩，中文属于需要加高约 7% 的类别。所以「一套行高走天下」在中英混排里必然出问题——英文行距看起来刚好，中文就会发挤。</p>
+        <p>本站正文取 <code>line-height: 1.72</code>，比英文常用的 1.5–1.6 宽松，就是这个原因。</p>
+
+        <h2 id="map"><span class="num">05</span>本站的网页映射</h2>
+        <p>网页没有 sp，也不能直接照搬 Android 的资源名。这里的做法是用 <code>rem</code> + <code>clamp()</code> 承接同一套层级，并保留「字号 / 行高 / 字重 / 字距」四个轴：</p>
+        <div class="code-block"><button class="copy" type="button">复制</button><pre><code>--type-display-l: clamp(3.2rem, 8.4vw, 7rem);
+--type-headline-l: clamp(1.9rem, 3.4vw, 2.6rem);
+--type-body-l: 1rem;
+--type-label-m: .75rem;
+
+--lh-body: 1.72;     /* 中文正文放宽 */
+--ls-display: -0.035em;
+--ls-label: 0.12em;</code></pre></div>
+        <p>下面这几行就是当前页面的真实渲染结果，字体来自 <code>--font-display</code>（Bricolage Grotesque，加载失败时退回系统字体）：</p>
+        <div class="type-specimen">
+          <div class="type-row">
+            <div class="type-row__label">Display Large · 57/64 · 400</div>
+            <div class="type-row__sample" style="font-size:3.4rem; font-weight:400; letter-spacing:-0.03em; line-height:1.12">The quick brown fox</div>
+          </div>
+          <div class="type-row">
+            <div class="type-row__label">Display Small · 36/44 · 400</div>
+            <div class="type-row__sample" style="font-size:2.2rem; font-weight:400; letter-spacing:-0.025em; line-height:1.12">The quick brown fox</div>
+          </div>
+          <div class="type-row">
+            <div class="type-row__label">Headline Large · 32/40 · 400</div>
+            <div class="type-row__sample" style="font-size:1.9rem; font-weight:400; letter-spacing:-0.02em; line-height:1.12">The quick brown fox</div>
+          </div>
+          <div class="type-row">
+            <div class="type-row__label">Title Large · 22/28 · 400</div>
+            <div class="type-row__sample" style="font-size:1.35rem; font-weight:500; letter-spacing:-0.01em; line-height:1.12">The quick brown fox</div>
+          </div>
+          <div class="type-row">
+            <div class="type-row__label">Body Large · 16/24 · 400</div>
+            <div class="type-row__sample" style="font-size:1rem; font-weight:400; letter-spacing:0; line-height:1.12">The quick brown fox</div>
+          </div>
+          <div class="type-row">
+            <div class="type-row__label">Label Large · 14/20 · 500</div>
+            <div class="type-row__sample" style="font-size:0.875rem; font-weight:600; letter-spacing:0.12em; line-height:1.12">THE QUICK BROWN FOX</div>
+          </div>
+        </div>
+
+        <h2 id="pool"><span class="num">06</span>选择池，不是清单</h2>
+        <p>官网原话：「No single product will use all the styles.」15 档 baseline 是选择池，不是必做清单。一个产品通常只会用到其中 6–8 档；把 30 档全铺上，只会得到一套没有层级差异的排版。</p>
+
+        <div class="callout callout--ok">
+          <div class="callout__icon">✓</div>
+          <div>
+            <h4>关键结论</h4>
+            <p>记住三件事就够用：一共 30 档；Emphasized 只改字重；中文行高要放宽。剩下的是选，不是背。</p>
+          </div>
+        </div>
+        <p class="muted" style="font-size:.875rem">依据 <code>01-Foundations/typography.md</code> 与 <code>05-Design-Tokens/typography.json</code>，核验日期 2026-11-16；Emphasized 数值来自 1.5.0-rc01 sources jar 实证。</p>
+        <div class="article-nav">
+          <a href="color.html"><span>← 上一篇</span><strong>26 个角色，不是 26 个颜色</strong></a>
+          <a href="shape.html"><span>下一篇 →</span><strong>十档圆角，不是七档</strong></a>
+        </div>
+      </div>
+    </div>
+  </article>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer__bottom" style="margin-top:0;border-top:none">
+      <span>© <span data-year>2026</span> Expressive Journal · 示例项目，非 Google 官方</span>
+      <span><a href="../articles.html">全部文章</a> · <a href="../about.html">关于这个站</a></span>
+    </div>
+  </div>
+</footer>
+<button class="to-top" type="button" aria-label="回到顶部">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+</button>
+<script src="../assets/js/site.js" defer></script>
+</body>
+</html>

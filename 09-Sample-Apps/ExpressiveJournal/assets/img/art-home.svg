@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img">
+  <defs>
+    <linearGradient id="bg-home" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3b1e9e"/>
+      <stop offset="0.5" stop-color="#7b3fe4"/>
+      <stop offset="1" stop-color="#d63a7a"/>
+    </linearGradient>
+    <filter id="soft-home" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="52"/>
+    </filter>
+    <pattern id="dots-home" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.3" fill="#ffffff" opacity="0.30"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg-home)"/>
+  <g filter="url(#soft-home)" opacity="0.92">
+    <circle cx="380" cy="300" r="300" fill="#7c3aed"/>
+    <circle cx="980" cy="520" r="360" fill="#db2777"/>
+    <circle cx="1320" cy="240" r="190" fill="#22d3ee"/>
+  </g>
+  <rect width="1600" height="1000" fill="url(#dots-home)"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.28" stroke-width="2">
+    <circle cx="420" cy="760" r="150"/>
+    <circle cx="1210" cy="720" r="90"/>
+  </g>
+</svg>

@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>十档圆角，不是七档 · Expressive Journal</title>
+<meta name="description" content="Material 3 形状系统的十档圆角、对称与非对称命名、Compose 的五个槽位，以及形状 morph 的实验状态。">
+<meta name="theme-color" content="#fbf8ff">
+<script>try{var m=location.search.match(/[?&]theme=(dark|light)/);var t=m?m[1]:localStorage.getItem('ej-theme');if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Inter:wght@300..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/tokens.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+<link rel="stylesheet" href="../assets/css/pages.css">
+</head>
+<body>
+<a class="skip-link" href="#main">跳到正文</a>
+<div class="progress" aria-hidden="true"></div>
+<div class="ambient" aria-hidden="true"><div class="ambient__grain"></div></div>
+<header class="site-header">
+  <div class="container nav">
+    <a class="brand" href="../index.html"><span class="brand__mark" aria-hidden="true"></span><span>Expressive&nbsp;Journal</span></a>
+    <ul class="nav__links" id="nav-links">
+      <li><a class="nav__link" href="../index.html">首页</a></li>
+      <li><a class="nav__link" href="../articles.html" aria-current="page">全部文章</a></li>
+      <li><a class="nav__link" href="../about.html">关于这个站</a></li>
+    </ul>
+    <div class="nav__actions">
+      <button class="icon-btn" type="button" data-theme-toggle aria-label="切换深色主题" aria-pressed="false">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.2 4.2l1.6 1.6M18.2 18.2l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.2 19.8l1.6-1.6M18.2 5.8l1.6-1.6"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.2A8.6 8.6 0 1 1 9.8 3.5a6.9 6.9 0 0 0 10.7 10.7Z"/></svg>
+      </button>
+      <button class="icon-btn menu-toggle" type="button" data-menu-toggle aria-expanded="false" aria-controls="nav-links" aria-label="打开导航菜单">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <article>
+    <header class="article-hero">
+      <div class="container"><div class="article-hero__inner">
+        <span class="eyebrow">形状</span>
+        <h1>十档圆角，不是七档</h1>
+        <p class="article-hero__lead">圆角在 M3 里不是容器的附属属性，而是可以跨组件复用的表达维度。它有十档，而 Compose 的主题层只给了五个槽位。</p>
+        <div class="article-meta">
+          <span>5 分钟阅读</span><span class="dot"></span>
+          <span>核验日期 2026-11-16</span><span class="dot"></span>
+          <span>来源：m3.material.io/styles/shape</span>
+        </div>
+      </div></div>
+    </header>
+    <figure class="article-cover container" style="background-image:url('../assets/img/art-shape.svg');background-size:cover;background-position:center;background-repeat:no-repeat">
+      <img src="https://images.unsplash.com/photo-1635776062127-d379bfcba9f8?auto=format&fit=crop&w=1600&q=72" alt="几何形状与光影" data-fallback loading="eager" decoding="async">
+      <figcaption>配图：Unsplash 免费授权 · 加载失败时回退为站内生成图形</figcaption>
+    </figure>
+    <div class="container article-layout" style="margin-top: var(--sp-7)">
+      <nav class="toc" aria-label="本文目录">
+        <div class="toc__title">目录</div>
+        <ol>
+          <li><a href="#ten"><span style="opacity:.5;margin-right:6px">01</span>十档，不是七档</a></li>
+          <li><a href="#sym"><span style="opacity:.5;margin-right:6px">02</span>对称与非对称</a></li>
+          <li><a href="#compose"><span style="opacity:.5;margin-right:6px">03</span>Compose 只有五个槽位</a></li>
+          <li><a href="#morph"><span style="opacity:.5;margin-right:6px">04</span>形状 morph 仍是实验性</a></li>
+          <li><a href="#site"><span style="opacity:.5;margin-right:6px">05</span>本站的圆角表</a></li>
+        </ol>
+      </nav>
+      <div class="prose">
+        <h2 id="ten"><span class="num">01</span>十档，不是七档</h2>
+        <p>官网原文：<strong>「The Material 3 shape system uses a size-based scale with ten styles.」</strong></p>
+        <p>而且它和 M2 的差异是本质性的：</p>
+        <table>
+          <thead><tr><th></th><th>依据</th><th>档数</th></tr></thead>
+          <tbody>
+            <tr><td>M2</td><td>组件容器的<strong>尺寸</strong></td><td>3</td></tr>
+            <tr><td>M3</td><td>形状圆角的<strong>圆润程度</strong></td><td><strong>10</strong></td></tr>
+          </tbody>
+        </table>
+        <p>所以在 M3 里，圆角不是「小 / 中 / 大容器」的附属属性，而是一个独立的、可以跨组件复用的表达维度。</p>
+        <table>
+          <thead><tr><th>档位</th><th>圆角</th><th>备注</th></tr></thead>
+          <tbody>
+            <tr><td>None</td><td>0dp</td><td></td></tr>
+            <tr><td>Extra small</td><td>4dp</td><td></td></tr>
+            <tr><td>Small</td><td>8dp</td><td></td></tr>
+            <tr><td>Medium</td><td>12dp</td><td></td></tr>
+            <tr><td>Large</td><td>16dp</td><td></td></tr>
+            <tr><td>Large increased</td><td>20dp</td><td>Expressive 带来</td></tr>
+            <tr><td>Extra large</td><td>28dp</td><td></td></tr>
+            <tr><td>Extra large increased</td><td>32dp</td><td>Expressive 带来</td></tr>
+            <tr><td>Extra extra large</td><td>48dp</td><td>Expressive 带来</td></tr>
+            <tr><td>Full</td><td>胶囊</td><td>按容器短边算，不是固定值</td></tr>
+          </tbody>
+        </table>
+        <p>把旧笔记里的「七档」改成十档时，补上的正是 <code>Large increased (20)</code>、<code>Extra large increased (32)</code>、<code>Extra extra large (48)</code> 这三档——它们恰好是 Expressive 带来的更大圆角。</p>
+
+        <h2 id="sym"><span class="num">02</span>对称与非对称</h2>
+        <p>官网：<strong>「Both symmetric and asymmetric shapes use the same 10-step scale.」</strong></p>
+        <p>非对称<strong>不是新档位</strong>，只是同一套十档作用在部分角上。官方命名的档位包括 <code>Extra small top rounding</code>、<code>Large top rounding</code>、<code>Extra large top rounding</code>、<code>Large start rounding</code>、<code>Large end rounding</code>。典型场景是 Bottom sheet 顶部圆角、依附屏幕边缘的 FAB menu。</p>
+
+        <h2 id="compose"><span class="num">03</span>Compose 只有五个槽位</h2>
+        <p><code>Shapes</code> 只有五个字段：<code>extraSmall</code> / <code>small</code> / <code>medium</code> / <code>large</code> / <code>extraLarge</code>。也就是说，<strong>0 / 20 / 32 / 48 / full 这五档在主题层没有对应槽位</strong>，要用就得在组件上单独传。</p>
+        <p>这不是 bug，而是「主题给常用档位，特殊档位就地指定」的分工。别指望改一个 <code>Shapes</code> 就让全站覆盖十档。</p>
+
+        <h2 id="morph"><span class="num">04</span>形状 morph 仍是实验性</h2>
+        <p><code>MaterialShapes</code>、<code>RoundedPolygon.toShape()</code>、<code>Morph.toPath</code> 在 1.5.0 里<strong>仍标注实验注解</strong>，需要 <code>@OptIn</code>。1.5.0 release notes 的「Remaining experimental APIs」也把 MaterialShapes 列在其中。</p>
+        <div class="callout callout--warn">
+          <div class="callout__icon">!</div>
+          <div>
+            <h4>用之前问一句</h4>
+            <p>形状 morph 表达的是「状态连续变化」。如果这个变化关掉之后界面信息仍然完整，可以放心用；如果信息依赖 morph 才成立，说明设计有问题。</p>
+          </div>
+        </div>
+
+        <h2 id="site"><span class="num">05</span>本站的圆角表</h2>
+        <p>下面十个方块直接映射官方十档。悬停时会有一个弹簧式的形变，但这个形变不承载任何信息——它只是提示「这里可以交互」。</p>
+        <div class="radius-demo">
+          <div class="radius-cell" style="border-radius:0px"><b>None</b><span>0px</span></div>
+          <div class="radius-cell" style="border-radius:4px"><b>XS</b><span>4px</span></div>
+          <div class="radius-cell" style="border-radius:8px"><b>S</b><span>8px</span></div>
+          <div class="radius-cell" style="border-radius:12px"><b>M</b><span>12px</span></div>
+          <div class="radius-cell" style="border-radius:16px"><b>L</b><span>16px</span></div>
+          <div class="radius-cell" style="border-radius:20px"><b>L+</b><span>20px</span></div>
+          <div class="radius-cell" style="border-radius:28px"><b>XL</b><span>28px</span></div>
+          <div class="radius-cell" style="border-radius:32px"><b>XL+</b><span>32px</span></div>
+          <div class="radius-cell" style="border-radius:48px"><b>2XL</b><span>48px</span></div>
+          <div class="radius-cell" style="border-radius:9999px"><b>Full</b><span>full</span></div>
+        </div>
+        <div class="code-block"><button class="copy" type="button">复制</button><pre><code>--shape-xs: 4px;      /* Extra small */
+--shape-sm: 8px;      /* Small */
+--shape-md: 12px;     /* Medium */
+--shape-lg: 16px;     /* Large */
+--shape-lg-inc: 20px; /* Large increased */
+--shape-xl: 28px;     /* Extra large */
+--shape-xl-inc: 32px; /* Extra large increased */
+--shape-xxl: 48px;    /* Extra extra large */
+--shape-full: 9999px; /* Full */</code></pre></div>
+        <p>卡片用 <code>28px</code>、首图与引用块用 <code>48px</code>、Chip 与按钮用 <code>Full</code>、代码块用 <code>16px</code>。刻意跳过 20 与 32 两档，是为了让层级差一眼能看出来——十档不是「都必须用」，是「都在可选范围内」。</p>
+
+        <div class="callout callout--ok">
+          <div class="callout__icon">✓</div>
+          <div>
+            <h4>关键结论</h4>
+            <p>十档、对称与非对称共用一套刻度、Compose 主题层只有五档。记住这三点，就不会再写「M3 有七种圆角」。</p>
+          </div>
+        </div>
+        <p class="muted" style="font-size:.875rem">依据 <code>01-Foundations/shape-system.md</code>，核验日期 2026-11-15 / 2026-11-16；十档 dp 值全部为官方正文原文。</p>
+        <div class="article-nav">
+          <a href="typography.html"><span>← 上一篇</span><strong>30 档字阶，不是 15 档</strong></a>
+          <a href="motion.html"><span>下一篇 →</span><strong>弹簧取代缓动</strong></a>
+        </div>
+      </div>
+    </div>
+  </article>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer__bottom" style="margin-top:0;border-top:none">
+      <span>© <span data-year>2026</span> Expressive Journal · 示例项目，非 Google 官方</span>
+      <span><a href="../articles.html">全部文章</a> · <a href="../about.html">关于这个站</a></span>
+    </div>
+  </div>
+</footer>
+<button class="to-top" type="button" aria-label="回到顶部">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+</button>
+<script src="../assets/js/site.js" defer></script>
+</body>
+</html>
