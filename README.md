@@ -50,17 +50,13 @@
 2. **要数值看令牌**。字号、圆角、动效曲线在 `05-Design-Tokens/` 有确切值，不要在组件页里反推。
 3. **要版本看追踪页**。`00-Metadata/version-tracking.md` 记录了每次核验的日期、来源和结论，比任何一篇正文都新。
 
-## 当前版本（2026-12-07 核验）
+## 当前版本
 
-| 对象 | 版本 | 状态 |
-|---|---|---|
-| Compose 核心（ui / foundation / runtime / animation） | 1.13.1 | Stable（2026-12-02） |
-| `androidx.compose.material3` | 1.5.0 / 1.6.0-alpha02 | Stable / Alpha |
-| `compose-bom` | 2026.12.00 | Stable 线（material3 1.5.0 + Compose 1.13.1） |
-| Wear Compose | 1.7.2 / 1.8.0-alpha05 | Stable / Alpha |
-| Jetpack XR Compose | 1.0.0-rc01 | RC |
+版本号、发布日期和构建要求不在这里复述，直接看 [`00-Metadata/version-tracking.md`](00-Metadata/version-tracking.md) 的「当前快照」一节——那一页每次核验都会更新，正文抄一份必然先过期。
 
-版本号只从官方 release notes 与 Google Maven 取，不猜。完整快照与构建要求见 `00-Metadata/version-tracking.md`。
+- 想知道「某个库现在是 Stable 还是 Alpha」：看快照表。
+- 想知道「这个版本是怎么确认的」：看同一页顶部的核验记录与来源链接。
+- 想换 BOM：先读 `07-Development-Rules/compose-coding-rules.md` 的 V4（BOM 升级是独立变更）。
 
 ## 来源与可信度
 
