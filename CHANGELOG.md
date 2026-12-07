@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-07 — v2.6 README 面向人重写 + AI 指令补全 + 推送脚本
+
+- **README 重写为面向读者**：结构改为「能解决什么问题 / 目录一览 / 从哪里开始 / 当前版本 / 来源与可信度 / 给 AI 助手用 / 维护者笔记 / 免责」；删掉「设为云端 AI 项目指令」等 AI 口吻步骤与本机环境提示正文（改为指向对应文档）。顺带修掉原「内容状态」表格被空行截断的问题（`05-Design-Tokens` 与 `06-Figma-Resources` 两行原本分裂成两张表）。
+- **AI 面向内容归并进 `AI-INSTRUCTIONS.md`**（已有该文件，不另建重复文档）：新增 `Task → file` 导航表、`Current snapshot (2026-12-07)` 版本快照与两条由此派生的口径规则；文首注明 README 面向人、本文件才是对 AI 的约束；覆盖映射补注 2026-12-01 复核。
+- **新增 `tools/push.sh`**：探测可用 GitHub 入口 IP（`curl --resolve`）后，用 `http.curloptResolve` 执行 fetch / rebase / push；支持 `--check` 与 `REMOTE_IP=` 覆盖；凭据取 `GITHUB_TOKEN` 或 `token.txt`。
+
 ## 2026-12-07 — v2.5.2 记录本机环境坑 + 复核 compileSdk 依据
 
 - `00-Metadata/version-tracking.md` 新增「其它本机环境坑」：① `github.com` DNS 污染与 `-c http.curloptResolve="github.com:443:<IP>"` 绕过口径（含 2026-12-07 实测可用/不可用 IP）；② `gradlew` 在含中文路径下失败与 `java -cp gradle/wrapper/gradle-wrapper.jar org.gradle.wrapper.GradleWrapperMain` 替代。
