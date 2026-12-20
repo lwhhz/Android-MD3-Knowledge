@@ -1,17 +1,38 @@
-# Component Name / 组件名称
+# 组件中文名 / Official name
 
-- Official guideline:
-- Compose API reference:
-- Checked on:
-- Relevant M3 / Expressive guidance:
+> 写作模板。复制为独立文件，填写核验信息并删除说明。可参考[滚动字段](scroll-fields.md)。新增页面后更新[组件索引](README.md)及[站点映射](../00-Metadata/site-map.md)。
 
-## Purpose
-## Anatomy
-## Variants
-## States
-## Usage guidance
-## Accessibility
-## Compose implementation
-## API stability and dependency version
-## Common mistakes
-## Sources
+- 核验日期与范围：YYYY-MM-DD，列出查过的页面、源码或测试。
+- 官方设计指南：按实际页面链接到 Overview、Specs、Guidelines、Accessibility。
+- Android 实现：库坐标、目标版本、具体 API 及参考链接。
+- 证据限制：无法打开的页面、缺少的设计值、尚未编译或实测的行为。
+
+## 用途与选型
+
+描述用户任务、适用和不适用场景。列出容易混淆的替代组件及选择理由。
+
+## 变体与结构
+
+说明必需与可选区域、内容限制、宽度变化、国际化或平台差异。
+
+## 规格与令牌
+
+| 项目与适用变体 | 设计值及来源 | Compose 默认值及版本 | 差异处理 |
+|---|---|---|---|
+| 尺寸、颜色角色、字阶或动效 | 未给出则注明 | 未核实则标待核验 | 说明设计稿、实现和回归各参考什么 |
+
+## 状态、交互与无障碍
+
+按适用范围说明默认、按下、焦点、悬停、禁用和选中表现。描述键盘、触控、TalkBack、字体放大、减少动效和非颜色提示，给出可复现的验证步骤。
+
+## Compose 实现
+
+区分稳定和预发布写法，注明依赖、重载、实验注解、弃用替代和状态归属。代码前标清可运行示例、局部片段或伪代码。只记录实际执行过的构建和测试。
+
+## 常见错误
+
+按「触发条件 → 用户表现 → 修复方式 → 复测」列举。项目偏好写明适用范围，推断标注「⚠️ 推断」。
+
+## 来源与复核记录
+
+附对应官方链接、日期、版本和仍待确认的问题。复核流程见[维护说明](../注意事项.md#maintenance)。

@@ -1,5 +1,7 @@
 # 手表端 Material 3 / Design for Watches (Wear OS)
 
+> Android 实现请查 [Wear Compose 发布说明](https://developer.android.com/jetpack/androidx/releases/wear-compose)。2026-12-20 复核，稳定版为 1.7.2，12 月 16 日预发布线进入 1.8.0-beta01。手表组件按 Wear 依赖与 API 核实，手机端 Material 3 的版本和尺寸不能直接套用。见[版本快照](../00-Metadata/version-tracking.md#current)。
+
 > 官方指南：https://m3.material.io/foundations/watches/overview
 > 核验日期：2026-11-16
 > 核验方式：浏览器渲染 m3.material.io 后提取纯文本，逐页核对 4 个页面（overview / foundations / styles / layout）

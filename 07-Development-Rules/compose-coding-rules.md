@@ -1,162 +1,88 @@
-# Compose Coding Rules
+# Compose 编码规则
 
-> 定位：代码层的硬约束。与 `android-ui-rules.md`（设计决策）互补。
-> 核验日期：2026-11-14
+用于 Android 项目实现和代码评审。先读目标项目的构建配置、主题、相邻页面和测试约定。以下是本库的工程建议，涉及版本或平台行为的条目附核验入口。配套[设计规则](android-ui-rules.md)和[评审清单](ui-review-checklist.md)。
 
 ## 依赖与版本
 
-**V1. 用 Compose BOM 统一版本，不要在单个 artifact 上写版本号。**
+**V1. 查清 BOM 管理范围。** 先检查版本目录、模块构建文件和实际依赖树。对已由 BOM 管理的库通常省略独立版本。BOM 只提供版本约束，使用哪个库仍需显式声明。下例假定项目已有 `libs.androidx.compose.bom` 别名，按工程实际名称替换。
 
 ```kotlin
-val composeBom = platform("androidx.compose:compose-bom:2026.12.00")
-implementation(composeBom)
-androidTestImplementation(composeBom)
-
-implementation("androidx.compose.material3:material3")
-implementation("androidx.compose.ui:ui")
-implementation("androidx.compose.ui:ui-tooling-preview")
-debugImplementation("androidx.compose.ui:ui-tooling")
+// 模块 build.gradle.kts
+dependencies {
+    val composeBom = platform(libs.androidx.compose.bom)
+    implementation(composeBom)
+    androidTestImplementation(composeBom)
+    implementation("androidx.compose.material3:material3")
+    implementation("androidx.compose.ui:ui-tooling-preview")
+    debugImplementation("androidx.compose.ui:ui-tooling")
+}
 ```
 
-**2026-11-16 实证补充（编译环境，非设计规范；来源：本机 Gradle 构建 + Google 官方 Maven）**：
+BOM 未覆盖的构件按各自发布说明管理。显式覆盖可能改变传递依赖，应说明理由并检查解析结果。示例命令适用于有 `app` 模块和 `debug` 变体的工程，在工程根目录执行，Windows 使用 `gradlew.bat`。
 
-| 项 | 实证结果 | 说明 |
-|---|---|---|
-| AGP 9.0+ | **内建 Kotlin 支持**，不再应用 `org.jetbrains.kotlin.android` 插件（否则编译报错，官方提示见 kotl.in/gradle/agp-built-in-kotlin） | 仍应用 `org.jetbrains.kotlin.plugin.compose` / `.serialization`（与 Kotlin 同版本） |
-| Compose 1.13.1（stable，2026-12-02） | compileSdk **≥ 37.1**、Kotlin **2.2+**（1.13.0 起的要求，1.13.1 未变；实测环境 compileSdk 37.2 / Kotlin 2.3.21） | 官方博客 + compose-ui release notes |
-| AGP 9 | JUnit 不再隐式提供，需显式 `testImplementation("junit:junit:4.13.2")` | 编译实证 |
-| 稳定线（**推荐**） | `compose-bom:2026.12.00` → material3 **1.5.0** + Compose **1.13.1**（官方 Maven POM 实证，2026-12-07） | 生产默认走这条；升级仍是独立变更（V4） |
-| 预发布线 | `compose-bom-alpha:2026.12.00` → material3 **1.6.0-alpha02** | **仅作预发布选项注明，不替代稳定线 BOM**；是否采用属工程决策 |
+```bash
+./gradlew :app:dependencyInsight --dependency androidx.compose.material3:material3 --configuration debugRuntimeClasspath
+```
 
-> ⚠️ 上表是构建环境实证，遵循 V2「版本号只从官方来源取」：AGP/Gradle/compileSdk 要求以官方 release notes 为准，本机版本仅作参考；BOM 升级仍是独立变更（V4）。
+**V2. 版本须有依据。** [版本快照](../00-Metadata/version-tracking.md#current)记录核验时的发布状态，[来源索引](../00-Metadata/sources.yaml)提供复查入口。构建前确认 Kotlin、Compose 编译器插件、AGP、compileSdk 和 minSdk 的兼容性。历史工程的构建组合见[迁移记录](../03-Android-Compose/compose-1-13.md)。使用 AGP 内建 Kotlin 时按[迁移指南](https://developer.android.com/build/migrate-to-built-in-kotlin)处理插件，不照搬旧模板。
 
-**V2. 版本号只从官方来源取，禁止猜。**
-查询入口：`00-Metadata/sources.yaml`。当前快照记录在 `00-Metadata/version-tracking.md`。
+**V3. 图标按来源接入。** 新图标优先使用 [Material Symbols 的 Android XML 资源](https://developer.android.com/develop/ui/compose/graphics/images/material)。已有 `Icons.*` 调用按实际符号检查所需依赖。不要仅凭 Outlined 等风格名判断是否需要扩展库。
 
-**V3. 图标依赖要显式声明。**
-较新的 BOM 起不再隐式提供图标；用到 `Icons.Default.*` 时显式加 `material-icons-core`，用到 `Icons.Outlined.*` 等扩展集时加 `material-icons-extended`（体积大，优先只引 core）。
-
-**V4. BOM 升级是独立变更。**
-BOM 升级必须单独提一次提交，附回归范围（Popup 定位、文本选择、导航返回、动画测试）。不要和其他功能改动混在一起。
+**V4. BOM 升级单独处理。** 属于本库的维护约定。升级单独提交，列出前后解析版本、涉及的实验 API 和回归范围，重点验证弹层定位、文本选择、导航返回及动画测试。跟踪预发布资讯无需切换项目依赖。参见 [Compose BOM](https://developer.android.com/develop/ui/compose/bom)。
 
 ## 结构与分层
 
-**S1. 一个屏幕三层，不要混。**
+- **S1** 沿用工程分层。主题定义视觉令牌，可复用组件接收数据和事件，页面负责组合，屏幕状态持有者协调业务逻辑。
+- **S2** 仅在需要共享、控制或测试时提升状态。局部展开、焦点等可留在 UI 层。按 API 选择状态对象或 `value` 与 `onValueChange`，避免重复维护两份状态。
+- **S3** 对互斥状态用不可变数据或密封类型表达。后台刷新与已有内容可同时存在。
+- **S4** 状态向下，事件向上。优先传所需回调，避免可复用子组件直接依赖页面 ViewModel。
 
-```
-ui/theme/        主题、颜色、字阶、形状
-ui/components/   无状态可复用组件（只接收参数，不持有状态）
-ui/screen/XxxScreen.kt   屏幕级 Composable（接收 state + 事件 lambda）
-XxxViewModel.kt  状态与业务逻辑
-```
+## 状态与恢复
 
-**S2. Composable 不在内部持有业务状态。**
-可复用组件对外暴露 `value` + `onValueChange`；屏幕级 Composable 接收 `UiState` + `onEvent`。
-
-**S3. `UiState` 用不可变类型。**
-`data class` + `copy()`，或 `sealed interface` 表达互斥状态。不用多个平行 `Boolean`（`isLoading` + `isError` + `isEmpty` 会出现非法组合）。
-
-**S4. 单向数据流。**
-事件向上（lambda），状态向下（参数）。不要在子组件里直接改父组件的 ViewModel。
-
-## 状态
-
-**T1. 状态归属判断。**
-
-| 状态 | 放哪 |
+| 规则 | 实践 |
 |---|---|
-| 纯 UI、需跨配置变更保留 | `rememberSaveable` |
-| 纯 UI、不需保留（如滚动手势中间量） | `remember` |
-| 业务数据、跨页面、需恢复 | `ViewModel` + `SavedStateHandle` |
+| T1 状态归属 | 当前组合短期值用 `remember`。少量可保存的 UI 状态用 `rememberSaveable`。屏幕级业务逻辑可放 ViewModel。进程重建用 `SavedStateHandle` 等保存 ID、查询条件之类的最小恢复信息，大对象和持久数据由数据层重建。见[状态保存](https://developer.android.com/develop/ui/compose/state-saving) |
+| T2 状态收集 | Android 上展示 Flow 状态优先 `collectAsStateWithLifecycle()`，确认所需生命周期依赖。平台无关代码可用 `collectAsState()` |
+| T3 派生状态 | 滚动位置频繁变化、UI 只关心是否越过阈值时可用 `remember { derivedStateOf { … } }`，依赖对象可更换时补相应 key。简单拼接或每次输入都必须更新的值直接计算。见[副作用指南](https://developer.android.com/develop/ui/compose/side-effects) |
+| T4 列表身份 | 可重排、插删、有条目状态或动画的列表使用稳定唯一的 key，例如 `key = { it.id }`。需要恢复时确认 key 可保存 |
 
-**T2. 收集 ViewModel 状态用生命周期感知 API。**
-`collectAsStateWithLifecycle()`，不要裸 `collectAsState()`。
+## 性能与交互
 
-**T3. 派生状态用 `derivedStateOf`，不要在 composition 里重算。**
-尤其是依赖滚动位置的计算。
-
-**T4. 列表动画的 key 必须稳定。**
-`items(list, key = { it.id })`，用 index 做 key 会导致删除时动画错乱。
-
-## 性能
-
-**P1. composition 阶段不做重活。**
-不在 Composable 函数体里做 IO、排序大列表、创建 `SimpleDateFormat`。这些放 `remember` 或 ViewModel。
-
-**P2. `LazyColumn` 提供 `key` 和 `contentType`。**
-混合内容不提供 `contentType` 会导致复用错乱、滑动掉帧。
-
-**P3. lambda 参数保持稳定。**
-把回调用 `remember` / 方法引用固定，避免每次重组产生新 lambda 触发下游重组。
-
-**P4. Modifier 顺序有意义。**
+- **P1** 组合阶段避免 I/O 和大规模计算。`remember` 可缓存纯计算，首次计算仍会执行。耗时任务交给合适的数据层或协程调度器。
+- **P2** 异构列表按布局类型提供 `contentType`，帮助复用。单一布局通常可用默认值。见[列表与网格](https://developer.android.com/develop/ui/compose/lists)。
+- **P3** 先测重组和卡顿。启用 [Strong Skipping](https://developer.android.com/develop/ui/compose/performance/stability/strongskipping) 后编译器会记忆许多 lambda，无需逐个手写 `remember`。
+- **P4** 修饰符按从外到内的顺序阅读。下面两条链的有效区域不同，实机还应检查最小触控范围及邻近控件。
 
 ```kotlin
-Modifier
-    .fillMaxWidth()      // 尺寸先定
-    .padding(16.dp)      // 内边距
-    .background(...)     // 背景在 padding 内
-    .clickable { }       // 点击区域包含 padding
+// 点击处理在外，内边距也响应点击。
+Modifier.clickable(onClick = onOpen).padding(16.dp)
+
+// 间距在外，这一层 padding 不属于内部 clickable 的布局区域。
+Modifier.padding(16.dp).clickable(onClick = onOpen)
 ```
 
-顺序错了会出现「点击区域比视觉区域大」或「背景被 padding 裁掉」。
+- **P5** `offset` 改变放置位置，不为相邻元素预留空间。需要改变布局占用时用 padding、Arrangement 或 Spacer。[修饰符顺序与偏移](https://developer.android.com/develop/ui/compose/modifiers)
+- **P6** 列表内使用 `animateContentSize()` 时测试快速滚动和展开后的定位。出现抖动再缩小动画范围或调整布局。
 
-**P5. 不要用 `Modifier.offset` 做布局。**
-`offset` 不参与测量，会导致重叠和裁剪问题；布局位移用 `padding` / `Arrangement` / `Spacer`。
+## API 选择
 
-**P6. 列表内避免 `animateContentSize()`。**
-会引发布局抖动，尤其在快速滚动时。
+- **R1** 先确认依赖版本、具体函数重载和实验注解。仅在需要的最小范围 `@OptIn`，注明选择原因和复查条件。
+- **R2** 已弃用 API 优先迁移到目标版本支持的替代品。保留旧实现时写明阻碍、替代方案与迁移计划。
+- **R3** 实验性类型尽量留在组件内部，避免要求所有调用方一起选择加入。
+- **R4** 逐项核对 [Expressive 组件](../02-Components/expressive-components.md)。稳定库仍可包含实验 API，预发布库中新出现的接口也未必属于稳定依赖。
 
-## API 稳定性
+## 主题与测试
 
-**R1. `@OptIn` 只能用于已确认的实验性 API，并在旁边写清原因。**
-
-```kotlin
-// 需要 FlexibleBottomAppBar 的 docked FAB 能力，material3 1.5.0 起为 experimental
-@OptIn(ExperimentalMaterial3ExpressiveApi::class)
-```
-
-**R2. 用 deprecated API 必须写替代方案和迁移计划。**
-存在官方替代品时直接用替代品，不要「先跑起来再说」。
-
-**R3. 不把 experimental 组件当作稳定能力写进可复用组件。**
-如果必须用，在组件内部收敛，对外接口不暴露实验性类型。
-
-**R4. Material3 与 M3 Expressive 的边界要写清楚。**
-Expressive 组件在 1.5.0 线逐步转正，同一份代码里混用稳定 / 实验 API 时，注释标明各自状态。
-
-## 主题
-
-**C1. 单一主题入口。**
-`MaterialTheme`（或 expressive 主题）只在一个地方配置，`AppTheme` 包裹整个应用。
-
-**C2. 组件里不硬编码颜色、字号、形状。**
-全部走 `MaterialTheme.colorScheme / typography / shapes`。
-
-**C3. 主题必须提供浅色、深色、dynamic color 三条路径。**
-
-## 测试
-
-**Q1. 关键屏幕必须有 `@Preview`。**
-至少覆盖：浅色、深色、大字号、空态。
-
-**Q2. 关键交互有 UI 测试，用语义选择器。**
-
-```kotlin
-composeTestRule.onNodeWithContentDescription("删除这条笔记").performClick()
-```
-
-不要用 `onNodeWithText` 断言纯装饰文本，也不要用坐标点击。
-
-**Q3. 涉及动画的测试避免依赖固定延时。**
-用 idle 等待或新提供的同步 API，不要 `Thread.sleep`。
+- **C1** 使用统一的应用主题入口。局部主题覆盖应有明确用途和作用域。
+- **C2** 组件优先通过主题和设计令牌读取颜色、字阶与形状。自定义值集中定义并注明来源。
+- **C3** 覆盖浅色和深色。启用动态色时验证可用、关闭和平台不支持三种路径。
+- **Q1** 为关键屏幕提供浅色、深色、大字号和适用的空态 Preview。预览不能验证所有运行时行为。
+- **Q2** 关键交互使用语义选择器，例如 `onNodeWithContentDescription("删除这条笔记").performClick()`。对有意义的可见文案可按文本查询。操作后断言结果。
+- **Q3** 用测试时钟、等待空闲或明确条件同步动画和异步工作，避免固定休眠。
 
 ## 提交前自检
 
-- [ ] 没有裸色值 / 裸字号 / 裸圆角
-- [ ] 没有猜的版本号
-- [ ] `@OptIn` 都有原因注释
-- [ ] 列表有 `key` 和 `contentType`
-- [ ] 状态收集用生命周期感知版本
-- [ ] Preview 覆盖深浅色
-- [ ] 无 `Thread.sleep` 式等待
+- [ ] 依赖、API 签名与注解匹配目标变体，未顺带升级 BOM。
+- [ ] 已检查状态恢复、生命周期和列表身份，主题例外有依据。
+- [ ] 已核对触控范围、文字缩放、系统栏与键盘遮挡。
+- [ ] 已记录实际运行的构建、测试及未验证范围，详见[评审清单](ui-review-checklist.md)。

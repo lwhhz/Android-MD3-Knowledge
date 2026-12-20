@@ -5,7 +5,7 @@
 
 ## 单一入口原则
 
-主题只在一个地方配置，包裹整个应用。**任何屏幕内部都不应该有第二个 `MaterialTheme`。** 需要局部改色时用 `Surface(color = ...)` 或组件的 `colors` 参数，不要再套一层主题。
+应用层统一配置主题。单个组件改色优先使用 `Surface` 或组件的 `colors` 参数。确需局部主题时限定作用域，检查子树继承的颜色、形状与字阶。
 
 ```kotlin
 // ui/theme/Theme.kt
@@ -50,7 +50,7 @@ setContent {
 |---|---|---|
 | 颜色 | `MaterialTheme.colorScheme` | `lightColorScheme(...)` / `darkColorScheme(...)` 或 Theme Builder 导出 |
 | 字体 | `MaterialTheme.typography` | `Typography(...)` 逐档覆盖 |
-| 形状 | `MaterialTheme.shapes` | `Shapes(...)`，只有五档 |
+| 形状 | `MaterialTheme.shapes` | [Shapes 映射](../01-Foundations/shape-system.md)，1.5.0 可配置八档 |
 
 组件读取时一律走 `MaterialTheme.xxx`，不写死值。
 
@@ -80,7 +80,7 @@ val LocalSpacing = staticCompositionLocalOf { Spacing() }
 @Preview(name = "深色", showBackground = true, uiMode = Configuration.UI_MODE_NIGHT_YES)
 @Composable
 private fun ButtonPreview() {
-    AppTheme {
+    AppTheme(dynamicColor = false) {
         Surface { /* 组件 */ }
     }
 }
@@ -90,28 +90,28 @@ Preview 里**不要**开 dynamic color（Studio 预览环境的系统色不可�
 
 ## 常见错误
 
-1. 在屏幕级 Composable 里再包一层 `MaterialTheme`，导致局部颜色与全局不一致。
+1. 在局部主题内重置未打算覆盖的属性，导致局部颜色与全局不一致。
 2. 只在 `MainActivity` 里 `setContent` 时算一次主题颜色，配置变更后不更新——用 `isSystemInDarkTheme()` 而不是读一次系统状态。
 3. 主题参数写成全局 `var`，Compose 观察不到变化。
-4. `MaterialTheme` 外面没有 `Surface`，深色主题下背景是白的（Compose 不会自动铺背景）。
+4. 没有在主题内通过 `Surface`、`Scaffold` 或显式背景绘制目标表面色。
 5. Preview 不包主题，渲染出来的颜色和真机不一致。
 
 ## Expressive 主题（1.5.0 线）
 
 ```kotlin
 MaterialExpressiveTheme(
-    colorScheme = expressiveLightColorScheme(),
+    colorScheme = if (isSystemInDarkTheme()) darkColorScheme() else expressiveLightColorScheme(),
     typography = AppTypography,
     shapes = AppShapes
 ) { AppContent() }
 ```
 
-颜色槽位与 M3 完全一致，切换是机械的。但它会改掉**所有组件的默认形状与内部动效**，上线前需全量视觉回归。状态与风险见 `02-Components/expressive-components.md`。
+2026-12-20 核对 1.5.0 和 1.6.0-alpha03 的 `ColorScheme.kt` 与 `MaterialTheme.kt`。首次进入 `MaterialExpressiveTheme` 且省略配色时采用 `expressiveLightColorScheme()`。深色时显式传入已验证的深色方案。这里用 `darkColorScheme()` 作为示例，应用内也可复用品牌方案。回归动效、字阶和组件状态，见 [Expressive 组件](../02-Components/expressive-components.md)。
 
 ## 检查项
 
-- [ ] 全项目只有一处 `MaterialTheme`
-- [ ] `MaterialTheme` 外层有 `Surface` 或显式背景
-- [ ] 浅色 / 深色 / dynamic color 三条路径都通
+- [ ] 主题入口明确，局部覆盖范围可解释
+- [ ] 在主题内绘制背景或表面色
+- [ ] 已验证浅色和深色，启用动态色的项目也已验证回退
 - [ ] Preview 包了主题，且覆盖深浅色
 - [ ] 组件内无裸色值、裸字号、裸圆角

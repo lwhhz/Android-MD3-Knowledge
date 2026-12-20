@@ -50,35 +50,32 @@
 
 非对称**不是新档位**，只是同一套十档作用在部分角上。
 
-## Compose 里只有五个槽位
+## Compose 主题如何映射十档形状
 
-`Shapes` 只有五个字段，缺 0 / 20 / 32 / 48 / full：
+2026-12-20 对照 [Shapes API](https://developer.android.com/reference/kotlin/androidx/compose/material3/Shapes) 和对应版本的 `Shapes.kt`。官网定义十档，项目能配置哪些属性取决于依赖版本。
+
+| 设计档位 | Material3 1.5.0 Stable | 1.6.0-alpha02 / alpha03 |
+|---|---|---|
+| 4 / 8 / 12 / 16 / 28dp | `extraSmall`、`small`、`medium`、`large`、`extraLarge` | 同左 |
+| 20 / 32 / 48dp | `largeIncreased`、`extraLargeIncreased`、`extraExtraLarge` | 同左 |
+| None / Full | 直接用 `RectangleShape` / `CircleShape` | 可通过 `Shapes.none` / `Shapes.full` 覆盖 |
+
+[1.5.0 源码](https://dl.google.com/dl/android/maven2/androidx/compose/material3/material3-android/1.5.0/material3-android-1.5.0-sources.jar)的主构造器有八个形状属性。以下片段展示三档较大圆角的命名，值与默认档位一致时直接用 `Shapes()` 即可。
 
 ```kotlin
 val AppShapes = Shapes(
-    extraSmall = RoundedCornerShape(4.dp),
-    small = RoundedCornerShape(8.dp),
-    medium = RoundedCornerShape(12.dp),
-    large = RoundedCornerShape(16.dp),
-    extraLarge = RoundedCornerShape(28.dp)
+    largeIncreased = RoundedCornerShape(20.dp),
+    extraLargeIncreased = RoundedCornerShape(32.dp),
+    extraExtraLarge = RoundedCornerShape(48.dp)
 )
+// 在应用主题内按语义取值，例如 MaterialTheme.shapes.largeIncreased。
 ```
 
-超出五档的需求，只能就地写：
+**复制主题时**，1.5.0 同时保留五参数和八参数的 `copy` 重载。走五参数重载会让新增三档回到默认值。自定义过这些档位时，显式传入新增属性以选中八参数重载，并验证复制结果。
 
-```kotlin
-Card(shape = RoundedCornerShape(20.dp))            // large increased
-FloatingActionButton(shape = RoundedCornerShape(32.dp))  // extra large increased
-Box(Modifier.clip(RoundedCornerShape(48.dp)))      // extra extra large
-```
+**预发布差异**。在 [alpha02](https://dl.google.com/dl/android/maven2/androidx/compose/material3/material3-android/1.6.0-alpha02/material3-android-1.6.0-alpha02-sources.jar) 和 [alpha03](https://dl.google.com/dl/android/maven2/androidx/compose/material3/material3-android/1.6.0-alpha03/material3-android-1.6.0-alpha03-sources.jar) 源码中，`Shapes` 增加 `full` 与 `none`，可配置十档。在线参考页可能展示后续签名，旧项目以实际依赖为准。
 
-另外，material3 提供了 **`MaterialShapes`**（可做 shape morph 的那套命名形状，即上文「35 个形状」的 Compose 实现），它和 `Shapes` 不是一回事：`Shapes` 是主题里的五档圆角，`MaterialShapes` 是用于 morph 的形状库。Web 端目前没有对应实现。
-
-### 1.6.0-alpha02 起 full / none 可覆盖（alpha 线，2026-12-07 核验）
-
-- 新增 `Shapes.full`、`Shapes.none` 与 `ShapeDefaults.Full`、`ShapeDefaults.None`，让 `CornerFull` / `CornerNone` 两个令牌**能通过 `MaterialTheme.shapes` 覆盖**——此前 `Shapes` 只有五档，full / none 只能就地写。
-- 同时修复 `Shapes.copy()` 把 `largeIncreased`、`extraLargeIncreased`、`extraExtraLarge` 重置为默认值的 bug（1.5.0 上仍存在，复制主题时要留意）。
-- 边界不变：这**没有**把十档都塞进 `Shapes`，0 / 20 / 32 / 48 仍无主题槽位，「就地写 + 注明档位名」的规则继续有效。
+另见 `MaterialShapes`，它提供可做形状变形的命名图形。`Shapes` 管理主题圆角，两者用途不同。
 
 ## 已验证的组件默认值
 
@@ -161,9 +158,9 @@ Overview & principles 页 M3 Expressive update 条目原文：
 
 同时新增了三个圆角令牌：Large increased (20dp) / Extra large increased (32dp) / Extra extra large (48dp)，并把 Full 从「组件尺寸的 50%」改为独立档位。也就是说：**shape morph 与 20/32/48dp 三档是同一批（M3 Expressive）引入的**。
 
-## 同一屏的档位纪律
+## 同一屏的形状选择（项目建议）
 
-- 一屏内圆角档位不超过 3 种，否则视觉上会碎。
+- 同类元素优先共用档位。三种以内可以作为设计起点，不设固定验收上限。
 - 嵌套容器时内层圆角应小于外层（外 16 内 12），否则同心感会破。
 - 圆角值只从十档里取，不要出现 10dp / 11dp / 13dp。
 
@@ -182,8 +179,8 @@ Overview & principles 页 M3 Expressive update 条目原文：
 ## 检查项
 
 - [ ] 所有圆角来自十档之一
-- [ ] 主题 `Shapes` 只覆盖五档，其余就地写并注明档位名
-- [ ] 一屏圆角档位 ≤ 3
+- [ ] 主题属性符合项目依赖版本，复制主题后自定义档位仍然保留
+- [ ] 同类元素的圆角选择一致，例外有用途说明
 - [ ] 嵌套结构内外圆角递减
 - [ ] 非对称形状只作用于需要的角
 - [ ] morph 只用于传达交互状态 / 进行中动作 / 环境变化

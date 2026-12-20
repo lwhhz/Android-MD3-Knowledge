@@ -393,5 +393,5 @@ val height by transition.animateDp(
 - https://m3.material.io/styles/motion/transitions/transition-patterns（六种转场模式及各模式组件清单与平台行为）
 - https://m3.material.io/styles/motion/transitions/applying-transitions（好转场八条、各模式适用判据）
 - https://m3.material.io/styles/motion/easing-and-duration/tokens-specs（easing / duration 令牌表）
-- https://m3.material.io/styles/motion/easing-and-duration/applying-easing-and-duration（建议配对、easing 与 duration 选型规则）
+- https://m3.material.io/styles/motion/easing-and-duration/applying-easing-duration（建议配对、easing 与 duration 选型规则；2026-12-14 复核链接，未复核正文）
 - 核验日期：2026-11-16

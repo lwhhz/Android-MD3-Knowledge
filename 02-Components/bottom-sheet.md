@@ -185,8 +185,19 @@ Standard 拉满全屏高度时，app bar 里要有**收起图标**，让用户�
 
 ## Compose 对应 API
 
+[底部面板使用指南](https://developer.android.com/develop/ui/compose/components/bottom-sheets)介绍显示和收起流程。不同版本的状态工厂请按下列源码核对。
+
+2026-12-20 核对 [Material3 1.5.0 源码](https://dl.google.com/dl/android/maven2/androidx/compose/material3/material3-android/1.5.0/material3-android-1.5.0-sources.jar)。`rememberModalBottomSheetState` 已弃用，改用 `rememberBottomSheetState`。本版本的状态工厂与 `ModalBottomSheet` 仍标注 `@ExperimentalMaterial3Api`。在使用它们的 Composable 上局部添加 `@OptIn(ExperimentalMaterial3Api::class)`。片段中的 `showSheet` 和 `FilterContent` 由页面提供。
+
 ```kotlin
-val sheetState = rememberModalBottomSheetState(skipPartiallyExpanded = false)
+val sheetState = rememberBottomSheetState(
+    initialValue = SheetValue.Hidden,
+    enabledValues = setOf(
+        SheetValue.Hidden,
+        SheetValue.PartiallyExpanded,
+        SheetValue.Expanded,
+    ),
+)
 
 if (showSheet) {
     ModalBottomSheet(
@@ -208,12 +219,11 @@ if (showSheet) {
 }
 ```
 
-- `skipPartiallyExpanded = false` 对应官方"初始高度不超过 50%"的中间态；内容很短时设 `true` 直接全展开。
+- `enabledValues` 指定允许停靠的状态。需要直接完全展开时只保留 `Hidden` 与 `Expanded`。复测内容较短、横屏及键盘弹出时的高度。
 - `BottomSheetDefaults.SheetMaxWidth` 为 **640dp**，与官网一致；不要自己再设更大的 `sheetMaxWidth`。
 - `BottomSheetDefaults.DragHandle()` 已按官方 22dp 上下内边距与居中布局实现（以当前 material3 版本源码为准）。
-- `ModalBottomSheet`、`rememberModalBottomSheetState`、`BottomSheetScaffold` 在多个 material3 版本中仍标注 `@ExperimentalMaterial3Api`，升级后先确认注解状态。
 - Standard 形态用 `BottomSheetScaffold` + `rememberBottomSheetScaffoldState`，同样属于实验性 API。
-- 关闭要走 `sheetState.hide()` 再改状态，否则跳过收起动画。
+- 在内容中主动关闭时，通过协程调用 `sheetState.hide()`，确认已隐藏后再移出组合。与组件触发的 `onDismissRequest` 回调分开处理。
 
 ## 常见错误
 

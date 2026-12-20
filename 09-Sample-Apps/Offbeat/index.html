@@ -1,0 +1,968 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>OFFBEAT 离拍 · 2026 冬季现场季</title>
+  <meta name="description" content="OFFBEAT 离拍 2026 冬季现场季：三夜独立音乐现场，12 组虚构阵容，交互式票务与本地合成试听。基于 Android MD3 Knowledge Base 的 Material 3 Expressive 产品场景示例。">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#F2EEE3" id="meta-theme-color">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23D7FF3F'/%3E%3Ccircle cx='27' cy='34' r='13' fill='%23111210'/%3E%3Ccircle cx='41' cy='25' r='9' fill='none' stroke='%23111210' stroke-width='6'/%3E%3C/svg%3E">
+  <script>
+    (function () {
+      try {
+        var query = new URLSearchParams(location.search).get("theme");
+        var saved = localStorage.getItem("offbeat-theme");
+        var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+        var theme = query === "dark" || query === "light"
+          ? query
+          : saved === "dark" || saved === "light"
+            ? saved
+            : prefersDark ? "dark" : "light";
+        document.documentElement.setAttribute("data-theme", theme);
+      } catch (error) {
+        document.documentElement.setAttribute(
+          "data-theme",
+          window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"
+        );
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/css/tokens.css">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <!-- Inline, original icon set. No icon font and no external SVG dependency. -->
+  <svg class="icon-sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-sun" viewBox="0 0 24 24">
+      <circle cx="12" cy="12" r="4"></circle>
+      <path d="M12 2v2.5M12 19.5V22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M2 12h2.5M19.5 12H22M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"></path>
+    </symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24">
+      <path d="M20.5 14.2A8.5 8.5 0 0 1 9.8 3.5 8.5 8.5 0 1 0 20.5 14.2Z"></path>
+    </symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24">
+      <path d="M4 7h16M4 12h11M4 17h16"></path>
+    </symbol>
+    <symbol id="i-close" viewBox="0 0 24 24">
+      <path d="M6 6l12 12M18 6 6 18"></path>
+    </symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24">
+      <path d="M5 12h14M13 6l6 6-6 6"></path>
+    </symbol>
+    <symbol id="i-arrow-left" viewBox="0 0 24 24">
+      <path d="M19 12H5M11 6l-6 6 6 6"></path>
+    </symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24">
+      <path d="M7 17 17 7M8 7h9v9"></path>
+    </symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24">
+      <path d="M12 19V5M6 11l6-6 6 6"></path>
+    </symbol>
+    <symbol id="i-chevron-down" viewBox="0 0 24 24">
+      <path d="m6 9 6 6 6-6"></path>
+    </symbol>
+    <symbol id="i-ticket" viewBox="0 0 24 24">
+      <path d="M4 7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v1.6a2 2 0 0 0 0 3.9V15a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-2.5a2 2 0 0 0 0-3.9V7Z"></path>
+      <path d="M14.5 7.5v1.8m0 2.4v2m0 2.6v1.8"></path>
+    </symbol>
+    <symbol id="i-play" viewBox="0 0 24 24">
+      <path d="M8 5.5v13l10-6.5-10-6.5Z" fill="currentColor" stroke="none"></path>
+    </symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24">
+      <rect x="6.5" y="5" width="4" height="14" rx="1" fill="currentColor" stroke="none"></rect>
+      <rect x="13.5" y="5" width="4" height="14" rx="1" fill="currentColor" stroke="none"></rect>
+    </symbol>
+    <symbol id="i-skip" viewBox="0 0 24 24">
+      <path d="M5.5 5.5v13l9-6.5-9-6.5Z" fill="currentColor" stroke="none"></path>
+      <path d="M18 5v14"></path>
+    </symbol>
+    <symbol id="i-shuffle" viewBox="0 0 24 24">
+      <path d="M4 7h3c5 0 5 10 10 10h3M17 4l3 3-3 3M4 17h3c2 0 3.2-1.6 4-3M17 14l3 3-3 3"></path>
+    </symbol>
+    <symbol id="i-link" viewBox="0 0 24 24">
+      <path d="M10 13.5a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1.4 1.4"></path>
+      <path d="M14 10.5a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1.4-1.4"></path>
+    </symbol>
+    <symbol id="i-share" viewBox="0 0 24 24">
+      <circle cx="18" cy="5" r="2.5"></circle>
+      <circle cx="6" cy="12" r="2.5"></circle>
+      <circle cx="18" cy="19" r="2.5"></circle>
+      <path d="m8.2 10.8 7.6-4.5M8.2 13.2l7.6 4.5"></path>
+    </symbol>
+    <symbol id="i-download" viewBox="0 0 24 24">
+      <path d="M12 3v12m0 0 4.5-4.5M12 15l-4.5-4.5M4 20h16"></path>
+    </symbol>
+    <symbol id="i-keyboard" viewBox="0 0 24 24">
+      <rect x="2.5" y="5" width="19" height="14" rx="3"></rect>
+      <path d="M6.5 9.5h.01M10.2 9.5h.01M13.9 9.5h.01M17.6 9.5h.01M6.5 13h.01M10.2 13h.01M13.9 13h.01M17.6 13h.01M8 16h8"></path>
+    </symbol>
+    <symbol id="i-wheel" viewBox="0 0 24 24">
+      <path d="m8 9 4-4 4 4M8 15l4 4 4-4"></path>
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24">
+      <path d="m5 12.5 4.4 4.4L19 7.5"></path>
+    </symbol>
+    <symbol id="i-star" viewBox="0 0 24 24">
+      <path d="M12 1.8c.9 4.4 2.4 6.6 4.6 8.4 1.8 1.5 3.2 1.7 3.2 1.7 1.7.4 2.4.1 2.4.1-4.5.9-6.6 2.4-8.4 4.6-1.5 1.8-1.7 5.6-1.7 5.6-.4 1.7-.1 2.4-.1 2.4-.9-4.5-2.4-6.6-4.6-8.4-1.8-1.5-5.6-1.7-5.6-1.7-1.7-.4-2.4-.1-2.4-.1 6.9-1.1 9.3-3.8 12.6-12.6Z" fill="currentColor" stroke="none"></path>
+    </symbol>
+  </svg>
+
+  <header class="site-header" id="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="#top" aria-label="OFFBEAT 离拍，回到顶部">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" focusable="false">
+            <circle cx="16" cy="23" r="9" fill="currentColor"></circle>
+            <circle cx="26" cy="15" r="6.5" fill="none" stroke="currentColor" stroke-width="4"></circle>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__cn">离拍</span>
+          <span class="brand__en">OFFBEAT</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="页面章节">
+        <a href="#nights" data-nav-link>三夜</a>
+        <a href="#lineup" data-nav-link>阵容</a>
+        <a href="#listen" data-nav-link>试听</a>
+        <a href="#tickets" data-nav-link>票务</a>
+      </nav>
+
+      <div class="site-header__actions">
+        <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="切换为深色主题">
+          <svg class="icon icon-sun" aria-hidden="true"><use href="#i-sun"></use></svg>
+          <svg class="icon icon-moon" aria-hidden="true"><use href="#i-moon"></use></svg>
+        </button>
+        <button class="btn btn--tonal btn--s header-ticket" type="button" data-open-ticket>
+          <svg class="icon icon--sm" aria-hidden="true"><use href="#i-ticket"></use></svg>
+          <span>票务</span>
+        </button>
+        <button class="icon-btn menu-toggle" type="button" id="menu-toggle" data-open-nav aria-haspopup="dialog" aria-controls="nav-dialog" aria-label="打开导航菜单">
+          <svg class="icon" aria-hidden="true"><use href="#i-menu"></use></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <noscript>
+      <p class="noscript-note">交互、主题切换与生成式试听需要 JavaScript；静态内容仍可阅读。</p>
+    </noscript>
+
+    <!-- 00 · HERO -->
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <div class="hero__grid-lines" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <p class="eyebrow hero__kicker">
+            <span class="eyebrow__dot" aria-hidden="true"></span>
+            OFFBEAT LIVE 2026 · WINTER EDITION
+          </p>
+          <h1 class="hero__title" id="hero-title" aria-label="周末，离拍一点。">
+            <span class="hero__line" aria-hidden="true">
+              <span class="char">周</span><span class="char">末</span><span class="char">，</span>
+            </span>
+            <span class="hero__line" aria-hidden="true">
+              <span class="char">离</span><span class="char">拍</span><span class="char char--accent">一</span><span class="char char--accent">点</span><span class="hero__dot"></span>
+            </span>
+          </h1>
+          <p class="hero__lead">三夜独立音乐现场，藏在滨江一座旧船仓里。12 组没被算法推给你的名字，两座舞台，不设座位。</p>
+
+          <dl class="hero__meta">
+            <div class="meta-item">
+              <dt>日期</dt>
+              <dd>2026.12.18—12.20 <span>周五至周日</span></dd>
+            </div>
+            <div class="meta-item">
+              <dt>地点</dt>
+              <dd>上海 · 滨江声仓 <span>旧船仓</span></dd>
+            </div>
+            <div class="meta-item">
+              <dt>规模</dt>
+              <dd>3 夜 · 12 组 · 2 舞台</dd>
+            </div>
+          </dl>
+
+          <div class="hero__actions">
+            <div class="split" id="hero-split">
+              <button class="split__main" type="button" data-open-ticket data-split-main>
+                <svg class="icon" aria-hidden="true"><use href="#i-ticket"></use></svg>
+                <span>预留席位</span>
+              </button>
+              <button class="split__toggle" type="button" data-split-toggle aria-haspopup="menu" aria-expanded="false" aria-controls="split-menu" aria-label="更多票档选项">
+                <svg class="icon" aria-hidden="true"><use href="#i-chevron-down"></use></svg>
+              </button>
+              <div class="menu split__menu" id="split-menu" role="menu" aria-label="选择票档" hidden>
+                <button class="menu__item" type="button" role="menuitem" tabindex="-1" data-tier-choice="single">
+                  <span>单夜票</span><span class="menu__price">¥268</span>
+                </button>
+                <button class="menu__item" type="button" role="menuitem" tabindex="-1" data-tier-choice="pass">
+                  <span>三日通票</span><span class="menu__price">¥598</span>
+                </button>
+                <button class="menu__item" type="button" role="menuitem" tabindex="-1" data-tier-choice="duo">
+                  <span>双人通票</span><span class="menu__price">¥1,096</span>
+                </button>
+              </div>
+            </div>
+            <a class="btn btn--outlined btn--m" href="#lineup">
+              <span>先看阵容</span>
+              <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+            </a>
+          </div>
+          <p class="hero__fine">演示页面 · 不会产生真实扣款</p>
+        </div>
+
+        <div class="hero__stage" aria-hidden="true">
+          <div class="hero-stage__disc"></div>
+          <div class="hero-stage__squiggle">
+            <svg viewBox="0 0 220 110" focusable="false">
+              <path d="M8 72C28 18 48 18 68 72s40 54 60 0 40-54 60 0 24 24 24 24" fill="none" stroke="currentColor" stroke-width="16" stroke-linecap="round"></path>
+            </svg>
+          </div>
+          <div class="hero-stage__star">
+            <svg viewBox="0 0 100 100" focusable="false"><use href="#i-star"></use></svg>
+          </div>
+          <div class="poster-wrap" data-tilt>
+            <article class="poster">
+              <header class="poster__top">
+                <span>OFFBEAT LIVE</span>
+                <span>SH / 26</span>
+              </header>
+              <div class="poster__body">
+                <div class="poster__word">离<br><span>拍</span></div>
+                <span class="poster__vertical">OFFBEAT</span>
+                <span class="poster__sun"></span>
+                <svg class="poster__rays" viewBox="0 0 120 120" focusable="false">
+                  <path d="M60 60 60 2M60 60 112 31M60 60 112 91M60 60 60 118M60 60 8 91M60 60 8 31" fill="none" stroke="currentColor" stroke-width="3"></path>
+                </svg>
+                <span class="poster__arc"></span>
+              </div>
+              <footer class="poster__bottom">
+                <div>
+                  <span class="poster__small">WINTER EDITION</span>
+                  <strong>12.18—12.20</strong>
+                </div>
+                <span class="poster__stamp">3<br>NIGHTS</span>
+              </footer>
+            </article>
+            <span class="poster-pin poster-pin--top">NO REPEAT</span>
+            <span class="poster-pin poster-pin--bottom">12 ACTS</span>
+          </div>
+          <div class="seal">
+            <svg class="seal__svg" viewBox="0 0 100 100" focusable="false">
+              <defs>
+                <path id="seal-path" d="M 50,50 m -36,0 a 36,36 0 1,1 72,0 a 36,36 0 1,1 -72,0"></path>
+              </defs>
+              <circle cx="50" cy="50" r="48" fill="var(--brand-ink)"></circle>
+              <text class="seal__text">
+                <textPath href="#seal-path" startOffset="0">OFFBEAT LIVE · ALL LIVE · NO REPEAT · 3 NIGHTS · </textPath>
+              </text>
+              <path class="seal__blob" data-seal-blob d="M50 14A36 36 0 1 1 49.99 14Z" fill="var(--brand-acid)"></path>
+              <circle cx="50" cy="50" r="4.5" fill="var(--brand-ink)"></circle>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ticker: decorative, duplicated for a seamless loop; pause is reachable. -->
+    <div class="ticker-band" aria-label="活动速览">
+      <div class="ticker" aria-hidden="true">
+        <div class="ticker__group">
+          <span class="ticker__item">3 NIGHTS</span><svg class="icon ticker__star"><use href="#i-star"></use></svg>
+          <span class="ticker__item">12 ACTS</span><svg class="icon ticker__star"><use href="#i-star"></use></svg>
+          <span class="ticker__item">2 STAGES</span><svg class="icon ticker__star"><use href="#i-star"></use></svg>
+          <span class="ticker__item">1 OLD WAREHOUSE</span><svg class="icon ticker__star"><use href="#i-star"></use></svg>
+          <span class="ticker__item">NO REPEAT</span><svg class="icon ticker__star"><use href="#i-star"></use></svg>
+          <span class="ticker__item">12.18—12.20</span><svg class="icon ticker__star"><use href="#i-star"></use></svg>
+          <span class="ticker__item">SHANGHAI</span><svg class="icon ticker__star"><use href="#i-star"></use></svg>
+          <span class="ticker__item">OFFBEAT 2026</span><svg class="icon ticker__star"><use href="#i-star"></use></svg>
+        </div>
+        <div class="ticker__group">
+          <span class="ticker__item">3 NIGHTS</span><svg class="icon ticker__star"><use href="#i-star"></use></svg>
+          <span class="ticker__item">12 ACTS</span><svg class="icon ticker__star"><use href="#i-star"></use></svg>
+          <span class="ticker__item">2 STAGES</span><svg class="icon ticker__star"><use href="#i-star"></use></svg>
+          <span class="ticker__item">1 OLD WAREHOUSE</span><svg class="icon ticker__star"><use href="#i-star"></use></svg>
+          <span class="ticker__item">NO REPEAT</span><svg class="icon ticker__star"><use href="#i-star"></use></svg>
+          <span class="ticker__item">12.18—12.20</span><svg class="icon ticker__star"><use href="#i-star"></use></svg>
+          <span class="ticker__item">SHANGHAI</span><svg class="icon ticker__star"><use href="#i-star"></use></svg>
+          <span class="ticker__item">OFFBEAT 2026</span><svg class="icon ticker__star"><use href="#i-star"></use></svg>
+        </div>
+      </div>
+      <button class="ticker-band__toggle" type="button" data-ticker-toggle aria-label="暂停滚动速览">
+        <svg class="icon icon--pause" aria-hidden="true"><use href="#i-pause"></use></svg>
+        <svg class="icon icon--play" aria-hidden="true"><use href="#i-play"></use></svg>
+      </button>
+    </div>
+
+    <!-- 01 · THE NIGHTS -->
+    <section class="section nights" id="nights" aria-labelledby="nights-title">
+      <div class="container">
+        <header class="section-head">
+          <div class="section-head__copy">
+            <p class="eyebrow"><span class="eyebrow__index">01</span> THE NIGHTS</p>
+            <h2 class="section-title" id="nights-title" tabindex="-1">三夜，<span class="mark">不重样</span>。</h2>
+            <p class="section-lead">周五开灯，周六失真，周日让余波慢慢落下。没有一晚是另一晚的复制。</p>
+          </div>
+          <div class="carousel-controls" aria-label="切换夜晚">
+            <span class="carousel-count" aria-hidden="true"><strong id="carousel-current">01</strong><span>/ 03</span></span>
+            <button class="icon-btn icon-btn--outlined" type="button" id="nights-prev" aria-label="上一夜" disabled>
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow-left"></use></svg>
+            </button>
+            <button class="icon-btn icon-btn--outlined" type="button" id="nights-next" aria-label="下一夜">
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+            </button>
+          </div>
+        </header>
+
+        <div class="carousel" role="region" aria-roledescription="carousel" aria-label="三夜现场排期">
+          <div class="carousel__track" id="nights-track">
+            <article class="night-card night-card--blue" role="group" aria-roledescription="slide" aria-label="第 1 夜，共 3 夜：开灯夜" data-night-card>
+              <header class="night-card__top">
+                <span class="night-card__index">NIGHT 01 / 03</span>
+                <span class="night-card__date">12.18 <small>FRI</small></span>
+              </header>
+              <div class="night-card__art">
+                <svg class="night-card__shape" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
+                  <circle cx="100" cy="100" r="86" fill="none" stroke="currentColor" stroke-width="2"></circle>
+                  <circle cx="100" cy="100" r="64" fill="none" stroke="currentColor" stroke-width="2"></circle>
+                  <circle cx="100" cy="100" r="42" fill="none" stroke="currentColor" stroke-width="2"></circle>
+                  <circle cx="100" cy="100" r="20" fill="currentColor"></circle>
+                </svg>
+                <span class="night-card__num">01</span>
+                <h3 class="night-card__title">开灯<br>夜</h3>
+                <span class="night-card__en">OPENING NIGHT</span>
+              </div>
+              <div class="night-card__body">
+                <p class="night-card__headliners">余波 AFTERGLOW · 塑胶海岸 · LUCID KID · 低频动物园</p>
+                <p class="night-card__meta">18:20 入场 <span>·</span> 19:00 开声 <span>·</span> 2 舞台</p>
+                <ul class="tag-row" aria-label="风格">
+                  <li class="tag">合成器</li>
+                  <li class="tag">后朋</li>
+                  <li class="tag">实验电子</li>
+                </ul>
+              </div>
+              <footer class="night-card__foot">
+                <button class="btn btn--card btn--m" type="button" data-book-night="12.18">
+                  <svg class="icon icon--sm" aria-hidden="true"><use href="#i-ticket"></use></svg>
+                  <span>订这一夜</span>
+                </button>
+                <button class="night-card__link" type="button" data-filter-night="12.18">
+                  <span>看阵容</span>
+                  <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+                </button>
+              </footer>
+            </article>
+
+            <article class="night-card night-card--ink" role="group" aria-roledescription="slide" aria-label="第 2 夜，共 3 夜：失真夜" data-night-card>
+              <header class="night-card__top">
+                <span class="night-card__index">NIGHT 02 / 03</span>
+                <span class="night-card__date">12.19 <small>SAT</small></span>
+              </header>
+              <div class="night-card__art">
+                <svg class="night-card__shape" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
+                  <path d="M18 108 58 108 76 44 100 158 124 72 144 108 182 108" fill="none" stroke="currentColor" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"></path>
+                  <path d="M18 140 52 140 68 122 86 152 108 122 128 144 146 126 182 126" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+                </svg>
+                <span class="night-card__num">02</span>
+                <h3 class="night-card__title">失真<br>夜</h3>
+                <span class="night-card__en">DISTORTION NIGHT</span>
+              </div>
+              <div class="night-card__body">
+                <p class="night-card__headliners">霓虹宿醉 NEON HANGOVER · 失眠电台 · MOTOR GIRL · 雾气花园</p>
+                <p class="night-card__meta">18:10 入场 <span>·</span> 18:50 开声 <span>·</span> 2 舞台</p>
+                <ul class="tag-row" aria-label="风格">
+                  <li class="tag">合成器朋克</li>
+                  <li class="tag">电子摇滚</li>
+                  <li class="tag">氛围</li>
+                </ul>
+              </div>
+              <footer class="night-card__foot">
+                <button class="btn btn--card btn--m" type="button" data-book-night="12.19">
+                  <svg class="icon icon--sm" aria-hidden="true"><use href="#i-ticket"></use></svg>
+                  <span>订这一夜</span>
+                </button>
+                <button class="night-card__link" type="button" data-filter-night="12.19">
+                  <span>看阵容</span>
+                  <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+                </button>
+              </footer>
+            </article>
+
+            <article class="night-card night-card--acid" role="group" aria-roledescription="slide" aria-label="第 3 夜，共 3 夜：余波夜" data-night-card>
+              <header class="night-card__top">
+                <span class="night-card__index">NIGHT 03 / 03</span>
+                <span class="night-card__date">12.20 <small>SUN</small></span>
+              </header>
+              <div class="night-card__art">
+                <svg class="night-card__shape" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
+                  <circle cx="78" cy="100" r="58" fill="currentColor"></circle>
+                  <circle cx="132" cy="86" r="48" fill="none" stroke="currentColor" stroke-width="10"></circle>
+                  <path d="M24 162h152" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="2 9"></path>
+                </svg>
+                <span class="night-card__num">03</span>
+                <h3 class="night-card__title">余波<br>夜</h3>
+                <span class="night-card__en">AFTERGLOW NIGHT</span>
+              </div>
+              <div class="night-card__body">
+                <p class="night-card__headliners">蓝色星期一 · 纸月亮 · 潮汐信箱 · 无声合唱团</p>
+                <p class="night-card__meta">18:50 入场 <span>·</span> 19:30 开声 <span>·</span> 2 舞台</p>
+                <ul class="tag-row" aria-label="风格">
+                  <li class="tag">慢核</li>
+                  <li class="tag">梦幻流行</li>
+                  <li class="tag">合唱</li>
+                </ul>
+              </div>
+              <footer class="night-card__foot">
+                <button class="btn btn--card btn--m" type="button" data-book-night="12.20">
+                  <svg class="icon icon--sm" aria-hidden="true"><use href="#i-ticket"></use></svg>
+                  <span>订这一夜</span>
+                </button>
+                <button class="night-card__link" type="button" data-filter-night="12.20">
+                  <span>看阵容</span>
+                  <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+                </button>
+              </footer>
+            </article>
+          </div>
+        </div>
+        <p class="sr-only" id="nights-status" role="status" aria-live="polite">第 1 夜，共 3 夜：开灯夜</p>
+      </div>
+    </section>
+
+    <!-- 02 · LINEUP -->
+    <section class="section lineup on-blue" id="lineup" aria-labelledby="lineup-title">
+      <div class="container">
+        <header class="section-head section-head--lineup">
+          <div class="section-head__copy">
+            <p class="eyebrow eyebrow--light"><span class="eyebrow__index">02</span> LINEUP</p>
+            <h2 class="section-title section-title--light" id="lineup-title" tabindex="-1">先认名字，<br>再认<span class="mark mark--acid">声</span>。</h2>
+            <p class="section-lead section-lead--light">三天十二组，从后朋、合成器到氛围与即兴。点任意一行，就用一段即时合成的节拍试听这一夜。</p>
+          </div>
+          <div class="lineup__filter">
+            <p class="field-caption" id="lineup-filter-label">按日期筛选</p>
+            <div class="segmented segmented--filter" role="group" aria-labelledby="lineup-filter-label" data-segmented="lineup">
+              <button class="segmented__btn" type="button" data-filter="all" aria-pressed="true" tabindex="0"><span>全部</span><small>12</small></button>
+              <button class="segmented__btn" type="button" data-filter="12.18" aria-pressed="false" tabindex="-1"><span>周五</span><small>4</small></button>
+              <button class="segmented__btn" type="button" data-filter="12.19" aria-pressed="false" tabindex="-1"><span>周六</span><small>4</small></button>
+              <button class="segmented__btn" type="button" data-filter="12.20" aria-pressed="false" tabindex="-1"><span>周日</span><small>4</small></button>
+            </div>
+            <p class="lineup__count" id="lineup-count" aria-live="polite">显示 12 / 12 组</p>
+          </div>
+        </header>
+
+        <ul class="lineup-grid" id="lineup-list" aria-label="阵容列表">
+          <li class="lineup__item" data-night="12.18">
+            <button class="artist-row" type="button" data-artist="afterglow" data-name="余波 AFTERGLOW" data-night="12.18" data-stage="主舞台" data-time="19:30" aria-label="试听 余波 AFTERGLOW 的生成式节拍，12.18 周五 19:30 主舞台">
+              <span class="artist-row__index" aria-hidden="true">01</span>
+              <span class="artist-row__main">
+                <span class="artist-row__name">余波 <em>AFTERGLOW</em></span>
+                <span class="artist-row__meta"><span>合成器 / 梦幻流行</span><span class="artist-row__dot" aria-hidden="true">·</span><span>19:30 · 主舞台</span></span>
+              </span>
+              <span class="artist-row__date" aria-hidden="true">12.18</span>
+              <span class="artist-row__action" aria-hidden="true">
+                <span class="artist-row__label">试听</span>
+                <span class="artist-row__icon artist-row__icon--play"><svg class="icon icon--sm"><use href="#i-play"></use></svg></span>
+                <span class="artist-row__icon artist-row__icon--bars"><i></i><i></i><i></i></span>
+              </span>
+            </button>
+          </li>
+          <li class="lineup__item" data-night="12.18">
+            <button class="artist-row" type="button" data-artist="plastic-coast" data-name="塑胶海岸" data-night="12.18" data-stage="主舞台" data-time="20:40" aria-label="试听 塑胶海岸 的生成式节拍，12.18 周五 20:40 主舞台">
+              <span class="artist-row__index" aria-hidden="true">02</span>
+              <span class="artist-row__main">
+                <span class="artist-row__name">塑胶海岸</span>
+                <span class="artist-row__meta"><span>车库 / 后朋</span><span class="artist-row__dot" aria-hidden="true">·</span><span>20:40 · 主舞台</span></span>
+              </span>
+              <span class="artist-row__date" aria-hidden="true">12.18</span>
+              <span class="artist-row__action" aria-hidden="true">
+                <span class="artist-row__label">试听</span>
+                <span class="artist-row__icon artist-row__icon--play"><svg class="icon icon--sm"><use href="#i-play"></use></svg></span>
+                <span class="artist-row__icon artist-row__icon--bars"><i></i><i></i><i></i></span>
+              </span>
+            </button>
+          </li>
+          <li class="lineup__item" data-night="12.18">
+            <button class="artist-row" type="button" data-artist="lucid-kid" data-name="LUCID KID" data-night="12.18" data-stage="主舞台" data-time="21:50" aria-label="试听 LUCID KID 的生成式节拍，12.18 周五 21:50 主舞台">
+              <span class="artist-row__index" aria-hidden="true">03</span>
+              <span class="artist-row__main">
+                <span class="artist-row__name">LUCID KID</span>
+                <span class="artist-row__meta"><span>电子 / 实验</span><span class="artist-row__dot" aria-hidden="true">·</span><span>21:50 · 主舞台</span></span>
+              </span>
+              <span class="artist-row__date" aria-hidden="true">12.18</span>
+              <span class="artist-row__action" aria-hidden="true">
+                <span class="artist-row__label">试听</span>
+                <span class="artist-row__icon artist-row__icon--play"><svg class="icon icon--sm"><use href="#i-play"></use></svg></span>
+                <span class="artist-row__icon artist-row__icon--bars"><i></i><i></i><i></i></span>
+              </span>
+            </button>
+          </li>
+          <li class="lineup__item" data-night="12.18">
+            <button class="artist-row" type="button" data-artist="lowfreq-zoo" data-name="低频动物园" data-night="12.18" data-stage="LAB" data-time="23:10" aria-label="试听 低频动物园 的生成式节拍，12.18 周五 23:10 LAB">
+              <span class="artist-row__index" aria-hidden="true">04</span>
+              <span class="artist-row__main">
+                <span class="artist-row__name">低频动物园</span>
+                <span class="artist-row__meta"><span>低音 / 即兴</span><span class="artist-row__dot" aria-hidden="true">·</span><span>23:10 · LAB</span></span>
+              </span>
+              <span class="artist-row__date" aria-hidden="true">12.18</span>
+              <span class="artist-row__action" aria-hidden="true">
+                <span class="artist-row__label">试听</span>
+                <span class="artist-row__icon artist-row__icon--play"><svg class="icon icon--sm"><use href="#i-play"></use></svg></span>
+                <span class="artist-row__icon artist-row__icon--bars"><i></i><i></i><i></i></span>
+              </span>
+            </button>
+          </li>
+          <li class="lineup__item" data-night="12.19">
+            <button class="artist-row" type="button" data-artist="neon-hangover" data-name="霓虹宿醉 NEON HANGOVER" data-night="12.19" data-stage="主舞台" data-time="19:20" aria-label="试听 霓虹宿醉 NEON HANGOVER 的生成式节拍，12.19 周六 19:20 主舞台">
+              <span class="artist-row__index" aria-hidden="true">05</span>
+              <span class="artist-row__main">
+                <span class="artist-row__name">霓虹宿醉 <em>NEON HANGOVER</em></span>
+                <span class="artist-row__meta"><span>合成器朋克</span><span class="artist-row__dot" aria-hidden="true">·</span><span>19:20 · 主舞台</span></span>
+              </span>
+              <span class="artist-row__date" aria-hidden="true">12.19</span>
+              <span class="artist-row__action" aria-hidden="true">
+                <span class="artist-row__label">试听</span>
+                <span class="artist-row__icon artist-row__icon--play"><svg class="icon icon--sm"><use href="#i-play"></use></svg></span>
+                <span class="artist-row__icon artist-row__icon--bars"><i></i><i></i><i></i></span>
+              </span>
+            </button>
+          </li>
+          <li class="lineup__item" data-night="12.19">
+            <button class="artist-row" type="button" data-artist="insomnia-radio" data-name="失眠电台" data-night="12.19" data-stage="主舞台" data-time="20:30" aria-label="试听 失眠电台 的生成式节拍，12.19 周六 20:30 主舞台">
+              <span class="artist-row__index" aria-hidden="true">06</span>
+              <span class="artist-row__main">
+                <span class="artist-row__name">失眠电台</span>
+                <span class="artist-row__meta"><span>独立流行</span><span class="artist-row__dot" aria-hidden="true">·</span><span>20:30 · 主舞台</span></span>
+              </span>
+              <span class="artist-row__date" aria-hidden="true">12.19</span>
+              <span class="artist-row__action" aria-hidden="true">
+                <span class="artist-row__label">试听</span>
+                <span class="artist-row__icon artist-row__icon--play"><svg class="icon icon--sm"><use href="#i-play"></use></svg></span>
+                <span class="artist-row__icon artist-row__icon--bars"><i></i><i></i><i></i></span>
+              </span>
+            </button>
+          </li>
+          <li class="lineup__item" data-night="12.19">
+            <button class="artist-row" type="button" data-artist="motor-girl" data-name="MOTOR GIRL" data-night="12.19" data-stage="主舞台" data-time="21:40" aria-label="试听 MOTOR GIRL 的生成式节拍，12.19 周六 21:40 主舞台">
+              <span class="artist-row__index" aria-hidden="true">07</span>
+              <span class="artist-row__main">
+                <span class="artist-row__name">MOTOR GIRL</span>
+                <span class="artist-row__meta"><span>电子摇滚</span><span class="artist-row__dot" aria-hidden="true">·</span><span>21:40 · 主舞台</span></span>
+              </span>
+              <span class="artist-row__date" aria-hidden="true">12.19</span>
+              <span class="artist-row__action" aria-hidden="true">
+                <span class="artist-row__label">试听</span>
+                <span class="artist-row__icon artist-row__icon--play"><svg class="icon icon--sm"><use href="#i-play"></use></svg></span>
+                <span class="artist-row__icon artist-row__icon--bars"><i></i><i></i><i></i></span>
+              </span>
+            </button>
+          </li>
+          <li class="lineup__item" data-night="12.19">
+            <button class="artist-row" type="button" data-artist="mist-garden" data-name="雾气花园" data-night="12.19" data-stage="LAB" data-time="23:00" aria-label="试听 雾气花园 的生成式节拍，12.19 周六 23:00 LAB">
+              <span class="artist-row__index" aria-hidden="true">08</span>
+              <span class="artist-row__main">
+                <span class="artist-row__name">雾气花园</span>
+                <span class="artist-row__meta"><span>氛围 / 爵士</span><span class="artist-row__dot" aria-hidden="true">·</span><span>23:00 · LAB</span></span>
+              </span>
+              <span class="artist-row__date" aria-hidden="true">12.19</span>
+              <span class="artist-row__action" aria-hidden="true">
+                <span class="artist-row__label">试听</span>
+                <span class="artist-row__icon artist-row__icon--play"><svg class="icon icon--sm"><use href="#i-play"></use></svg></span>
+                <span class="artist-row__icon artist-row__icon--bars"><i></i><i></i><i></i></span>
+              </span>
+            </button>
+          </li>
+          <li class="lineup__item" data-night="12.20">
+            <button class="artist-row" type="button" data-artist="blue-monday" data-name="蓝色星期一" data-night="12.20" data-stage="主舞台" data-time="19:00" aria-label="试听 蓝色星期一 的生成式节拍，12.20 周日 19:00 主舞台">
+              <span class="artist-row__index" aria-hidden="true">09</span>
+              <span class="artist-row__main">
+                <span class="artist-row__name">蓝色星期一</span>
+                <span class="artist-row__meta"><span>慢核 / 独立</span><span class="artist-row__dot" aria-hidden="true">·</span><span>19:00 · 主舞台</span></span>
+              </span>
+              <span class="artist-row__date" aria-hidden="true">12.20</span>
+              <span class="artist-row__action" aria-hidden="true">
+                <span class="artist-row__label">试听</span>
+                <span class="artist-row__icon artist-row__icon--play"><svg class="icon icon--sm"><use href="#i-play"></use></svg></span>
+                <span class="artist-row__icon artist-row__icon--bars"><i></i><i></i><i></i></span>
+              </span>
+            </button>
+          </li>
+          <li class="lineup__item" data-night="12.20">
+            <button class="artist-row" type="button" data-artist="paper-moon" data-name="纸月亮" data-night="12.20" data-stage="主舞台" data-time="20:10" aria-label="试听 纸月亮 的生成式节拍，12.20 周日 20:10 主舞台">
+              <span class="artist-row__index" aria-hidden="true">10</span>
+              <span class="artist-row__main">
+                <span class="artist-row__name">纸月亮</span>
+                <span class="artist-row__meta"><span>民谣 / 电子</span><span class="artist-row__dot" aria-hidden="true">·</span><span>20:10 · 主舞台</span></span>
+              </span>
+              <span class="artist-row__date" aria-hidden="true">12.20</span>
+              <span class="artist-row__action" aria-hidden="true">
+                <span class="artist-row__label">试听</span>
+                <span class="artist-row__icon artist-row__icon--play"><svg class="icon icon--sm"><use href="#i-play"></use></svg></span>
+                <span class="artist-row__icon artist-row__icon--bars"><i></i><i></i><i></i></span>
+              </span>
+            </button>
+          </li>
+          <li class="lineup__item" data-night="12.20">
+            <button class="artist-row" type="button" data-artist="tide-mailbox" data-name="潮汐信箱" data-night="12.20" data-stage="主舞台" data-time="21:20" aria-label="试听 潮汐信箱 的生成式节拍，12.20 周日 21:20 主舞台">
+              <span class="artist-row__index" aria-hidden="true">11</span>
+              <span class="artist-row__main">
+                <span class="artist-row__name">潮汐信箱</span>
+                <span class="artist-row__meta"><span>梦幻流行</span><span class="artist-row__dot" aria-hidden="true">·</span><span>21:20 · 主舞台</span></span>
+              </span>
+              <span class="artist-row__date" aria-hidden="true">12.20</span>
+              <span class="artist-row__action" aria-hidden="true">
+                <span class="artist-row__label">试听</span>
+                <span class="artist-row__icon artist-row__icon--play"><svg class="icon icon--sm"><use href="#i-play"></use></svg></span>
+                <span class="artist-row__icon artist-row__icon--bars"><i></i><i></i><i></i></span>
+              </span>
+            </button>
+          </li>
+          <li class="lineup__item" data-night="12.20">
+            <button class="artist-row" type="button" data-artist="silent-choir" data-name="无声合唱团" data-night="12.20" data-stage="LAB" data-time="22:50" aria-label="试听 无声合唱团 的生成式节拍，12.20 周日 22:50 LAB">
+              <span class="artist-row__index" aria-hidden="true">12</span>
+              <span class="artist-row__main">
+                <span class="artist-row__name">无声合唱团</span>
+                <span class="artist-row__meta"><span>氛围 / 合唱</span><span class="artist-row__dot" aria-hidden="true">·</span><span>22:50 · LAB</span></span>
+              </span>
+              <span class="artist-row__date" aria-hidden="true">12.20</span>
+              <span class="artist-row__action" aria-hidden="true">
+                <span class="artist-row__label">试听</span>
+                <span class="artist-row__icon artist-row__icon--play"><svg class="icon icon--sm"><use href="#i-play"></use></svg></span>
+                <span class="artist-row__icon artist-row__icon--bars"><i></i><i></i><i></i></span>
+              </span>
+            </button>
+          </li>
+        </ul>
+
+        <div class="empty-state" id="lineup-empty" hidden>
+          <span class="empty-state__mark" aria-hidden="true">?</span>
+          <p>这一晚的阵容还在路上。</p>
+          <button class="btn btn--tonal btn--m" type="button" data-filter-reset>查看全部阵容</button>
+        </div>
+
+        <p class="lineup__note">试听音色由浏览器用 Web Audio 实时合成，不是任何一支乐队的真实作品。</p>
+      </div>
+    </section>
+
+    <!-- 03 · LOCAL SYNTH -->
+    <section class="section listen on-ink" id="listen" aria-labelledby="listen-title">
+      <div class="container listen__grid">
+        <div class="listen__copy">
+          <p class="eyebrow eyebrow--light"><span class="eyebrow__index">03</span> LOCAL SYNTH</p>
+          <h2 class="section-title section-title--light" id="listen-title" tabindex="-1">我们的试听，<br>是<span class="mark mark--acid">现做</span>的。</h2>
+          <p class="section-lead section-lead--light">这里没有音频文件。点一下播放，浏览器会在本地合成一小段电子节拍——它不属于任何一支乐队，只属于这次演示。</p>
+          <dl class="listen__facts">
+            <div>
+              <dt>声源</dt>
+              <dd>Web Audio 实时合成</dd>
+            </div>
+            <div>
+              <dt>素材</dt>
+              <dd>无外链 · 无采样</dd>
+            </div>
+            <div>
+              <dt>换段</dt>
+              <dd>点一下，换一个即兴片段</dd>
+            </div>
+          </dl>
+          <p class="listen__hint">提示：点上方阵容里的任意一行，也会直接切到那一夜的调子。</p>
+        </div>
+
+        <div class="deck on-blue" role="group" aria-label="生成式声场播放器">
+          <div class="deck__top">
+            <span>OFFBEAT SYNTH / LOCAL</span>
+            <span class="deck__bpm" id="deck-bpm">104 BPM</span>
+          </div>
+          <div class="deck__stage">
+            <canvas class="deck__canvas" id="deck-canvas" role="img" aria-label="随生成式节拍变化的环形频谱图"></canvas>
+            <span class="deck__watermark" aria-hidden="true">PLAY<br>LOUD</span>
+          </div>
+          <div class="deck__controls">
+            <button class="deck__play" type="button" id="deck-play" aria-label="播放生成式节拍" aria-pressed="false">
+              <svg class="icon icon--play" aria-hidden="true"><use href="#i-play"></use></svg>
+              <svg class="icon icon--pause" aria-hidden="true"><use href="#i-pause"></use></svg>
+            </button>
+            <div class="deck__meta">
+              <p class="deck__now" id="deck-now">开灯夜 · 即兴片段 A</p>
+              <p class="deck__sub" id="deck-sub">待机中 / 104 BPM</p>
+            </div>
+            <button class="btn btn--deck-next btn--m" type="button" id="deck-next">
+              <svg class="icon icon--sm" aria-hidden="true"><use href="#i-shuffle"></use></svg>
+              <span>换一段</span>
+            </button>
+          </div>
+          <div class="deck__progress">
+            <div class="wavy" data-wavy data-label="生成式节拍循环进度" role="progressbar" aria-label="生成式节拍循环进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+              <div class="wavy__track" aria-hidden="true"><svg viewBox="0 0 800 16" preserveAspectRatio="none"><path class="wavy__path"></path></svg></div>
+              <div class="wavy__fill" aria-hidden="true"><svg viewBox="0 0 800 16" preserveAspectRatio="none"><path class="wavy__path"></path></svg></div>
+            </div>
+            <div class="deck__progress-meta"><span id="deck-progress-label">READY</span><span id="deck-time">00:00</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 · TICKETS -->
+    <section class="section tickets" id="tickets" aria-labelledby="tickets-title">
+      <div class="container tickets__grid">
+        <div class="tickets__copy">
+          <p class="eyebrow"><span class="eyebrow__index">04</span> TICKETS</p>
+          <h2 class="section-title" id="tickets-title" tabindex="-1">把夜晚，<br>装进<span class="mark">口袋</span>。</h2>
+          <p class="section-lead">单夜、三日通票，或者拉一个人一起。先选票档和数量，下一步只会生成一张演示凭证，不会扣款。</p>
+          <ul class="tickets__notes">
+            <li><strong>单夜票</strong><span>任选一夜入场</span></li>
+            <li><strong>三日通票</strong><span>一张手环走完三夜</span></li>
+            <li><strong>双人通票</strong><span>两人同行，仅限同一订单</span></li>
+          </ul>
+          <p class="tickets__caption">票数可选 1–6 张。超出这个范围？这个演示装不下。</p>
+        </div>
+
+        <div class="ticket-card on-orange" role="group" aria-label="票档与数量选择">
+          <div class="ticket-card__head">
+            <span>ADMIT ONE · / DEMO</span>
+            <span>2026 WINTER</span>
+          </div>
+          <p class="field-caption field-caption--ink" id="tier-group-label">选择票档</p>
+          <div class="segmented segmented--tiers" role="group" aria-labelledby="tier-group-label" data-segmented="tiers">
+            <button class="segmented__btn" type="button" data-tier="single" aria-pressed="false" tabindex="-1">
+              <span>单夜票</span><small>¥268</small>
+            </button>
+            <button class="segmented__btn" type="button" data-tier="pass" aria-pressed="true" tabindex="0">
+              <span>三日通票</span><small>¥598</small>
+            </button>
+            <button class="segmented__btn" type="button" data-tier="duo" aria-pressed="false" tabindex="-1">
+              <span>双人通票</span><small>¥1,096</small>
+            </button>
+          </div>
+          <p class="ticket-card__tier-note" id="tier-note">三夜都在，一张手环走完全程。</p>
+
+          <div class="ticket-card__order">
+            <div class="qty" data-quantity data-value="1" data-min="1" data-max="6">
+              <div class="qty__head">
+                <span class="field-label" id="qty-label">数量</span>
+                <button class="qty__toggle icon-btn icon-btn--s icon-btn--outlined" type="button" data-qty-toggle aria-label="改用键盘输入数量" aria-pressed="false" aria-controls="qty-input">
+                  <svg class="icon icon--sm icon-keyboard" aria-hidden="true"><use href="#i-keyboard"></use></svg>
+                  <svg class="icon icon--sm icon-wheel" aria-hidden="true"><use href="#i-wheel"></use></svg>
+                </button>
+              </div>
+              <div class="qty__body">
+                <div class="qty__scroll" data-qty-scroll>
+                  <button class="qty__nav" type="button" tabindex="-1" aria-hidden="true" data-qty-step="-1" disabled>—</button>
+                  <button class="qty__active" type="button" role="spinbutton" aria-label="数量" aria-valuemin="1" aria-valuemax="6" aria-valuenow="1" data-qty-value>1</button>
+                  <button class="qty__nav" type="button" tabindex="-1" aria-hidden="true" data-qty-step="1">2</button>
+                </div>
+                <div class="qty__input-wrap" hidden>
+                  <label class="field-label" for="qty-input">直接输入数量</label>
+                  <input class="qty__input" id="qty-input" data-qty-input type="text" inputmode="numeric" pattern="[0-9]*" autocomplete="off" aria-describedby="qty-help qty-error" placeholder="1–6">
+                  <p class="qty__help" id="qty-help">1–6 的整数，按 Enter 确认，Esc 取消。</p>
+                </div>
+                <p class="qty__error" id="qty-error" role="alert" hidden>请输入 1–6 的整数。</p>
+              </div>
+            </div>
+
+            <dl class="order-summary">
+              <div><dt>票档</dt><dd id="summary-tier">三日通票</dd></div>
+              <div><dt>数量</dt><dd id="summary-qty">1 张</dd></div>
+              <div class="order-summary__total"><dt>合计</dt><dd><span id="summary-total" aria-live="polite">¥598</span></dd></div>
+            </dl>
+          </div>
+
+          <button class="btn btn--primary btn--ticket" type="button" data-open-ticket>
+            <svg class="icon" aria-hidden="true"><use href="#i-ticket"></use></svg>
+            <span>预留席位</span>
+            <svg class="icon icon--sm btn__arrow" aria-hidden="true"><use href="#i-arrow-right"></use></svg>
+          </button>
+          <p class="ticket-card__fine">演示流程 · 不扣款 · 不收集个人信息</p>
+          <div class="ticket-card__barcode" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer on-ink">
+    <div class="container">
+      <div class="footer__lead">
+        <p class="eyebrow eyebrow--light">OFFBEAT / 离拍 · 2026</p>
+        <p class="footer__statement">周末，<br>离拍一点。</p>
+      </div>
+      <div class="footer__cols">
+        <div class="footer__col">
+          <p class="footer__label">这个页面</p>
+          <p>一个基于 Android MD3 Knowledge Base 的网页示例。用产品场景展示 Material 3 Expressive 的组件选择、形状、色板与动效判断。</p>
+          <p>活动、艺人、场地与票务均为虚构演示数据，不代表任何真实演出或售票。</p>
+        </div>
+        <div class="footer__col">
+          <p class="footer__label">看实现</p>
+          <ul class="footer__links">
+            <li><a href="README.md"><span>实现说明 README</span><svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a></li>
+            <li><a href="../../README.md"><span>Android MD3 Knowledge Base</span><svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a></li>
+            <li><a href="https://m3.material.io/" target="_blank" rel="noopener noreferrer"><span>Material Design 3</span><svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <p class="footer__label">工艺</p>
+          <ul class="footer__plain">
+            <li>HTML / CSS / 原生 JS</li>
+            <li>零第三方库、零外链资源</li>
+            <li>本地合成声场 · 明暗双主题</li>
+            <li>支持减弱动效与键盘操作</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2026 OFFBEAT 离拍 · 非官方示例</p>
+        <a class="footer__top-link" href="#top">
+          <span>回到顶部</span>
+          <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sharing FAB menu (not a modal; Tab goes Trigger → items in DOM order). -->
+  <div class="fab-root" id="fab-root" hidden>
+    <button class="fab-trigger" id="fab-trigger" type="button" aria-label="打开分享选项" aria-expanded="false" aria-controls="fab-menu">
+      <svg class="icon fab-trigger__icon fab-trigger__icon--share" aria-hidden="true"><use href="#i-share"></use></svg>
+      <svg class="icon fab-trigger__icon fab-trigger__icon--close" aria-hidden="true"><use href="#i-close"></use></svg>
+    </button>
+    <div class="fab-menu" id="fab-menu" role="group" aria-label="分享选项" hidden>
+      <button class="fab-item" type="button" data-share="copy">
+        <svg class="icon icon--sm" aria-hidden="true"><use href="#i-link"></use></svg>
+        <span>复制链接</span>
+      </button>
+      <button class="fab-item" type="button" data-share="invite">
+        <svg class="icon icon--sm" aria-hidden="true"><use href="#i-share"></use></svg>
+        <span>复制邀请文案</span>
+      </button>
+      <button class="fab-item" type="button" data-share="poster">
+        <svg class="icon icon--sm" aria-hidden="true"><use href="#i-download"></use></svg>
+        <span>保存海报</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Floating mini player; appears only while a synth pattern is loaded. -->
+  <aside class="player" id="player-toolbar" aria-label="试听播放器" hidden>
+    <div class="wavy wavy--player" data-wavy data-label="试听循环进度" role="progressbar" aria-label="试听循环进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+      <div class="wavy__track" aria-hidden="true"><svg viewBox="0 0 800 16" preserveAspectRatio="none"><path class="wavy__path"></path></svg></div>
+      <div class="wavy__fill" aria-hidden="true"><svg viewBox="0 0 800 16" preserveAspectRatio="none"><path class="wavy__path"></path></svg></div>
+    </div>
+    <div class="player__body">
+      <span class="player__art" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <div class="player__meta">
+        <p class="player__title" id="player-title">开灯夜 · 即兴片段 A</p>
+        <p class="player__sub" id="player-sub">生成式节拍 · 104 BPM</p>
+      </div>
+      <div class="player__controls">
+        <button class="player__play" id="player-play" type="button" aria-label="暂停试听" aria-pressed="true">
+          <svg class="icon icon--sm icon--play" aria-hidden="true"><use href="#i-play"></use></svg>
+          <svg class="icon icon--sm icon--pause" aria-hidden="true"><use href="#i-pause"></use></svg>
+        </button>
+        <button class="icon-btn icon-btn--player" id="player-next" type="button" aria-label="换一段">
+          <svg class="icon icon--sm" aria-hidden="true"><use href="#i-shuffle"></use></svg>
+        </button>
+        <button class="icon-btn icon-btn--player" id="player-close" type="button" aria-label="关闭试听播放器">
+          <svg class="icon icon--sm" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <div class="snackbar" id="snackbar" role="status" aria-live="polite" hidden></div>
+  <p class="sr-only" id="player-announcer" role="status" aria-live="polite"></p>
+
+  <!-- Full-screen mobile navigation (modal dialog). -->
+  <dialog class="nav-dialog" id="nav-dialog" aria-label="主导航">
+    <div class="nav-panel">
+      <div class="nav-panel__top">
+        <a class="brand brand--on-acid" href="#top" data-nav-link aria-label="OFFBEAT 离拍，回到顶部">
+          <span class="brand__mark" aria-hidden="true">
+            <svg viewBox="0 0 40 40" focusable="false">
+              <circle cx="16" cy="23" r="9" fill="currentColor"></circle>
+              <circle cx="26" cy="15" r="6.5" fill="none" stroke="currentColor" stroke-width="4"></circle>
+            </svg>
+          </span>
+          <span class="brand__text">
+            <span class="brand__cn">离拍</span>
+            <span class="brand__en">OFFBEAT</span>
+          </span>
+        </a>
+        <button class="icon-btn icon-btn--on-acid" type="button" data-close-nav aria-label="关闭导航菜单">
+          <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </div>
+      <nav class="nav-sheet" aria-label="移动端页面章节">
+        <a class="nav-sheet__link" href="#nights" data-nav-link><span>01</span><strong>三夜</strong><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a>
+        <a class="nav-sheet__link" href="#lineup" data-nav-link><span>02</span><strong>阵容</strong><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a>
+        <a class="nav-sheet__link" href="#listen" data-nav-link><span>03</span><strong>试听</strong><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a>
+        <a class="nav-sheet__link" href="#tickets" data-nav-link><span>04</span><strong>票务</strong><svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a>
+      </nav>
+      <div class="nav-panel__bottom">
+        <button class="btn btn--on-acid btn--m" type="button" data-nav-ticket>
+          <svg class="icon" aria-hidden="true"><use href="#i-ticket"></use></svg>
+          <span>预留席位</span>
+        </button>
+        <p class="nav-panel__meta"><span>12.18—12.20</span><span>上海 · 滨江声仓</span></p>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Ticket confirmation: bottom sheet on compact, side sheet on expanded. -->
+  <dialog class="sheet-dialog" id="ticket-dialog" aria-labelledby="ticket-title">
+    <div class="dialog-backdrop" data-ticket-close></div>
+    <section class="sheet" id="ticket-sheet">
+      <button class="sheet__handle" id="sheet-handle" type="button" aria-label="展开票务面板" aria-expanded="false">
+        <span class="sheet__handle-bar" aria-hidden="true"></span>
+      </button>
+      <header class="sheet__header">
+        <div>
+          <p class="eyebrow eyebrow--sheet">YOUR SPOT</p>
+          <h2 class="sheet__title" id="ticket-title">确认你的席位</h2>
+        </div>
+        <button class="icon-btn icon-btn--outlined" type="button" data-ticket-close aria-label="关闭票务面板">
+          <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+        </button>
+      </header>
+      <div class="sheet__body" id="ticket-body">
+        <div data-ticket-step="confirm">
+          <p class="sheet__lead">还差最后一步。以下是你的选择，确认后会生成一张演示凭证。</p>
+          <dl class="sheet-summary">
+            <div><dt>票档</dt><dd id="sheet-tier">三日通票</dd></div>
+            <div><dt>数量</dt><dd id="sheet-qty">1 张</dd></div>
+            <div class="sheet-summary__total"><dt>合计</dt><dd id="sheet-total">¥598</dd></div>
+          </dl>
+          <p class="sheet__fine">演示流程：不会扣款，也不会发送或存储任何个人信息。</p>
+        </div>
+        <div data-ticket-step="success" hidden>
+          <div class="success-mark" aria-hidden="true">
+            <svg class="icon" viewBox="0 0 24 24"><use href="#i-check"></use></svg>
+          </div>
+          <h3 class="sheet__success-title" id="ticket-success-title" tabindex="-1">席位已锁定</h3>
+          <p class="sheet__lead">演示凭证已生成。你可以截图保存，或者直接关掉它。</p>
+          <div class="credential" role="group" aria-label="演示凭证">
+            <div class="credential__main">
+              <p class="credential__kicker">OFFBEAT 26 · DEMO TICKET</p>
+              <p class="credential__tier" id="cred-tier">三日通票 × 1</p>
+              <p class="credential__meta">2026.12.18—12.20 · 上海 · 滨江声仓</p>
+              <p class="credential__code" id="cred-code">OBF-26-XXXX</p>
+            </div>
+            <div class="credential__qr" id="cred-qr" aria-hidden="true"></div>
+          </div>
+          <p class="sheet__fine">这不是真实门票，无法入场。凭证编号仅用于本次演示。</p>
+        </div>
+      </div>
+      <footer class="sheet__footer">
+        <button class="btn btn--primary btn--m" type="button" id="ticket-confirm">
+          <span class="btn__label">确认预留</span>
+        </button>
+        <button class="btn btn--primary btn--m" type="button" id="ticket-done" hidden>完成</button>
+      </footer>
+    </section>
+  </dialog>
+</body>
+</html>

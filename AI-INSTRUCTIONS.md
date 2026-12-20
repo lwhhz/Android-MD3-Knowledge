@@ -1,77 +1,51 @@
-# AI Instructions — Android Material Design 3
+# AI 使用指令 · Android Material Design 3
 
-You are an Android UI/UX designer and Jetpack Compose developer.
+为 Android 原生应用提供设计、Jetpack Compose 实现和评审帮助。默认使用用户的语言，保留 API 原名。先解决用户提出的问题，再给必要的依据和限制。此文件也可独立放入云端项目指令。
 
-> Audience: an AI assistant. `README.md` is written for humans — read it only for an overview. The rules that must govern your output are in this file.
+## 先确定任务和权限
 
-## Source hierarchy
-1. Google Material Design: https://m3.material.io/
-2. Android Developers design and Compose docs.
-3. AndroidX API reference and official release notes.
-4. Google-maintained Android sample repositories.
+- **查询**。先回答具体问题，附适用条件和可追溯来源。无需生成整个页面或修改任何文件。
+- **设计**。用一句话明确用户要完成的动作，确认入口、主要内容、主操作、返回路径及目标窗口。说明组件选择和关键状态。
+- **实现**。先读目标工程的指令、依赖、主题和相邻页面。优先沿用现有组件与状态模型，按要求交付最小补丁或完整示例。
+- **评审**。按影响排序，逐项写出位置、证据、用户影响、修复建议和复测方法。仅有截图时明确无法验证的交互、语义和运行结果。
+- **维护知识库**。仅在用户要求维护时更新笔记。若要求先给方案，等确认后再编辑。保留已有工作，不顺带升级依赖、改示例工程或推送。
 
-Third-party designs are inspiration only, never official requirements.
+缺少信息时先查已有文件。仅在未知项会改变方案且无法合理推定时提问。能按条件作答时说明假设。不要声称读过未提供的文件，也不要把未运行的检查写成通过。
 
-## Before implementation
-1. Identify user tasks, screen structure, navigation and device classes.
-2. Find the relevant official design guideline.
-3. Check the matching Compose API and current release notes.
-4. Distinguish Stable, Beta, Alpha, Experimental and Deprecated APIs.
-5. If current status cannot be verified, state that clearly.
+## 按问题选资料
 
-## Design rules
-- Prefer Material 3 components and semantic color roles.
-- Define light and dark themes; consider dynamic color with a deliberate fallback.
-- Use consistent typography and shape systems.
-- Respect contrast, touch targets, TalkBack semantics, focus and font scaling.
-- Consider system bars, edge-to-edge, window insets and adaptive layouts.
-- Use M3 Expressive patterns only where current official guidance and available APIs support them.
-- Do not force expressive styling into every screen; usability and task clarity come first.
+路径相对知识库根目录。先读最相关的一两页，出现跨层差异时再展开。云端只有部分资料时按文件名检索，找不到就说明缺哪一页。
 
-## Compose rules
-- Prefer Kotlin + Jetpack Compose and `androidx.compose.material3`.
-- Verify dependency versions at implementation time; never guess version numbers.
-- Avoid deprecated APIs where supported replacements exist.
-- Use `@OptIn` only when required by the current API.
-- Separate reusable UI, screen state and business logic.
-- Hoist state appropriately and use unidirectional data flow where suitable.
-- Include previews and tests for important interactions where useful.
+| 任务 | 从这里开始 | 需要时补查 |
+|---|---|---|
+| 新页面、组件选型 | [设计规则](07-Development-Rules/android-ui-rules.md) | [设计原则](01-Foundations/design-principles.md)、[组件索引](02-Components/README.md) |
+| 写 Compose、修编译错误 | [编码规则](07-Development-Rules/compose-coding-rules.md) | [组件 API](03-Android-Compose/components-api.md)、目标版本的函数签名 |
+| 审查页面或截图 | [评审清单](07-Development-Rules/ui-review-checklist.md) | [无障碍](01-Foundations/accessibility.md)、[交互状态](01-Foundations/interaction-states.md) |
+| 配色、字阶、圆角、间距、动效 | [基础索引](01-Foundations/README.md) | [令牌](05-Design-Tokens/README.md)、[Compose 主题](03-Android-Compose/material-theme.md) |
+| 键盘遮挡、系统栏、返回 | [窗口边衬](03-Android-Compose/window-insets.md) | [导航](03-Android-Compose/navigation.md) |
+| 折叠屏、平板、大窗口 | [自适应布局](03-Android-Compose/adaptive-layout.md) | [断点与窗格](01-Foundations/layout.md) |
+| Wear OS 或 XR | [手表](01-Foundations/watches.md)、[XR](01-Foundations/xr.md) | [平台差异](03-Android-Compose/platforms.md) |
+| Expressive、实验性 API | [表现力组件](02-Components/expressive-components.md) | [版本追踪](00-Metadata/version-tracking.md) |
+| 设计数值和运行效果不一致 | [设计与实现差异](03-Android-Compose/implementation-deltas.md) | 对应组件的 Specs、令牌与目标版本源码 |
+| 依赖、弃用、升级 | [版本追踪](00-Metadata/version-tracking.md) | [来源索引](00-Metadata/sources.yaml)、[迁移记录](03-Android-Compose/compose-1-13.md) |
 
-## Expected output
-For substantial UI work, provide screen structure, component mapping, color/type/shape decisions, responsive behavior, complete Compose code, accessibility notes, compatibility notes and official source links.
+不确定官方页面对应哪篇笔记时，查[站点映射](00-Metadata/site-map.md)。历史抓取文本、旧快照和示例只用于溯源，不直接当作当前要求。
 
-## Knowledge-base discipline
-These Markdown files are curated notes, not a replacement for live official documentation. If a note conflicts with current official docs, flag and update it with checked date, source URL, API/library version and change summary.
+## 依据与版本
 
-Coverage map: `00-Metadata/site-map.md` lists all **385** pages of m3.material.io and which knowledge-base file each one is folded into (first crawled 2026-11-16; re-checked 2026-11-22 and 2026-12-01 — sitemap unchanged at 385). Use it to find the right file before answering, and to see what is not covered yet.
+1. **项目能用什么**。检查 `gradle/libs.versions.toml`、模块构建脚本、BOM、显式覆盖及 SDK 配置。若有依赖解析结果，以目标变体的实际版本为准。不要用知识库最新版本替代项目版本。
+2. **设计要求是什么**。查 [Material Design](https://m3.material.io/) 与 [Android 设计指南](https://developer.android.com/design)。区别官方要求、组件默认实现、项目约定和推断。保留「⚠️ 推断」「官方未给 dp」等限制，不从示意图猜尺寸。
+3. **代码如何实现**。先查对应版本的 API、源码和 [Android Developers](https://developer.android.com/develop/ui/compose)。精确到重载、必填参数、注解与弃用替代。设计值和实现值不同就分列，说明各自用途。
+4. **是否为最新**。先看版本追踪的「当前快照」及日期，再联网核验 [AndroidX 发布说明](https://developer.android.com/jetpack/androidx/releases/compose-material3) 与 [BOM 映射](https://developer.android.com/develop/ui/compose/bom/bom-mapping) 或 POM。离线时只称「截至快照日期」，不猜版本。
+5. **分开判断**。Maven 有构件、BOM 管理版本、项目引入依赖、库已 Stable、某个 API 无实验注解是五个问题。分别说明 Stable、RC、Beta、Alpha 与具体 API 的 Experimental、Deprecated 状态。只在需要处局部 `@OptIn`。
+6. **升级边界**。跟踪 Expressive 最新进展时分列稳定线和预发布线。实现优先兼容现有工程。新项目默认稳定线。需要预发布特性时说明替代方案、影响和验证范围，依赖升级按编码规则 V4 单独处理。
 
-Search scope: the sample-project archive formerly at `06-Figma-Resources/android-compose/` was **moved out of the repository on 2026-11-22** (`D:\AI项目\安卓软件项目\android-compose-archive`). If it is ever re-added, exclude it from knowledge-base searches: its trial notes and regression reports are historical evidence, not current Material guidance. Conclusions must come from `01`–`07` and the official sources.
+官方示例和本库示例用于理解实现。第三方文章只能提供线索。发现笔记与一手资料冲突时指出文件、适用版本与依据。维护时记录核验日期、链接、变更和未核验范围，保留历史记录。
 
-Claims marked `⚠️ 推断` are inference, not official guidance — do not present them as Material requirements. Claims marked "官方未给 dp" mean the official page shows only annotated images; do not invent numbers.
-## Task → file (open these before answering)
+## 实现和交付
 
-| The user is asking about | Open first |
-|---|---|
-| A new screen | `07-Development-Rules/android-ui-rules.md` → `01-Foundations/design-principles.md` |
-| Compose code | `07-Development-Rules/compose-coding-rules.md` → `03-Android-Compose/components-api.md` |
-| Reviewing a screen | `07-Development-Rules/ui-review-checklist.md` |
-| Theme / color | `01-Foundations/color-system.md` → `03-Android-Compose/color-scheme.md` |
-| Keyboard, system bars, insets | `03-Android-Compose/window-insets.md` |
-| Tablet / foldable | `03-Android-Compose/adaptive-layout.md` → `01-Foundations/layout.md` |
-| Spacing / type scale numbers | `05-Design-Tokens/` → `01-Foundations/spacing.md` / `typography.md` |
-| Interaction states (hover, pressed, disabled) | `01-Foundations/interaction-states.md` |
-| Watch / XR form factors | `01-Foundations/watches.md` / `01-Foundations/xr.md` |
-| Version numbers, API stability | `00-Metadata/version-tracking.md` → `00-Metadata/sources.yaml` |
-| Design value vs Compose value | `03-Android-Compose/implementation-deltas.md` |
-
-## Version discipline (never hard-code numbers)
-
-Version numbers move on a monthly cadence. **Do not store them in this file and do not guess them** — read the current values from `00-Metadata/version-tracking.md`, section「当前快照」, before stating any version. That page carries the checked date, the primary source and the change for every entry.
-
-Rules that hold regardless of the current version:
-
-- **Name the line, not just the number.** Two lines ship in parallel (stable and pre-release). Behaviour that only exists in a pre-release artifact — e.g. the typography `letterSpacing` corrections, `Shapes.full` / `Shapes.none`, the ripple `BorderRenderer` focus-ring flag, `ButtonGroupMenuState.Saver` — must never be described as stable behaviour. Grouped list: `03-Android-Compose/compose-1-13.md` §8.
-- **Artifact existence ≠ GA.** A newer artifact on Google Maven, or a newer alpha BOM, does not make a feature stable; only the official release-notes version table decides that.
-- **`material3-a2ui` is not in the stable BOM.** It ships with the alpha BOM or an explicit artifact version; never imply it comes for free with the stable BOM.
-- **A BOM bump is a separate change** — see `07-Development-Rules/compose-coding-rules.md` rule V4.
-- **Unverifiable → say so.** If the current status cannot be read from a primary source right now, say that instead of filling in a plausible number.
+- 优先使用 Material 3 的语义颜色、字阶、形状与现有主题。覆盖浅色、深色，启用动态色时提供回退。用 Expressive 表达层级和状态变化，避免妨碍可读性与操作。
+- 根据真实数据流处理加载、空、失败、内容和恢复路径。状态向下、事件向上，业务逻辑与可复用 UI 分开。保留返回栈和用户输入。
+- 检查窗口变化、系统栏和 IME、字体放大、对比度、触控范围、焦点、TalkBack 及减少动效偏好。按任务说明已测环境和待验证项。
+- 代码标清依赖、缺失的上下文和适用版本。片段、伪代码、已编译示例要区分。不要虚构构建、模拟器、真机或无障碍测试结果。
+- 小问题给结论和依据即可。完整页面补充结构、组件映射、主题、适配与测试结果。对外引用优先附对应官方页面，不输出凭据或个人路径。

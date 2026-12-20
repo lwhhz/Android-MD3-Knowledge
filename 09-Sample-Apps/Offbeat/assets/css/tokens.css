@@ -1,0 +1,250 @@
+/* ==========================================================================
+   OFFBEAT · design tokens
+   Values are traced to Android-MD3-Knowledge (checked 2026-12-14) unless noted.
+   - color roles / 26-role scheme: 01-Foundations/color-system.md
+   - typography: 05-Design-Tokens/typography.json + 01-Foundations/typography.md
+   - shapes: 05-Design-Tokens/shapes.json
+   - spacing: 01-Foundations/spacing.md (8dp scale, official system tokens)
+   - motion: 05-Design-Tokens/motion.json (official Web spring-equivalent curves)
+   Brand colours and editorial display sizes are product decisions, labelled below.
+   ========================================================================== */
+
+:root {
+  color-scheme: light;
+
+  /* Type families — local/system only, no network fonts (confirmed zero-dependency scope). */
+  --font-display: "Arial Black", "Noto Sans SC Black", "Noto Sans SC", "PingFang SC",
+    "Microsoft YaHei UI", sans-serif;
+  --font-body: "Segoe UI", "Noto Sans SC", "PingFang SC", "Microsoft YaHei UI",
+    "Hiragino Sans GB", sans-serif;
+  --font-mono: "Cascadia Mono", "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+
+  /* M3 baseline type sizes, in rem. Body line-heights use the CJK 1.07 factor. */
+  --type-display-lg: 3.5625rem;
+  --type-display-md: 2.8125rem;
+  --type-display-sm: 2.25rem;
+  --type-headline-lg: 2rem;
+  --type-headline-md: 1.75rem;
+  --type-headline-sm: 1.5rem;
+  --type-title-lg: 1.375rem;
+  --type-title-md: 1rem;
+  --type-title-sm: 0.875rem;
+  --type-body-lg: 1rem;
+  --type-body-md: 0.875rem;
+  --type-body-sm: 0.75rem;
+  --type-label-lg: 0.875rem;
+  --type-label-md: 0.75rem;
+  --type-label-sm: 0.6875rem;
+
+  --lh-display-lg: 4rem;
+  --lh-display-md: 3.25rem;
+  --lh-display-sm: 2.75rem;
+  --lh-headline-lg: 2.5rem;
+  --lh-headline-md: 2.25rem;
+  --lh-headline-sm: 2rem;
+  --lh-title-lg: 1.75rem;
+  --lh-title-md: 1.5rem;
+  --lh-title-sm: 1.25rem;
+  --lh-body-lg: 1.65;
+  --lh-body-md: 1.62;
+  --lh-body-sm: 1.5;
+  --lh-label-lg: 1.43;
+  --lh-label-md: 1.33;
+  --lh-label-sm: 1.45;
+
+  --tracking-display: -0.015em;
+  --tracking-label: 0.09em;
+
+  /* Editorial display extension — product decision for poster-scale web headings.
+     Floor values sit on displayLarge / displaySmall, then scale with the viewport. */
+  --type-hero: clamp(3.5625rem, 7.6vw, 8.5rem);
+  --lh-hero: 0.9;
+  --track-hero: -0.055em;
+  --type-section: clamp(2.25rem, 5.2vw, 5rem);
+  --lh-section: 0.98;
+  --track-section: -0.045em;
+
+  /* Spacing — official M3 system tokens (space100 = 8dp). */
+  --space-25: 2px;
+  --space-50: 4px;
+  --space-75: 6px;
+  --space-100: 8px;
+  --space-125: 10px;
+  --space-150: 12px;
+  --space-175: 14px;
+  --space-200: 16px;
+  --space-250: 20px;
+  --space-300: 24px;
+  --space-400: 32px;
+  --space-450: 36px;
+  --space-500: 40px;
+  --space-600: 48px;
+  --space-700: 56px;
+  --space-800: 64px;
+  --space-900: 72px;
+  /* Layout-scale spacing (beyond the 18 official system tokens). */
+  --space-section: clamp(72px, 9vw, 128px);
+  --space-gutter: clamp(20px, 6vw, 88px);
+
+  /* Layout */
+  --page-max: 1440px;
+  --content-max: 1320px;
+  --header-height: 64px;
+  --scroll-offset: 88px;
+
+  /* Shape scale — all ten official stops + full. */
+  --shape-none: 0;
+  --shape-xs: 4px;
+  --shape-sm: 8px;
+  --shape-md: 12px;
+  --shape-lg: 16px;
+  --shape-lg-plus: 20px;
+  --shape-xl: 28px;
+  --shape-xl-plus: 32px;
+  --shape-2xl: 48px;
+  --shape-full: 999px;
+
+  /* Motion — official Web spring-equivalent curves (motion.json → web_curves).
+     Spatial curves overshoot; effects curves stop at 1.0 and never overshoot. */
+  --motion-expressive-fast-spatial: 350ms cubic-bezier(0.42, 1.67, 0.21, 0.9);
+  --motion-expressive-default-spatial: 500ms cubic-bezier(0.38, 1.21, 0.22, 1);
+  --motion-expressive-slow-spatial: 650ms cubic-bezier(0.39, 1.29, 0.35, 0.98);
+  --motion-expressive-fast-effects: 150ms cubic-bezier(0.31, 0.94, 0.34, 1);
+  --motion-expressive-default-effects: 200ms cubic-bezier(0.34, 0.8, 0.34, 1);
+  --motion-expressive-slow-effects: 300ms cubic-bezier(0.34, 0.88, 0.34, 1);
+  --motion-standard-fast-spatial: 350ms cubic-bezier(0.27, 1.06, 0.18, 1);
+  --motion-standard-default-spatial: 500ms cubic-bezier(0.27, 1.06, 0.18, 1);
+  --motion-standard-slow-spatial: 750ms cubic-bezier(0.27, 1.06, 0.18, 1);
+  --motion-standard-fast-effects: 150ms cubic-bezier(0.31, 0.94, 0.34, 1);
+  --motion-standard-default-effects: 200ms cubic-bezier(0.34, 0.8, 0.34, 1);
+  --motion-standard-slow-effects: 300ms cubic-bezier(0.34, 0.88, 0.34, 1);
+
+  /* Focus ring */
+  --focus-width: 3px;
+  --focus-offset: 3px;
+
+  /* Fixed brand palette — used by the stage-like brand surfaces in both themes. */
+  --brand-ink: #111210;
+  --brand-ink-soft: #252623;
+  --brand-ink-sub: #c8c5b8;
+  --brand-bone: #f7f3e7;
+  --brand-acid: #d7ff3f;
+  --brand-acid-soft-ink: #30350d;
+  --brand-blue: #2533e8;
+  --brand-blue-deep: #1a25c9;
+  --brand-blue-sub: #dde2ff;
+  --brand-blue-light: #9aa8ff;
+  --brand-orange: #ff5b2e;
+  --brand-orange-light: #ff8a63;
+  --brand-orange-soft-ink: #321307;
+  /* Decorative hairlines (never used for text contrast). */
+  --brand-line-on-ink: rgba(247, 243, 231, 0.2);
+  --brand-line-on-blue: rgba(247, 243, 231, 0.26);
+  --brand-line-on-acid: rgba(17, 18, 16, 0.24);
+
+  /* Elevation — restrained; surfaces express hierarchy instead of large shadows. */
+  --elevation-1: 0 1px 2px rgba(0, 0, 0, 0.18), 0 2px 6px rgba(0, 0, 0, 0.08);
+  --elevation-2: 0 8px 24px rgba(0, 0, 0, 0.2);
+
+  --z-header: 50;
+  --z-fab: 45;
+  --z-player: 60;
+  --z-snackbar: 70;
+  --z-dialog: 100;
+}
+
+/* Light scheme */
+:root[data-theme="light"] {
+  color-scheme: light;
+
+  --md-sys-color-primary: #111210;
+  --md-sys-color-on-primary: #f7f3e7;
+  --md-sys-color-primary-container: #d7ff3f;
+  --md-sys-color-on-primary-container: #0c0d0b;
+
+  --md-sys-color-secondary: #2533e8;
+  --md-sys-color-on-secondary: #ffffff;
+  --md-sys-color-secondary-container: #d8ddff;
+  --md-sys-color-on-secondary-container: #0c1666;
+
+  --md-sys-color-tertiary: #ff5b2e;
+  --md-sys-color-on-tertiary: #111210;
+  --md-sys-color-tertiary-container: #ffd8c9;
+  --md-sys-color-on-tertiary-container: #5b1904;
+
+  --md-sys-color-error: #ba1a1a;
+  --md-sys-color-on-error: #ffffff;
+  --md-sys-color-error-container: #ffdad6;
+  --md-sys-color-on-error-container: #410002;
+
+  --md-sys-color-surface: #f2eee3;
+  --md-sys-color-on-surface: #111210;
+  --md-sys-color-surface-variant: #e4dfd2;
+  --md-sys-color-on-surface-variant: #4f5048;
+  --md-sys-color-surface-container-lowest: #fbf8ef;
+  --md-sys-color-surface-container-low: #f6f2e7;
+  --md-sys-color-surface-container: #ede8dc;
+  --md-sys-color-surface-container-high: #e5e0d4;
+  --md-sys-color-surface-container-highest: #dcd7cb;
+
+  --md-sys-color-outline: #74756c;
+  --md-sys-color-outline-variant: #cfc9bc;
+
+  --md-sys-color-inverse-surface: #111210;
+  --md-sys-color-inverse-on-surface: #f5f1e6;
+  --md-sys-color-inverse-primary: #d7ff3f;
+
+  --md-sys-color-scrim: #000000;
+  --md-sys-color-shadow: #000000;
+
+  --focus-ring: var(--brand-blue);
+  --focus-halo: var(--md-sys-color-surface);
+}
+
+/* Dark scheme — not an inversion; roles are retuned independently. */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --md-sys-color-primary: #f3efe3;
+  --md-sys-color-on-primary: #111210;
+  --md-sys-color-primary-container: #d7ff3f;
+  --md-sys-color-on-primary-container: #0c0d0b;
+
+  --md-sys-color-secondary: #9aa8ff;
+  --md-sys-color-on-secondary: #0b1240;
+  --md-sys-color-secondary-container: #1f2b78;
+  --md-sys-color-on-secondary-container: #dde2ff;
+
+  --md-sys-color-tertiary: #ff8a63;
+  --md-sys-color-on-tertiary: #2b0b00;
+  --md-sys-color-tertiary-container: #5c1b07;
+  --md-sys-color-on-tertiary-container: #ffd9cb;
+
+  --md-sys-color-error: #ffb4ab;
+  --md-sys-color-on-error: #690005;
+  --md-sys-color-error-container: #93000a;
+  --md-sys-color-on-error-container: #ffdad6;
+
+  --md-sys-color-surface: #0a0b0c;
+  --md-sys-color-on-surface: #f3efe3;
+  --md-sys-color-surface-variant: #22231f;
+  --md-sys-color-on-surface-variant: #c8c5b8;
+  --md-sys-color-surface-container-lowest: #050606;
+  --md-sys-color-surface-container-low: #141514;
+  --md-sys-color-surface-container: #191a19;
+  --md-sys-color-surface-container-high: #222321;
+  --md-sys-color-surface-container-highest: #2b2c29;
+
+  --md-sys-color-outline: #8f9087;
+  --md-sys-color-outline-variant: #3a3b36;
+
+  --md-sys-color-inverse-surface: #f3efe3;
+  --md-sys-color-inverse-on-surface: #141514;
+  --md-sys-color-inverse-primary: #111210;
+
+  --md-sys-color-scrim: #000000;
+  --md-sys-color-shadow: #000000;
+
+  --focus-ring: var(--brand-acid);
+  --focus-halo: var(--md-sys-color-surface);
+}

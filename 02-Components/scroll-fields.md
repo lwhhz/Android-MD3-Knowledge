@@ -70,21 +70,24 @@
 
 ## Compose 实现
 
-依赖：Compose Material3 **1.5.0**（稳定版）起提供；走 Compose BOM 时用 **2026.12.00** 或更高（2026-12-07 更新；旧值 2026.11.01）。
+### 稳定版写法
+
+2026-12-20 核对 [Material3 1.5.0 源码](https://dl.google.com/dl/android/maven2/androidx/compose/material3/material3-android/1.5.0/material3-android-1.5.0-sources.jar)的 `ScrollField.kt`。`rememberScrollFieldState` 接收 `itemCount` 和可选的初始 `index`。`ScrollField` 需要状态和 `contentDescription`，这两个入口在该版本的声明上均无实验注解。依赖映射见[当前快照](../00-Metadata/version-tracking.md#current)。
 
 ```kotlin
-// 结构示意：真实签名以 1.5.0 API reference 为准（本页未逐参数核对）
-val state = remember { ScrollFieldState(initialValue = 0, valueRange = 0..59) }
-
+// 在 @Composable 内展示 0 到 59 的离散数值，仅演示滚动部分。
+val state = rememberScrollFieldState(itemCount = 60, index = 0)
 ScrollField(
     state = state,
-    // 官方要求：必须另有文本输入入口，不能只留滑动
+    contentDescription = "分钟",
 )
 ```
 
-- 时间场景优先用 **Scrollable TimePicker**（`VibrantTimePickerDialog` 支持 dial / uncontained scroll / input 三种模式）；1.5.0 release notes 明确 `Scrollable TimePicker variant and ScrollField` 属于同一批新组件。
-- 与表单/校验结合时，把错误状态放在字段**下方**，与 Guidelines 一致。
-- **未核验**：`ScrollField` 是否为 experimental、各参数默认值。1.5.0 release notes 把它列在「New Material Design 3 Components」而非「Remaining experimental APIs」，据此推断为稳定；用前请在 API reference 确认注解。
+实际表单将标签放入本地化资源，增加可切换的文本输入入口，两个入口共享选择结果。通过 `state.selectedOption` 读取或更新选中索引，文本输入先校验范围。时间场景优先评估现成时间选择器。若把索引映射为单位或其他标签，同时调整 `fieldAccessibilityDescription`，让读屏和可见值一致。错误提示放在字段下方。
+
+### 预发布差异
+
+[1.6.0-alpha03](https://developer.android.com/jetpack/androidx/releases/compose-material3#1.6.0-alpha03) 可通过 `flingBehavior` 与 `selectionAnimationSpec` 定制吸附和选中动画。`ScrollFieldDefaults.Item` 新增可选 `modifier`，旧调用把 `enabled` 等位置实参改为命名实参。核对[对应版本源码](https://dl.google.com/dl/android/maven2/androidx/compose/material3/material3-android/1.6.0-alpha03/material3-android-1.6.0-alpha03-sources.jar)和 [API 参考](https://developer.android.com/reference/kotlin/androidx/compose/material3/ScrollField.composable)，不要把这些参数传给 1.5.0。
 
 ## 常见错误
 

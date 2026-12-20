@@ -1,5 +1,5 @@
 {
-  "_note": "M3 十档形状（官网 2026-11-15 原文：ten styles）。Compose 的 Shapes 只有五档，缺 none / 20 / 32 / 48 / full，需就地写 RoundedCornerShape。full 不是固定数值，按容器短边的一半计算。",
+  "_note": "M3 十档形状。full 的圆角半径按容器短边的一半计算。主题可覆盖范围见 compose_mapping。",
   "source": "https://m3.material.io/styles/shape/corner-radius-scale",
   "checked_on": "2026-11-15",
   "compose_verified_on": "2026-11-22（material3 1.5.0 ShapeTokens.kt：十档 dp 逐值一致）",
@@ -26,9 +26,16 @@
     "largeEnd"
   ],
   "compose_mapping": {
-    "note": "Shapes 只有五个槽位，其余档位就地使用 RoundedCornerShape",
-    "available": ["extraSmall", "small", "medium", "large", "extraLarge"],
-    "missing": ["none", "largeIncreased", "extraLargeIncreased", "extraExtraLarge", "full"],
+    "note": "available 和 missing 基于 material3 1.5.0 稳定版 Shapes 主构造器。missing 仅表示无主题属性。",
+    "checked_on": "2026-12-20",
+    "source": "https://developer.android.com/reference/kotlin/androidx/compose/material3/Shapes",
+    "version": "1.5.0",
+    "available": ["extraSmall", "small", "medium", "large", "largeIncreased", "extraLarge", "extraLargeIncreased", "extraExtraLarge"],
+    "missing": ["none", "full"],
+    "prerelease": {
+      "checked_versions": ["1.6.0-alpha02", "1.6.0-alpha03"],
+      "additional_properties": ["none", "full"]
+    },
     "rectangle": "RectangleShape",
     "pill": "CircleShape 或 RoundedCornerShape(percent = 50)",
     "morph_library": "MaterialShapes 是用于 shape morph 的命名形状库，与主题 Shapes 不是一回事"

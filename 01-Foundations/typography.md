@@ -211,7 +211,7 @@ Compose 侧语言高度的落地不是新增 `LocalLanguageHeight` 之类的独�
 - 默认 Roboto；M3 使用 Roboto Flex 的可变轴（weight、width）做定制。
 - **品牌字体（brand）与正文/强调样式可以分开设置**，官方支持 baseline 与 emphasized 使用不同字体。
 - 中文由系统回退到设备中文字体，各厂商不同，需实机确认。
-- 换字体时 `FontFamily`、`lineHeight`、`letterSpacing` 必须一起改；只换 family 会导致垂直居中偏移、多行过挤。
+- 换字体后复核 `lineHeight` 与 `letterSpacing`，按实际字面高度和多行效果调整。
 
 ## Compose 实现
 
@@ -226,7 +226,7 @@ val AppTypography = Typography(
 )
 ```
 
-- material3 1.5.0 线的 `Typography` 新增 `defaultFontFamily` 参数，可一次性替换全套默认字体。
+- 2026-12-20 核对 Material3 1.5.0 的 `Typography.kt`。全局字体使用 `Typography(fontFamily = AppFontFamily)`，强调样式的默认值还需看具体重载和版本，见[字阶实现](../03-Android-Compose/typography.md)。
 - 覆盖个别档位即可，**不要 15/30 档全部手写**——官方更新 token 时你不会同步。
 
 ## 文本缩放

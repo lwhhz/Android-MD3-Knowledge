@@ -4,12 +4,12 @@
 - API Reference：https://developer.android.com/reference/kotlin/androidx/compose/material3/package-summary
 - 核验日期：2026-11-14
 
-## 查一个组件时的固定顺序
+## 如何确认一个组件可用
 
-1. **API Reference** 找类名与全部参数（`package-summary` 页可看完整清单）。
-2. 看类或函数上是否有 `@ExperimentalMaterial3Api` / `@ExperimentalMaterial3ExpressiveApi`。
-3. 看 `@Composable` 签名里的默认值——默认色角色、默认形状、默认尺寸都在这里。
-4. 再看设计指南（m3.material.io）确认使用规则。**顺序不能反**：先看设计稿容易写出不存在的参数。
+1. 从目标工程的实际依赖版本开始。设计选型先查[组件索引](../02-Components/README.md)，实现问题先查具体函数。
+2. 用 API 参考查入口和重载，再查目标版本源码的参数名、默认值、必填槽位、实验与弃用注解。在线页面可能比项目依赖更新。
+3. 尺寸和颜色可能来自 Defaults、内部令牌或布局测量。若与设计指南有差异，分列记录并说明依据，见[差异清单](implementation-deltas.md)。
+4. 实际构建前仅标「已核对签名」。预发布变化见[迁移记录](compose-1-13.md#dec16)。
 
 ## 命名对照
 
@@ -17,6 +17,8 @@
 
 | 设计稿 | Compose |
 |---|---|
+| Scroll field | [ScrollField 与 rememberScrollFieldState](../02-Components/scroll-fields.md) |
+| Carousel | [HorizontalMultiBrowseCarousel / HorizontalUncontainedCarousel](../02-Components/carousel.md) |
 | Filled Button | `Button` |
 | Tonal Button | `FilledTonalButton` |
 | Outlined Button | `OutlinedButton` |
@@ -73,11 +75,11 @@ TopAppBar(
 | 注解 | 含义 | 处理 |
 |---|---|---|
 | `@ExperimentalMaterial3Api` | 组件在 material3 内为实验，签名可能变 | `@OptIn` + 注释原因 + 收敛在内部 |
-| `@ExperimentalMaterial3ExpressiveApi` | Expressive 组件，转正进行中 | 同上，且不要写进核心流程 |
+| `@ExperimentalMaterial3ExpressiveApi` | 声明带有 Expressive 实验注解 | 同上，评估稳定替代方案 |
 | `@ExperimentalFoundationApi` 等 | 底层 API 实验 | 同上 |
 
 ```kotlin
-// 需要 ModalBottomSheet（material3 中为 experimental），版本核验于 2026-11-14
+// 筛选面板需要 ModalBottomSheet，Material3 1.5.0 仍标实验注解。
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun FilterSheet(onDismiss: () -> Unit) { /* ... */ }
@@ -93,7 +95,7 @@ fun FilterSheet(onDismiss: () -> Unit) { /* ... */ }
 |---|---|---|
 | `Scaffold` | — | 消费 `paddingValues` |
 | `Snackbar` | `SnackbarHostState` | `showSnackbar()` 是挂起函数 |
-| `ModalBottomSheet` | `SheetState` | `rememberModalBottomSheetState()` |
+| `ModalBottomSheet` | `SheetState` | [rememberBottomSheetState(initialValue = SheetValue.Hidden)](../02-Components/bottom-sheet.md)，适用 1.5.0 |
 | `NavigationDrawer` | `DrawerState` | `rememberDrawerState()` |
 | `ExposedDropdownMenuBox` | `expanded` 布尔 | 需自行管理 |
 | `SwipeToDismissBox` | `SwipeToDismissBoxState` | 需处理方向与撤销 |
@@ -104,7 +106,7 @@ State 对象基本都是 `remember` 出来的，**不要把它们放进 ViewMode
 
 1. 从设计稿的旧版本文档里抄参数名，编译不过（如 `menuAnchor()` 的类型参数在 1.5.0-rc01 是 **`ExposedDropdownMenuAnchorType`**，不是旧文档写的 `MenuAnchorType`；2026-11-16 官方 sources jar + 编译实证，升级需重查）。
 2. 手写颜色而不用 `*Defaults`，官方调色后不同步。
-3. 在非 `RowScope` 里用 `Modifier.weight()`。
+3. 在适用的 `RowScope` 或 `ColumnScope` 之外调用 `Modifier.weight()`。
 4. 把 `SheetState` 放进 ViewModel，配置变更后行为异常。
 5. `Scaffold` 的 `paddingValues` 不消费，内容被系统栏盖住。
 6. 用 `Divider`（已 deprecated），应为 `HorizontalDivider`。

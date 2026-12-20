@@ -1,83 +1,55 @@
 # Android MD3 Knowledge Base
 
-面向 Android 原生应用的 Material Design 3 笔记库：规范怎么定、Compose 怎么实现、现在到哪一版。
-内容是个人整理的，**不是 Google 官方发布的资料包**；每条结论都标了来源与核验日期，方便你自己复核。
+面向 Android 原生应用的中文 Material Design 3 知识库。按任务查设计规范、Jetpack Compose 实现和版本依据，也可以让 AI 用同一套资料写页面、查 API、做评审。
 
-## 能解决什么问题
+[接入 AI](接入教程.md) · [AI 指令](AI-INSTRUCTIONS.md) · [注意事项](注意事项.md) · [版本快照](00-Metadata/version-tracking.md#current) · [更新记录](CHANGELOG.md)
 
-写 Android 界面，难点通常不是语法，而是"凭感觉"：
+## 从一个问题开始
 
-- 这个组件究竟多高？圆角有几档？
-- 这段文字该用哪个颜色角色？
-- 这个 API 现在还标着实验性吗？版本号该写多少？
-
-本库对每个问题给可追溯的答案：官方链接 + 核验日期 + 适用版本。查不到的地方会明确写「⚠️ 推断」或「待人工确认」，不会编一个数字。
-
-## 目录一览
-
-| 目录 | 篇数 | 内容 |
+| 你想做什么 | 第一步 | 接着看 |
 |---|---|---|
-| `00-Metadata/` | — | 来源索引、版本快照、术语表、官方站点 385 页的覆盖映射与文本基线 |
-| `01-Foundations/` | 16 | 色彩、字体、形状、层级、动效、间距、图标、布局、交互状态、内容设计、无障碍、令牌、设计原则、手表、XR、桌面 |
-| `02-Components/` | 35 | 官方 37 个组件逐个说明，含 Expressive 新增件（Split Button、FAB Menu、Loading Indicator、Button Group、Scroll Fields） |
-| `03-Android-Compose/` | 11 | 实现指南：主题、字阶、组件 API、窗口 insets、自适应、动画、Compose 1.13 迁移、A2UI |
-| `04-Official-Samples/` | — | 官方示例仓库的 pinned commit 与结构索引（不镜像源码） |
-| `05-Design-Tokens/` | — | 字阶、形状、动效令牌的数值；颜色只存语义角色 |
-| `06-Figma-Resources/` | — | 官方 specs 测量图 19 张 |
-| `07-Development-Rules/` | 3 | 决策规则、编码规则、评审清单 |
-| `08-Original-Sources/` | — | 官方链接汇总 |
+| 设计一个新页面 | [界面决策规则](07-Development-Rules/android-ui-rules.md) | [设计原则](01-Foundations/design-principles.md) → [组件选型](02-Components/README.md) |
+| 用 Compose 实现 | [编码规则](07-Development-Rules/compose-coding-rules.md) | [组件 API](03-Android-Compose/components-api.md) → [主题](03-Android-Compose/material-theme.md) |
+| 审查截图或代码 | [评审清单](07-Development-Rules/ui-review-checklist.md) | [无障碍](01-Foundations/accessibility.md) · [交互状态](01-Foundations/interaction-states.md) |
+| 定配色、字号、圆角、间距 | [颜色角色](01-Foundations/color-system.md) · [字阶](01-Foundations/typography.md) | [形状](01-Foundations/shape-system.md) · [间距](01-Foundations/spacing.md) · [令牌](05-Design-Tokens/README.md) |
+| 处理键盘、系统栏和返回 | [窗口边衬与 IME](03-Android-Compose/window-insets.md) | [导航实现](03-Android-Compose/navigation.md) |
+| 适配平板或折叠屏 | [布局断点](01-Foundations/layout.md) | [Compose 自适应](03-Android-Compose/adaptive-layout.md) |
+| 选用 Expressive | [表现力组件](02-Components/expressive-components.md) | [动效](01-Foundations/motion.md) · [动画实现](03-Android-Compose/animations.md) |
+| 查文案、手表或 XR | [内容设计](01-Foundations/content-design.md) | [手表](01-Foundations/watches.md) · [XR](01-Foundations/xr.md) |
+| 确认依赖、弃用或实验状态 | [当前快照](00-Metadata/version-tracking.md#current) | [一手来源](00-Metadata/sources.yaml) · [迁移记录](03-Android-Compose/compose-1-13.md) |
 
-## 从哪里开始
+**例子：为什么图标加文字的标签页比设计稿高？** 先看 [Tabs 规格](02-Components/tabs.md)，再查[设计值与 Compose 实现差异](03-Android-Compose/implementation-deltas.md)。该次核验的设计值是 64dp，指定版本的 Compose 实现是 72dp。还原截图前应确认项目依赖和具体变体，避免直接锁死高度。
 
-| 你要做的事 | 先看 |
+## 给 AI 使用
+
+将 [AI-INSTRUCTIONS.md](AI-INSTRUCTIONS.md) 放进项目指令或让本地助手先读取。另行提供相关笔记和目标工程，不要假设助手能访问整个仓库。[接入教程](接入教程.md)列出了最少需要的文件和验证方法。
+
+> 请按知识库评审这张设置页截图。先列出有证据的问题和改法，再列需要代码或真机才能验证的项目。区分官方要求与项目建议，附依据，不改文件。
+
+## 参考实现
+
+- **Android**：[Voyage](09-Sample-Apps/Voyage/README.md) 展示旅行流程与 37 项组件目录，运行后可看「规范」页。[PrismGallery](09-Sample-Apps/PrismGallery/README.md) 展示设备媒体、授权和全屏浏览。
+- **网页**：[ExpressiveJournal](09-Sample-Apps/ExpressiveJournal/README.md) 展示多页阅读体验，[Offbeat](09-Sample-Apps/Offbeat/README.md) 展示演出筛选和票务交互。网页用于观察设计，Android 行为另查 Compose 文档。
+
+[本库示例选型](09-Sample-Apps/README.md)与 [Google 官方示例索引](04-Official-Samples/README.md)分开维护。后者记录上游提交和路径，未镜像源码。
+
+## 资料索引
+
+| 目录 | 内容 |
 |---|---|
-| 做一个新界面 | `07-Development-Rules/android-ui-rules.md` → `01-Foundations/design-principles.md` |
-| 写 Compose 代码 | `07-Development-Rules/compose-coding-rules.md` → `03-Android-Compose/components-api.md` |
-| 评审一个界面 | `07-Development-Rules/ui-review-checklist.md` |
-| 定主题配色 | `01-Foundations/color-system.md` → `03-Android-Compose/color-scheme.md` |
-| 处理键盘 / 系统栏 | `03-Android-Compose/window-insets.md` |
-| 适配平板 / 折叠屏 | `03-Android-Compose/adaptive-layout.md` → `01-Foundations/layout.md` |
-| 定间距 / 字号 | `01-Foundations/spacing.md` → `01-Foundations/typography.md` |
-| 写文案 / 通知文本 | `01-Foundations/content-design.md` |
-| 处理 hover / 按下 / 禁用 | `01-Foundations/interaction-states.md` |
-| 表盘 / XR 形态 | `01-Foundations/watches.md` / `01-Foundations/xr.md` |
-| 查版本号 / API 状态 | `00-Metadata/version-tracking.md` → `00-Metadata/sources.yaml` |
-| 核对设计值与 Compose 实现值 | `03-Android-Compose/implementation-deltas.md` |
+| [00 · 元数据](00-Metadata/) | [版本记录](00-Metadata/version-tracking.md)、[站点映射](00-Metadata/site-map.md)、[术语表](00-Metadata/glossary.md)、[博客索引](00-Metadata/blog-index.md) |
+| [01 · 基础规范](01-Foundations/README.md) | 颜色、字体、形状、布局、交互、内容与平台 |
+| [02 · 组件](02-Components/README.md) | 选型、尺寸、状态、实现与可访问性 |
+| [03 · Android Compose](03-Android-Compose/README.md) | 主题、API、导航、适配、迁移和实现差异 |
+| [04 · 官方示例](04-Official-Samples/README.md) | 上游版本、目录和关键文件 |
+| [05 · 设计令牌](05-Design-Tokens/README.md) | 颜色角色、字阶、形状、动效及核验范围 |
+| [06 · 设计资源](06-Figma-Resources/README.md) | 官方测量图和资源出处 |
+| [07 · 开发规则](07-Development-Rules/) | 设计决策、编码约定与评审清单 |
+| [08 · 原始来源](08-Original-Sources/official-links.md) | 官方链接 |
+| [09 · 示例应用](09-Sample-Apps/README.md) | 本库维护的 Android 和网页示例 |
 
-三条建议：
+## 如何判断结论是否适用
 
-1. **别跳层**。先看 `07-Development-Rules/` 的规则，再进 `01/`/`02/` 查具体规范，最后落到 `03/` 的实现。
-2. **要数值看令牌**。字号、圆角、动效曲线在 `05-Design-Tokens/` 有确切值，不要在组件页里反推。
-3. **要版本看追踪页**。`00-Metadata/version-tracking.md` 记录了每次核验的日期、来源和结论，比任何一篇正文都新。
+这是个人整理的非官方资料。设计问题回查 [Material Design](https://m3.material.io/)，Android 行为查 [Android Developers](https://developer.android.com/develop/ui/compose)，依赖和 API 状态复核对应版本的发布说明与源码。历史核验有日期和适用范围。「推断」和「待确认」不能当作官方定论。
 
-## 当前版本
-
-版本号、发布日期和构建要求不在这里复述，直接看 [`00-Metadata/version-tracking.md`](00-Metadata/version-tracking.md) 的「当前快照」一节——那一页每次核验都会更新，正文抄一份必然先过期。
-
-- 想知道「某个库现在是 Stable 还是 Alpha」：看快照表。
-- 想知道「这个版本是怎么确认的」：看同一页顶部的核验记录与来源链接。
-- 想换 BOM：先读 `07-Development-Rules/compose-coding-rules.md` 的 V4（BOM 升级是独立变更）。
-
-## 来源与可信度
-
-- 设计规范以 [Material Design 官网](https://m3.material.io/) 为准；官网是 Angular 应用，正文需 JS 渲染，本库用 headless Chrome 抓取后人工对照。
-- Android API、依赖版本、弃用状态以 Android Developers 与 AndroidX Release Notes 为准。
-- 官方示例项目是实现参考，不等于最新规范。
-- 周报、博客转述这类次级来源只用来定位变更，不作结论依据。
-- 本库不镜像官网全文，覆盖范围见 `00-Metadata/site-map.md`（385 页）；复核记录见 `00-Metadata/site-changes-2026-11-22.md` 与 `00-Metadata/site-baseline-2026-12-01/`。
-
-## 给 AI 助手用
-
-把 `AI-INSTRUCTIONS.md` 作为项目指令/系统提示即可：里面有来源优先级、实现前检查项、设计规则与"不要臆造版本号"的约束。
-README 是给人看的；AI 需要的行为约束都在那一份文件里。
-
-## 维护者笔记
-
-- **更新流程**：改完内容后记 `CHANGELOG.md`，并在 `00-Metadata/version-tracking.md` 补一行核验记录（日期 / 来源 / 版本 / 变化 / 处理）。
-- **推送**：远端有 GitHub Action 会直推 `04-Official-Samples/` 索引，直接 push 会被拒。用 `tools/push.sh`（推荐，自动探测可用入口 IP 并先 rebase），或手动 `git fetch && git rebase origin/main`。
-- **本机环境坑**：GitHub 域名 DNS 污染、`gradlew` 在中文路径下失效——两条的成因与绕过命令记在 `00-Metadata/version-tracking.md` 的「其它本机环境坑」。
-- **接入云端 AI**：见 `接入教程.md`。
-
-## 许可与免责
-
-个人整理的笔记，非官方资料。引用前请回到官方页面复核；转述造成的偏差由使用者自行承担。
+维护时按[核验与更新步骤](注意事项.md#maintenance)记录变更。引用或分发前请复核原始来源及其许可。

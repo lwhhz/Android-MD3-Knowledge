@@ -1,21 +1,21 @@
 # m3.material.io 页面覆盖映射
 
-> 自动生成。数据来源：`https://m3.material.io/sitemap.xml`（**2026-11-16 首抓 375 页；2026-11-22 复核重抓 385 页**），页面正文经 headless Chrome 渲染后提取（innerText，窗口 1440×900）。
+> 基于自动抓取整理，保留历史正文测量值。数据来源：`https://m3.material.io/sitemap.xml`（**2026-11-16 首抓 375 页；2026-11-22 复核重抓 385 页**），页面正文经 headless Chrome 渲染后提取（innerText，窗口 1440×900）。
 > 表中「正文字符」为各页 innerText 长度；2026-11-22 新增页用重抓值，老页面保留 11-16 值。内容差异清单见 `site-changes-2026-11-22.md`。
+> 2026-12-14 与 12-01 基线比对 [sitemap](https://m3.material.io/sitemap.xml)：仍为 385 条，动效页地址由 `applying-easing-and-duration` 改为 `applying-easing-duration`，旧址返回 HTTP 301。下表更新了该地址，正文字符数仍沿用历史抓取值。
 
+> 2026-12-20 复核 [sitemap](https://m3.material.io/sitemap.xml) 的 URL 集合。与 12 月 14 日记录相比新增 [2026 Wrapped](https://m3.material.io/2026-wrapped)。本轮未比较页面正文、设计数值或组件可用性。
 
-- sitemap 收录页面：**385**（2026-11-22 复核）
-
-- 有对应知识库落点：**376**（98%）
-
-- 抓取时返回 404 / 空壳（仅 800 字符）的页面：**8**
-
+- 收录 **386 个 URL**。表中路径相对于 `https://m3.material.io/`。
+- **376 条**有知识库落点，**10 条**尚无落点。存在索引记录不代表正文已完整核验。
+- 历史抓取中有 **8 条**返回 404 或空壳，其中两条也有博客索引记录。新地址尚无正文测量值。
 
 ## 分区统计
 
 | 分区 | 页面数 | 正文总字符 | 落点目录 |
 |---|---|---|---|
 | 首页 | 1 | 3,828 | README.md |
+| 2026-wrapped | 1 | 未测 | 待核验 |
 | styles | 38 | 217,017 | 多个 |
 | foundations | 72 | 339,127 | 多个（含 2026-11 新增 desktop 4 页） |
 | components | 150 | 696,161 | 多个（含 2026-11 新增 scroll-fields 4 页） |
@@ -33,6 +33,12 @@
 | 页面 | 正文字符 | 收录位置 |
 |---|---:|---|
 | `/` | 3,828 | `README.md` |
+
+## 2026-wrapped（1 页）
+
+| 页面 | 正文字符 | 收录位置 |
+|---|---:|---|
+| `2026-wrapped` | 未测 | — |
 
 ## styles（38 页）
 
@@ -59,7 +65,7 @@
 | `styles/icons/applying-icons` | 9,688 | `01-Foundations/icons.md` |
 | `styles/icons/designing-icons` | 6,697 | `01-Foundations/icons.md` |
 | `styles/icons/overview` | 2,496 | `01-Foundations/icons.md` |
-| `styles/motion/easing-and-duration/applying-easing-and-duration` | 5,644 | `01-Foundations/motion.md` |
+| `styles/motion/easing-and-duration/applying-easing-duration` | 5,644 | `01-Foundations/motion.md` |
 | `styles/motion/easing-and-duration/tokens-specs` | 5,401 | `01-Foundations/motion.md` |
 | `styles/motion/overview/how-it-works` | 7,651 | `01-Foundations/motion.md` |
 | `styles/motion/overview/specs` | 3,541 | `01-Foundations/motion.md` |
@@ -77,7 +83,7 @@
 | `styles/typography/overview` | 4,301 | `01-Foundations/typography.md` |
 | `styles/typography/type-scale-tokens` | 9,137 | `01-Foundations/typography.md` |
 
-## foundations（68 页）
+## foundations（72 页）
 
 | 页面 | 正文字符 | 收录位置 |
 |---|---:|---|
@@ -154,7 +160,7 @@
 | `foundations/xr/design/layout` | 5,538 | `01-Foundations/xr.md` |
 | `foundations/xr/design/overview` | 4,057 | `01-Foundations/xr.md` |
 
-## components（146 页）
+## components（150 页）
 
 | 页面 | 正文字符 | 收录位置 |
 |---|---:|---|
@@ -472,7 +478,7 @@
 
 ## 抓取时已失效的页面
 
-sitemap 里仍在，但实际返回「This page cannot be found」。引用前需确认。
+以下 URL 在历史抓取时返回空壳或错误页。引用前需重新确认。
 
 | 页面 |
 |---|

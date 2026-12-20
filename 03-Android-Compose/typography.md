@@ -1,7 +1,7 @@
 # Compose Typography 实现
 
 - 官方指南：https://developer.android.com/develop/ui/compose/designsystems/material3
-- 核验日期：2026-11-14 ｜ 版本相关：`defaultFontFamily` 参数随 material3 1.5.0 线提供
+- 2026-12-20 复核 [1.5.0 源码](https://dl.google.com/dl/android/maven2/androidx/compose/material3/material3-android/1.5.0/material3-android-1.5.0-sources.jar)的 `Typography.kt` 与 [Typography 参考](https://developer.android.com/reference/kotlin/androidx/compose/material3/Typography)。
 
 ## 构造
 
@@ -13,13 +13,15 @@ val AppTypography = Typography(
         fontWeight = FontWeight.Normal,
         fontSize = 57.sp,
         lineHeight = 64.sp,
-        letterSpacing = (-0.25).sp
+        letterSpacing = (-0.25).sp // 示例中显式覆盖，不代表稳定版默认值
     ),
-    // ... 其余 14 档
+    // 其余样式使用构造器默认值
 )
 ```
 
-`Typography` 的 15 个槽位与 `01-Foundations/typography.md` 的字阶一一对应。**只覆盖需要改的档位**，其余用默认值——逐个覆盖全部 15 档是维护负担，而且容易和官方值漂移。
+[设计字阶](../01-Foundations/typography.md)分为 15 档基线和 15 档强调样式。使用 `Typography` 时按需覆盖。区分令牌数值、构造器实际赋值和应用显式传值。
+
+**预发布变化**。在 [1.6.0-alpha03](https://developer.android.com/jetpack/androidx/releases/compose-material3#1.6.0-alpha03)，`Typography()` 或只传入基线样式时，`*Emphasized` 默认读强调字阶。旧版对应重载可能复制基线样式。需要固定外观时显式传强调样式，升级后检查时间选择器的滚动字段。
 
 ## 换品牌字体
 
@@ -27,11 +29,11 @@ val AppTypography = Typography(
 
 | 方式 | 做法 | 适用 |
 |---|---|---|
-| 全局默认字体 | `Typography(defaultFontFamily = AppFontFamily)` | 1.5.0 线起可用；换整套字族最简单 |
+| 全局默认字体 | `Typography(fontFamily = AppFontFamily)` | 1.5.0 线起可用；换整套字族最简单 |
 | 逐档覆盖 | 每个 `TextStyle` 都指定 `fontFamily` | 需要按档位用不同字体（如标题用衬线） |
 | 单个 Text | `style = MaterialTheme.typography.bodyLarge.copy(fontFamily = ...)` | 极个别场景 |
 
-**只换 family 不够。** 不同字体的字面高度、字重分布不同，必须同时调整 `lineHeight` 和（必要时）`letterSpacing`，否则会出现文字垂直偏移、多行过挤。
+更换字体后检查行高、字距、换行和垂直居中，按实测结果调整。
 
 中文尤其要注意：很多中文黑体只有 400 / 700 两档，指定 500 会 fallback 或合成加粗，导致标题粗细在中英混排时不一致。
 
@@ -81,7 +83,7 @@ Text(
 ## 检查项
 
 - [ ] 字号全部来自字阶，无裸 `fontSize`
-- [ ] 自定义字体同时调过 `lineHeight`
+- [ ] 自定义字体已复核 `lineHeight`
 - [ ] 200% 字号下无截断
 - [ ] 深浅色主题下文字对比度达标
 - [ ] 未禁用系统字体缩放

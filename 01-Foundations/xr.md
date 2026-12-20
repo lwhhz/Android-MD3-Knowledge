@@ -376,6 +376,10 @@ Overview 页对 icon button 的说法一致：`icon buttons should have a 56dp t
 
 核验日期：2026-11-16
 
+## XR 实现版本（2026-12-20 复核）
+
+[XR Compose](https://developer.android.com/jetpack/androidx/releases/xr-compose) 于 12 月 16 日发布 **1.0.0-rc02** 与 **1.1.0-alpha01**，两条线均未 GA。[XR Compose Material 3](https://developer.android.com/jetpack/androidx/releases/xr-compose-material3) 仍为 1.0.0-alpha18。两个库独立核对。下方保留 rc01 的历史依据，新项目按[版本快照](../00-Metadata/version-tracking.md#current)确认当前渠道并复查签名。
+
 ## 2026-11-22 更新：Compose 侧落地状态
 
 > 本节把「设计规范」与「Compose 实现」分层记录。设计层数值仍以 m3.material.io 为准；实现层以 Android Developers / Google Maven 为准。

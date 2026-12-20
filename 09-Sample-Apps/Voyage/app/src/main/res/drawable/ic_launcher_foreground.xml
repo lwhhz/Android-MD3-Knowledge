@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 罗盘指针 + 航线：两条弧线构成一个抽象的「行」字路径 -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,26 L63,54 L54,82 L45,54 Z" />
+    <path
+        android:fillColor="#8FE3C0"
+        android:pathData="M54,26 L63,54 L54,54 Z" />
+    <path
+        android:fillColor="#FFD59E"
+        android:pathData="M54,54 L54,82 L45,54 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:pathData="M30,69 C40,78 68,78 78,69" />
+</vector>

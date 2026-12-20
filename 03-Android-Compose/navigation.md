@@ -107,11 +107,19 @@ navigation<SettingsGraph>(startDestination = SettingsHome) {
 5. 在 `composable` 外面创建 ViewModel，作用域错误导致内存泄漏。
 6. 深链没有兜底：目标内容不存在时白屏。
 
-## Navigation 3（评估中）
+## Navigation 3（已有稳定版）
 
 Navigation 3 改用**开发者持有返回栈**的模型，`SnapshotStateList` 就是返回栈，天然类型安全，并支持类型安全深链（1.2+）。Material Adaptive 库已与其集成处理双栏场景。
 
-与 Navigation 2 的心智模型差异较大，**新项目评估前先确认当前稳定版本、迁移成本，以及是否已满足你的深链需求**。本库暂不提供 Nav3 代码范式，等其稳定后再补。
+2026-12-14 核对[官方发布说明](https://developer.android.google.cn/jetpack/androidx/releases/navigation3?hl=en)：Navigation 3 已有稳定线，具体版本见[版本追踪](../00-Metadata/version-tracking.md)的「当前快照」。稳定版和 Alpha 并行发布，不要把 Alpha 专属 API 当作稳定版能力。
+
+Navigation 3 与 Navigation 2 的返回栈模型不同。选型时仍需评估迁移成本及深链需求；已有稳定版不代表现有项目必须迁移。本页的代码示例均使用 Navigation 2，不提供 Navigation 3 实现范例。
+
+### 试用 Navigation 3 时的兼容性
+
+2026-12-20 复核[官方发布记录](https://developer.android.com/jetpack/androidx/releases/navigation3#1.3.0-alpha07)。1.2.2 仍是稳定版。12 月 16 日的 **1.3.0-alpha07** 为 `NavDisplay` 新增 `predictivePopTransformSpec`。原先通过位置参数或尾随 lambda 传入 `predictivePopTransitionSpec` 的调用需要改用命名参数或迁移到新接口。复测时覆盖手势完成、取消及回退后的状态。
+
+本节针对 Navigation 3 预发布版。不要把这些参数写入本页的 Navigation 2 示例。
 
 ## 检查项
 

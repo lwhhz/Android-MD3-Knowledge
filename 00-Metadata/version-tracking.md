@@ -1,10 +1,46 @@
 # 版本追踪
 
-每次核验记录：
+<a id="current"></a>
+## 当前快照（2026-12-20 复核）
+
+**稳定线保持不变**。本轮查阅 12 月 16 日 AndroidX 发布说明，并解析 Google Maven 的稳定与 Alpha BOM。下面各列独立，破折号表示本轮所查发布表未列出对应渠道。项目实际解析结果仍需在工程内确认。
+
+| 库与核验来源 | Stable | RC | Beta | Alpha |
+|---|---|---|---|---|
+| [Compose Material 3](https://developer.android.com/jetpack/androidx/releases/compose-material3) | 1.5.0 | — | — | 1.6.0-alpha03 |
+| [UI](https://developer.android.com/jetpack/androidx/releases/compose-ui) / [Foundation](https://developer.android.com/jetpack/androidx/releases/compose-foundation) / [Runtime](https://developer.android.com/jetpack/androidx/releases/compose-runtime) / [Animation](https://developer.android.com/jetpack/androidx/releases/compose-animation) | 1.13.1 | — | — | 1.14.0-alpha03 |
+| [Navigation 3](https://developer.android.com/jetpack/androidx/releases/navigation3) | 1.2.2 | — | — | 1.3.0-alpha07 |
+| [Material 3 Adaptive](https://developer.android.com/jetpack/androidx/releases/compose-material3-adaptive) | 1.3.0 | — | — | 1.4.0-alpha03 |
+| [Wear Compose](https://developer.android.com/jetpack/androidx/releases/wear-compose) | 1.7.2 | — | 1.8.0-beta01 | — |
+| [Jetpack XR Compose](https://developer.android.com/jetpack/androidx/releases/xr-compose) | — | 1.0.0-rc02 | — | 1.1.0-alpha01 |
+| [XR Compose Material 3](https://developer.android.com/jetpack/androidx/releases/xr-compose-material3) | — | — | — | 1.0.0-alpha18 |
+
+### BOM 约束与例外
+
+| 官方 POM | UI / Foundation / Runtime / Animation | Material 3 / Adaptive Navigation Suite | Adaptive | A2UI |
+|---|---|---|---|---|
+| [compose-bom 2026.12.00](https://dl.google.com/dl/android/maven2/androidx/compose/compose-bom/2026.12.00/compose-bom-2026.12.00.pom) | 1.13.1 | 1.5.0 | 1.3.0 | 未列入 |
+| [compose-bom-alpha 2026.12.01](https://dl.google.com/dl/android/maven2/androidx/compose/compose-bom-alpha/2026.12.01/compose-bom-alpha-2026.12.01.pom) | 1.14.0-alpha03 | 1.6.0-alpha03 | 1.4.0-alpha03 | 1.0.0-alpha03 |
+
+- 核对最新 BOM 可查[稳定线元数据](https://dl.google.com/dl/android/maven2/androidx/compose/compose-bom/maven-metadata.xml)和 [Alpha 线元数据](https://dl.google.com/dl/android/maven2/androidx/compose/compose-bom-alpha/maven-metadata.xml)。解析 POM 时同时匹配 groupId 和 artifactId，避免误读同名构件。
+- [material3-a2ui](https://dl.google.com/dl/android/maven2/androidx/compose/material3/material3-a2ui/maven-metadata.xml) 仍为 Alpha。BOM 管理版本，模块仍需声明依赖。详见 [A2UI 接入](../03-Android-Compose/a2ui.md) 与 [BOM 指南](https://developer.android.com/develop/ui/compose/bom)。
+- Compose 1.13 系列构建基线沿用[迁移记录](../03-Android-Compose/compose-1-13.md)中的 Kotlin 2.2+、compileSdk 37.1。本轮没有重新构建示例或升级工程。升级单独评估，见[编码规则 V4](../07-Development-Rules/compose-coding-rules.md)。
+
+### 本轮核验记录
+
+| 复核对象 | 变化和处理 |
+|---|---|
+| 12 月 16 日 AndroidX 发布 | Material 3、Compose UI 的 Alpha 与 Navigation 3 Alpha 前进一版。Wear 进入 Beta，XR Compose 的 RC 与下一条 Alpha 并行。详见[预发布变化](../03-Android-Compose/compose-1-13.md#dec16)及[导航](../03-Android-Compose/navigation.md) |
+| Material 3 源码 | 核对 [1.5.0](https://dl.google.com/dl/android/maven2/androidx/compose/material3/material3-android/1.5.0/material3-android-1.5.0-sources.jar) 与 [1.6.0-alpha03](https://dl.google.com/dl/android/maven2/androidx/compose/material3/material3-android/1.6.0-alpha03/material3-android-1.6.0-alpha03-sources.jar) 的 Shapes、ScrollField、ColorScheme 等声明，修正稳定线属性、API 用法和主题示例。未核验所有重载 |
+| [Material 站点地图](https://m3.material.io/sitemap.xml) | 对照 12 月 1 日基线并计入 12 月 14 日的地址更正，新增 `/2026-wrapped`，共 386 条。本轮只核对 URL，详见[站点映射](site-map.md) |
+| [Compose Samples 上游](https://github.com/android/compose-samples/commit/924e1b5587f54f1a8b48c39aee0f30c2f503f97d) | 查询 main 时仍指向 `924e1b5`，与[本地索引](../04-Official-Samples/README.md)一致，未重新生成 |
+
+## 历次核验记录
+
+以下保留核验当时的版本、来源和处理结论。做当前选型时请回到[当前快照](#current)。
 
 | 检查日期 | 官方来源 | 组件/API | 版本 | 状态 | 变化 | 处理 |
 |---|---|---|---|---|---|---|
-| YYYY-MM-DD | URL | 名称 | 官方明确版本 | Stable/Beta/Alpha/Experimental/Deprecated | 摘要 | 已更新/待确认 |
 | 2026-11-16 | `https://dl.google.com/dl/android/maven2/androidx/compose/compose-bom-alpha/2026.11.00/compose-bom-alpha-2026.11.00.pom`（下载 POM 读取，一手来源） | compose-bom-alpha → material3 / adaptive | 2026.11.00 → 1.5.0-rc01 / 1.4.0-alpha03 | RC / Alpha（artifact 存在，**非 GA**） | POM 明确列出两个依赖版本 | 已更新（见下方「2026-11-16 补充」） |
 | 2026-11-16 | `https://dl.google.com/dl/android/maven2/androidx/compose/material3/material3/1.5.0-rc01/material3-1.5.0-rc01-sources.jar`（下载源码读取注解，一手来源） | Expressive 组件注解状态 | 1.5.0-rc01 | 见下方逐项表 | Wavy / FloatingToolbar / ToggleButton / ButtonGroup 无实验注解；LoadingIndicator / ContainedLoadingIndicator / MaterialShapes 仍标注 | 已更新 expressive-components.md |
 | 2026-11-16 | Google Maven sources jar：navigation-common 2.10.2 / lifecycle-viewmodel-savedstate 2.11.0 / adaptive 1.4.0-alpha03（一手来源） | hasRoute / createSavedStateHandle / WindowWidthSizeClass | 对应版本 | 稳定/实验混合 | 位置与命名纠错（见 CHANGELOG v2.1） | 已更新对应页面 |
@@ -14,10 +50,15 @@
 | 2026-12-07 | `https://developer.android.com/jetpack/androidx/releases/compose-material3?hl=en`（经 .google.cn 镜像，一手来源） | Compose Material3 | **1.5.0** Stable / **1.6.0-alpha02**（2026-12-02），RC、Beta 空 | Stable / Alpha | alpha 线前进一版 | 已更新快照 + 4 篇文档 |
 | 2026-12-07 | 同站 compose-ui | Compose 核心 | **1.13.1**（Stable，2026-12-02）/ 1.14.0-alpha02 | Stable / Alpha | 1.13.0 → 1.13.1 补丁 | 已更新快照与 compose-1-13.md |
 | 2026-12-07 | `https://dl.google.com/dl/android/maven2/androidx/compose/compose-bom/2026.12.00/compose-bom-2026.12.00.pom`（Node https 直取 POM） | compose-bom | **2026.12.00** → material3 1.5.0 + ui/foundation/runtime/animation 1.13.1 | Stable 线 | 稳定线 BOM 前进一版 | 已更新 |
+| 2026-12-14 | [Material3 发布说明](https://developer.android.google.cn/jetpack/androidx/releases/compose-material3?hl=en)、[Compose UI 发布说明](https://developer.android.google.cn/jetpack/androidx/releases/compose-ui?hl=en)、[稳定 BOM POM](https://dl.google.com/dl/android/maven2/androidx/compose/compose-bom/2026.12.00/compose-bom-2026.12.00.pom) | Material3 / Compose 核心 / Compose BOM | 1.5.0 / 1.13.1 / 2026.12.00；预发布 1.6.0-alpha02 / 1.14.0-alpha02 | Stable / Alpha | 与 12-07 快照一致 | 无需升级依赖 |
+| 2026-12-14 | [Navigation 3 发布说明](https://developer.android.google.cn/jetpack/androidx/releases/navigation3?hl=en) | Navigation 3（runtime / ui） | **1.2.2** / 1.3.0-alpha06 | Stable / Alpha | 补录已有稳定线；1.2.2 发布于 11-18，Alpha 发布于 12-02 | 已更新快照和导航指南 |
+| 2026-12-14 | [Kotlin API 参考](https://developer.android.google.cn/reference/kotlin/androidx/compose/material3/HorizontalFloatingToolbar.composable?hl=en) | `HorizontalFloatingToolbar` | 与 1.5.0 / 1.6.0-alpha02 的源码核验一致 | 签名复核 | 无 FAB 与必填 FAB 是两个重载，并非一个可空参数 | 已修正 Expressive 组件页 |
+| 2026-12-14 | [Material Design sitemap](https://m3.material.io/sitemap.xml) | 动效应用指南 URL | — | — | 总数 385 不变；一个旧地址被新地址替换，旧址返回 HTTP 301 | 已更新站点映射与引用；未比较正文 |
+| 2026-12-14 | [官方 Compose Samples 上游提交](https://github.com/android/compose-samples/commit/924e1b5587f54f1a8b48c39aee0f30c2f503f97d) | 官方示例索引 | `924e1b5` | — | 自动索引与上游一致；手写取文件示例引用了旧 SHA | 已改为读取当前快照中的完整 SHA |
 
-## 当前快照（2026-12-07）
+## 历史快照（2026-12-14）
 
-**官方 release notes 版本表**（2026-12-02 发布；英文页经 `developer.android.google.cn` 镜像核验）：material3 **1.5.0** Stable / **1.6.0-alpha02** Alpha（RC、Beta 列空）；Compose 核心 **1.13.1** Stable / **1.14.0-alpha02** Alpha。
+**官方 release notes 版本表**（表内更新日期 2026-12-02；2026-12-14 经 `developer.android.google.cn` 英文页复核）：material3 **1.5.0** Stable / **1.6.0-alpha02** Alpha（RC、Beta 列空）；Compose 核心 **1.13.1** Stable / **1.14.0-alpha02** Alpha。
 
 **官方 Maven 交叉验证**：`material3` 最新 1.6.0-alpha02（lastUpdated 20261202）；`compose-bom` 最新 **2026.12.00**，POM 明确 material3=1.5.0、ui / foundation / runtime / animation=**1.13.1**、material3-adaptive-navigation-suite=1.5.0。
 
@@ -31,7 +72,7 @@
 | `androidx.xr.compose.material3` | 1.0.0-alpha18 | Alpha | Google Maven group-index |
 | `material3-a2ui` | 1.0.0-alpha03 | Alpha | Google Maven |
 | `material3.adaptive`（含 adaptive-navigation3） | 稳定线 1.3.0（BOM 2026.12.00）/ 最新 1.4.0-alpha03 | Stable / Alpha | BOM POM + Google Maven |
-| `androidx.navigation3`（runtime / ui） | 1.3.0-alpha06 | Alpha | Google Maven |
+| `androidx.navigation3`（runtime / ui） | **1.2.2** / 1.3.0-alpha06 | Stable / Alpha | [Navigation 3 发布说明](https://developer.android.google.cn/jetpack/androidx/releases/navigation3?hl=en) |
 
 **构建要求**：BOM 2026.12.00 仍是 Kotlin 2.2+、compileSdk 37.1（1.13.0 起的要求，1.13.1 未改）。
 
@@ -39,7 +80,7 @@
 
 **与 11-22 快照的差异**：① Compose 核心 1.13.0 → **1.13.1**（补丁，2026-12-02）；② material3 alpha 线 1.6.0-alpha01 → **1.6.0-alpha02**，含 5 处字阶 letterSpacing 修正、`Shapes.full/none`、ripple 焦点环 flag、`ButtonGroupMenuState.Saver`；③ 稳定线 BOM 2026.11.01 → **2026.12.00**（material3 仍 1.5.0）；④ Wear 1.8.0-alpha04 → alpha05、`material3-a2ui` alpha02 → alpha03，XR 无变化。
 
-**设计站点**：`m3.material.io/sitemap.xml` 仍为 **385 条**（2026-12-07 实测，与 2026-12-01 基线一致，无新增/删除）；本轮未做内容级 diff。
+**设计站点**：2026-12-14 将 `m3.material.io/sitemap.xml` 的 URL 集合与 2026-12-01 基线比对，总数仍为 **385 条**，但 `applying-easing-and-duration` 被 `applying-easing-duration` 替换，旧址返回 HTTP 301。仅核对 URL，未做正文级 diff。
 
 ## 历史快照（2026-11-22）
 
@@ -201,13 +242,20 @@ Chrome 启动模板（2026-12-01 实测可用）：
 - [x] Compose 1.13 稳定后 Grid / Flexbox / 新 BasicTextField 的迁移方式 —— **已确认**（2026-11-22）：FlexBox / Grid 自 1.13 起稳定，官方建议用 FlexBox 取代 `FlowRow`/`FlowColumn`；value-based `BasicTextField`、Material 2 `TextField`、`VisualTransformation` 自 1.13 起弃用，迁移走 `TextFieldState` + `InputTransformation`/`OutputTransformation`（官方迁移指南有成对 before/after）；`ConstraintLayout` / `MotionLayout`（Compose）同时被官方弃用
 - [x] 官方 Specs 页中「只有标注图、没有文字数值」的测量值 —— **已大部分解决**（2026-11-16）：视觉读取 specs 测量图，覆盖 nav bar、nav rail、app bars、date pickers、cards、buttons，图片 PNG 已存档至 `06-Figma-Resources/assets/specs-redlines/`。剩余：**flexible nav bar 整条高度、app bar 标题字号、字形与圆角细节，仍需 Figma Design Kit 复核**——2026-11-16 CDP 重抓 `navigation-bar/specs` 正文确认「flexible 更矮、medium 横排项」为文字结论，但**整条高度无文字值**，维持待 Figma Kit，不臆造。
 - [ ] XR / Watch 的组件级尺寸 —— **2026-11-22 部分解决**：XR 已有官方尺寸口径（质量指南：最小 48×48dp、推荐 56×56dp 可点目标；设计侧有「Scale, sizes, and visual design」），并出现 XR 专用 M3 组件库 `androidx.xr.compose.material3`（1.0.0-alpha18，`@ExperimentalMaterial3XrApi`）；但**组件级完整 dp 规格表未取到**。Watch 侧仍只有 `foundations/watches/*` 设计说明，未见 dp 规格表。维持待核验
-- [ ] `HorizontalFloatingToolbar` 在 **1.5.0 stable** 的重载与参数 —— **2026-11-23 发现知识库记录不完整**：`02-Components/expressive-components.md` 只记了一种签名，实际 `material3-android-1.5.0-sources.jar` 的 `FloatingToolbar.kt` 里是**两个重载**：① 无 FAB（:175）`(expanded, modifier, colors, contentPadding, scrollBehavior, shape, leadingContent, trailingContent, expandedShadowElevation, collapsedShadowElevation, content)`；② 带 FAB（:278）`(expanded, floatingActionButton: @Composable () -> Unit, modifier, …, floatingActionButtonPosition: FloatingToolbarHorizontalFabPosition = End, animationSpec: FiniteAnimationSpec<Float> = …, …)`——即 `floatingActionButton` 是**必填、非可空**，且多出 position 与 animationSpec 两个参数。待核验：官方 API reference 是否也列出两个重载、以及 1.6.0-alpha01 是否改动。**2026-12-07 复验（1.6.0-alpha02 sources jar）**：`FloatingToolbar.kt` 仍是两个 public 重载（无 FAB / 带必填 `floatingActionButton`），alpha01 未改动；官方 API reference 页正文 5.2MB，未稳定解析出两个完整签名——按用户要求**继续等官方 API Reference 目视确认**，本项保持未勾选
-- [ ] `expressiveDarkColorScheme()` 是否存在 —— **2026-11-23 源码实证：不存在**。`material3-android-1.5.0-sources.jar` 的 `ColorScheme.kt` 全量搜索只有 `expressiveLightColorScheme()`（:1172），没有深色对应物。待核验：是官方尚未提供，还是深色走 `darkColorScheme()` 即视为 expressive 默认；在官方补齐前，知识库不得写「expressive 深色主题」这类表述。**2026-12-07 复验（1.6.0-alpha02 sources jar）**：`ColorScheme.kt` 仍只有 `expressiveLightColorScheme()`，无深色对应物；同样保持未勾选，待官方 API reference 确认
+- [x] `HorizontalFloatingToolbar` 的重载与参数 —— **2026-12-14** 在[独立的 Kotlin API 参考页](https://developer.android.google.cn/reference/kotlin/androidx/compose/material3/HorizontalFloatingToolbar.composable?hl=en)确认两个签名，与 2026-11-23 的 **1.5.0 stable** 源码及 2026-12-07 的 **1.6.0-alpha02** 源码核验一致：① 无 FAB，提供可选的 `leadingContent` / `trailingContent`；② 带 FAB，`floatingActionButton: @Composable () -> Unit` **必填且非可空**，另有 `floatingActionButtonPosition`（默认 `End`）与 `animationSpec`，不提供前述两个插槽。此项仅核验签名，不涉及定位行为。
+- [x] `expressiveDarkColorScheme()` 在已查版本中未找到。2026-11-23 查 1.5.0，2026-12-07 查 1.6.0-alpha02，2026-12-20 再查 1.5.0 与 1.6.0-alpha03。官方对深色方案的设计解释另列待确认，见下方「深色主题工厂函数复核」。
 - [x] `spatial dialog` 等 XR 能力在 Compose 中的落地时间 —— **已落地**（2026-11-22）：`androidx.xr.compose.spatial.SpatialDialog` / `SpatialPanel` / `Orbiter` 已在 Jetpack XR Compose 1.0.0-rc01 中，官方有 Spatial dialogs 指南；XR 专用 M3 组件（`SpatialNavigationRail`、`SpatialBasicAlertDialog` 等）在 `androidx.xr.compose.material3`，仍 experimental，需 `@OptIn(ExperimentalMaterial3XrApi::class)`
 
 - [ ] `androidx.compose.material3:material3-common`（1.0.0-alpha01）的定位 —— **2026-12-07 发现**：只出现在 `compose-bom-alpha:2026.12.00` 的 POM 里（`material3-common=1.0.0-alpha01`），稳定线 BOM 与知识库正文均未收录。待核验：它是 material3 的新基础模块还是内部拆分产物、与 `material3` / `material3-ripple` 的关系、稳定线何时吸收。
 - [ ] 稳定线 BOM 的桌面 artifact 与 Android 线版本错位 —— **2026-12-07 发现**：`compose-bom:2026.12.00` 中 `material3-desktop=1.3.2`、`material3-window-size-class-desktop=1.3.2`、`material3-adaptive-navigation-suite-desktop=1.3.2`、`adaptive-*-desktop=1.0.0`、`animation-desktop=1.7.0`、`foundation-desktop=1.7.0`，而 Android 侧为 1.5.0 / 1.3.0 / 1.13.1。待核验：是桌面构件滞后发布，还是该 BOM 只对 Android 线承诺版本一致（官方说明在哪）；是否影响 Compose Multiplatform 场景的选版。
+
+### 深色主题工厂函数复核
+
+2026-12-20 复查 `ColorScheme.kt`，1.5.0 与 1.6.0-alpha03 均仅找到 `expressiveLightColorScheme()`。深色显式传项目深色方案或 `darkColorScheme()`，见[主题示例](../03-Android-Compose/material-theme.md)。官方对深色默认方案的设计解释仍待确认。
+
 ### 2026-11-16 追加：Expressive 组件「跟进最新」而非「等 stable」
+
+> 历史约定适用于跟踪上游。当前实现以目标项目版本为准，升级由项目单独决定。
 
 用户约定（2026-11-16）：**Expressive 组件不等待 stable 发布，直接跟进官方 Maven 上的最新版本**。执行口径：
 

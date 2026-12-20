@@ -1,7 +1,7 @@
 # Compose 1.13 与 Material3 1.5.0 迁移
 
 - 官方来源：[Compose 11 月发布博客](https://developer.android.com/blog/posts/jetpack-compose-november-2026-release) ｜ [compose-ui release notes](https://developer.android.com/jetpack/androidx/releases/compose-ui) ｜ [compose-material3 release notes](https://developer.android.com/jetpack/androidx/releases/compose-material3) ｜ [文本字段迁移指南](https://developer.android.com/develop/ui/compose/text/migrate-state-based)
-- 核验日期：2026-11-22 初版；2026-12-07 更新版本事实（1.13.1 / 1.6.0-alpha02）
+- 核验日期：2026-11-22 初版；2026-12-07 补录稳定补丁，2026-12-20 核对 [12 月 16 日预发布变化](#dec16)
 - 核验方式：官方 release notes 版本表与正文条目、官方博客全文、BOM POM 解析
 - 适用范围：从 **Compose 1.12.x / Material3 1.4.x** 升到 **Compose 1.13.x + Material3 1.5.0**
 
@@ -12,7 +12,7 @@
 | Compose 核心（ui / foundation / runtime / animation） | **1.13.1** | Stable（2026-12-02；1.13.0 为 2026-11-18） | compose-ui 版本表 |
 | `androidx.compose.material3` | **1.5.0** | Stable（2026-11-18） | material3 版本表 + 正文条目 |
 | `compose-bom` | **2026.12.00** | Stable 线（material3 1.5.0 + Compose 1.13.1） | BOM POM（2026-12-07 解析） |
-| 下一轮预发布 | Compose 1.14.0-alpha02 / material3 1.6.0-alpha02 | Alpha（2026-12-02） | 同上 |
+| 预发布跟踪 | [当前快照](../00-Metadata/version-tracking.md#current) | 与本页稳定迁移分开 | 见第八、九节 |
 
 **升级前提**：Kotlin **2.2+**、compileSdk **37.1**（官方博客原文）。BOM 一行升级：
 
@@ -132,7 +132,7 @@ TextField(
 ## 升级检查清单
 
 1. Kotlin ≥ 2.2、compileSdk ≥ 37.1；AGP 按项目现状（库内实测 9.4.1 可用）。
-2. BOM 升 2026.12.00，确认 material3=1.5.0、Compose=1.13.1；若同时采用预发布线，注意 1.6.0-alpha02 起字阶 letterSpacing 已对齐规范（见第八节）。
+2. BOM 升 2026.12.00，确认 material3=1.5.0、Compose=1.13.1；若另行试用预发布依赖，按第八、九节复测文字和交互。
 3. 全仓搜索 `BasicTextField(`、`TextField(value`、`VisualTransformation`、`FlowRow`/`FlowColumn`、`constraintlayout-compose`、`Slider(value`。
 4. 主题里 `LocalMotionScheme` 改 `MaterialTheme.motionScheme`；检查 `MaterialTheme` 自定义用法是否依赖旧的多 CompositionLocal。
 5. 底部面板锚点逻辑（`PartiallyExpanded`）显式化。
@@ -163,6 +163,22 @@ TextField(
 | 性能 | expressive `ListItem` / `SegmentedListItem` |
 
 **口径提醒**：以上属预发布线，稳定线 1.5.0 上**这些行为都不存在**——不要把 alpha02 的修复写成「1.5.0 的行为」。
+
+<a id="dec16"></a>
+## 九、12 月 16 日预发布变化（2026-12-20 核验）
+
+以下内容只适用于对应预发布版本。使用稳定 BOM 的项目无需为此迁移。`compose-bom-alpha:2026.12.01` 对应 Material3 1.6.0-alpha03 和 Compose UI 1.14.0-alpha03，详见[官方 POM](https://dl.google.com/dl/android/maven2/androidx/compose/compose-bom-alpha/2026.12.01/compose-bom-alpha-2026.12.01.pom)。
+
+| 变化 | 试用时检查 |
+|---|---|
+| [Material3 字阶](typography.md) | `Typography()` 及只传基线样式的构造调用，现在默认用强调字阶填充 `*Emphasized`。对照时间选择器滚动项、品牌字体和换行 |
+| [ScrollField](../02-Components/scroll-fields.md) | 可自定义滚动吸附和选中动画。`ScrollFieldDefaults.Item` 新增可选 `modifier`，旧的位置传参改用命名参数 |
+| [Carousel](../02-Components/carousel.md) | 视差滚动接口在该预发布线转为稳定 API，布局信息提供者更名。不要假定稳定库已提供新签名 |
+| Material3 修复 | 回归宽导航轨折叠后的标签字阶、时间输入中的小时光标，以及 TalkBack 对 RangeSlider 两个滑块的焦点 |
+| Compose UI 背景模糊 | `Modifier.backdropBlur` 支持 Android 12+ 的均匀模糊，空间变化模糊和颗粒强度需 Android 13+。低版本应有可读的背景回退 |
+| [Navigation 3](navigation.md) | 独立发布的 1.3.0-alpha07 调整预测性返回动画重载。只对使用该版本的调用点做迁移检查 |
+
+核验来源：[Material 3 1.6.0-alpha03](https://developer.android.com/jetpack/androidx/releases/compose-material3#1.6.0-alpha03)、[Compose UI 1.14.0-alpha03](https://developer.android.com/jetpack/androidx/releases/compose-ui#1.14.0-alpha03)、[Navigation 3 1.3.0-alpha07](https://developer.android.com/jetpack/androidx/releases/navigation3#1.3.0-alpha07)。
 
 ## 来源
 

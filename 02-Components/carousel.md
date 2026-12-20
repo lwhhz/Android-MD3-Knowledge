@@ -135,9 +135,11 @@ Carousel 展示**一组可横向浏览的视觉条目**，让用户看到「还�
 
 ## Compose 对应 API
 
+2026-12-20 对照[官方轮播指南](https://developer.android.com/develop/ui/compose/components/carousel)、[分页指南](https://developer.android.com/develop/ui/compose/layouts/pager)和 [Material3 1.5.0 源码](https://dl.google.com/dl/android/maven2/androidx/compose/material3/material3-android/1.5.0/material3-android-1.5.0-sources.jar)的 `Carousel.kt`。多尺寸轮播优先用 Material 组件。下方 Pager 片段演示等宽分页，图片加载函数依赖项目已有实现。
+
 | 需求 | API | 状态 |
 |---|---|---|
-| 官方 carousel 布局 | `androidx.compose.material3.carousel.HorizontalMultiBrowseCarousel` / `HorizontalUncontainedCarousel` | `@ExperimentalMaterial3Api`，类名与参数需按当前 material3 版本核验 |
+| 官方 carousel 布局 | `androidx.compose.material3.carousel.HorizontalMultiBrowseCarousel` / `HorizontalUncontainedCarousel` | 1.5.0 的这两个入口无该实验注解，其他版本按源码复查 |
 | 通用分页 | `HorizontalPager`（foundation） | 稳定 |
 | 减少动效 | 读取系统 animator duration scale / `LocalMotionDurationScale` | —（⚠️ 具体 API 需核验） |
 
@@ -165,16 +167,18 @@ HorizontalPager(
 
 实现要点：
 
-- `HorizontalPager` 默认**不吸附**；需要 snap 时用 `rememberPagerState` + `snapPosition`，或直接用官方 carousel 组件。
+- `HorizontalPager` 默认按页吸附，通常一次滑动一页。`HorizontalMultiBrowseCarousel` 默认按项推进，`HorizontalUncontainedCarousel` 默认允许自由滚动。
 - 官方 carousel 的布局尺寸（大/中/小项动态宽度）由组件计算，不要手写 `width` 覆盖。
-- full-screen 时 `contentPadding = 0.dp`、`pageSpacing = 16.dp`，并强制 snap。
+- 全屏布局需要吸附。用 `PaddingValues(0.dp)` 表达零内容内边距，按对应布局核对页间距。
 - 若使用 `HorizontalPager` 自己拼，需自行实现 parallax、动态宽度与 28dp 圆角，工作量不小。
+
+**预发布迁移**。在 [1.6.0-alpha03](https://developer.android.com/jetpack/androidx/releases/compose-material3#1.6.0-alpha03)，`Modifier.carouselParallaxScrollEffect` 和 `CarouselParallaxScrollEffectLayoutInfoProvider` 在该版本中转为稳定 API。旧的 `CarouselParallaxScrollEffectState` 已更名，迁移时复查视口尺寸和条目偏移，勿再依赖被移除的 `calculateItemInfo` 或 `orientation`。该版本本身仍为 Alpha。
 
 ## 常见错误
 
 1. 只写「contained / uncontained 两种布局」——官方现为六种，选型会漏掉 hero / multi-browse / full-screen。
 2. 项圆角用 12dp（卡片值），失去轮播的独立感。
-3. 任意布局都用自由滚动，松手停在半张图上（应 snap）。
+3. 对需要吸附的布局使用自由滚动，松手后只露出部分内容。
 4. full-screen 允许自由滚动或横向使用。
 5. 竖屏页面只提供横向滑动，没有 Show all / 箭头入口。
 6. 把按钮塞进 carousel 容器或盖在条目上。

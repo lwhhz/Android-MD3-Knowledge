@@ -13,7 +13,7 @@
 2. **AI 读取成本高**：上传给 ChatGPT / Claude 时，这些代码会占用大量上下文，而 99% 与当前问题无关。
 3. **必然过期**：镜像的那一份永远是旧的，而 AI 引用它时无法判断新鲜度。
 
-所以这里**只记录索引**：pinned commit、结构、关键文件路径。需要具体代码时按路径去上游取，取到的永远是最新的。
+所以这里**只记录索引**：pinned commit、结构、关键文件路径。需要具体代码时按索引中的 SHA 和路径去上游取，拿到的是与索引对应的版本，而非实时 `main`。
 
 ## 当前快照
 
@@ -54,17 +54,17 @@
 
 ## 怎么取某个文件
 
-拼上游路径即可（把 `<path>` 换成上表的目录或具体文件）：
+把 `<sha>` 换成上方「当前快照」里的完整 Commit SHA，把 `<path>` 换成索引中的目录或文件路径。2026-12-14 核对[上游提交](https://github.com/android/compose-samples/commit/924e1b5587f54f1a8b48c39aee0f30c2f503f97d)，该快照与当时的上游 `main` 一致。
 
 ```
-https://github.com/android/compose-samples/blob/25631e8f544a9a1e3f01e296eaf1b4c28428196c/<path>
+https://github.com/android/compose-samples/blob/<sha>/<path>
 ```
 
 本机 `raw.githubusercontent.com` 不通时，用 API 取原始内容：
 
 ```bash
 curl -H "Accept: application/vnd.github.raw" \
-  "https://api.github.com/repos/android/compose-samples/contents/<path>?ref=25631e8f544a9a1e3f01e296eaf1b4c28428196c"
+  "https://api.github.com/repos/android/compose-samples/contents/<path>?ref=<sha>"
 ```
 
 ## 使用纪律

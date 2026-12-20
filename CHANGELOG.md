@@ -1,5 +1,48 @@
 # Changelog
 
+## 2026-12-20 — v2.8.0 · AI 使用流程、文档勘误与版本复核
+
+本次 GitHub 发布合并了 12 月 10 日、14 日和 20 日的本地更新。源码包包含知识库、设计令牌、官方示例索引和四个本库示例，可从 [README](README.md) 开始阅读。
+
+- 新增 [Voyage](09-Sample-Apps/Voyage/README.md) 与 [Offbeat](09-Sample-Apps/Offbeat/README.md) 的源码和演示截图。Voyage 展示旅行行程管理和组件目录，Offbeat 展示排期筛选、试听与模拟票务。两个 Android 示例的 Gradle 启动脚本均标记为可执行。
+- [README](README.md) 按任务提供入口，[AI 指令](AI-INSTRUCTIONS.md)改为中文，区分查询、设计、实现、评审与知识库维护。增加项目依赖检查、来源判断、离线说明和验证边界。
+- [接入教程](接入教程.md)补充本地和云端接入、最小资料选择与检索验证。新增[注意事项](注意事项.md)，说明静态文件、凭据排除、自动同步和维护范围。[示例索引](09-Sample-Apps/README.md)补录 Offbeat。
+- 调整开发规则和评审清单，修正点击区域、派生状态、列表复用、状态恢复、图标及动态色建议。更新组件写作模板，区分可见证据、适用条件与待验证项。
+- 对照 Material3 源码修正 Shapes 属性和令牌映射、Typography 字体参数、Expressive 深色方案、滚动字段、底部面板及轮播说明。代码为文档片段，本轮未构建或真机运行。
+- [版本快照](00-Metadata/version-tracking.md#current)移至页首，保留历次核验。补充 12 月 16 日 AndroidX 预发布变化，核对两条 BOM、A2UI 和官方示例提交。修复来源索引 YAML 的二级来源结构。
+- [官网映射](00-Metadata/site-map.md)新增 `/2026-wrapped`，更新为 386 条 URL，修正分区标题。此次仅核对 URL 集合，未逐页比较正文或重新测量设计令牌。
+- 12 月 20 日的文档复核未升级示例依赖或改变应用逻辑，未修改同步工作流和历史抓取基线。
+
+## 2026-12-14 — 知识库勘误（仅文档）
+
+- 补录 Navigation 3 **1.2.2 Stable**，与 **1.3.0-alpha06** 分列；修正导航指南中「等其稳定」的旧说明，不新增实现范例。
+- 核对 `HorizontalFloatingToolbar` 的两个官方 API 重载，修正将 FAB 写成可空参数的错误。
+- 更新 Material 官网动效页面地址：站点地图仍为 385 条，旧地址返回 HTTP 301；本轮未做正文或令牌比对。
+- 官方 Compose Samples 的取文件示例改用当前快照中的完整 SHA，不修改自动生成的索引。
+- Compose / Material3 主线与稳定 BOM 复核无变化；未修改依赖或示例工程。
+
+## 2026-12-10 — v2.7 新增 Voyage 示例（旅行产品范例 + 37 组件规范目录）
+
+**新增 `09-Sample-Apps/Voyage/`**
+
+- 一个真实产品形态的 Compose 范例：首页 → 行程列表 → 行程详情（日程/清单/备注）→ 新建/编辑行程；含发现页与设置页。
+- 内置「规范」页：37 个官方组件全收录，其中 18 个深做（活示例 + 规格 + Do/Don't + 无障碍 + 来源），8 个简版，11 个仅收录条目。
+- 规格值逐条取自 `02-Components/` 与 `03-Android-Compose/implementation-deltas.md`，并在页面底部列出官方链接与核验日期；设计值与 Compose 值分列（Tabs 64/72、Snackbar 64/68、Date picker 524/568、Tooltip 8/4）。
+- 工程纪律：Compose BOM **2026.12.00**（material3 1.5.0 / Compose 1.13.1）、AGP 9.4.1、Kotlin 2.3.21、compileSdk 37+2、minSdk 26；不新增第三方运行时依赖，不申请权限，不联网。
+- 四态、edge-to-edge、48dp 触控目标、FilterChip 选中勾、宽屏 840dp 限宽、compact NavigationBar / medium+ NavigationRail 全部落地。
+- 真机验证（一加平板 OPD2409，Android 16 / API 36）：首页、行程、规范目录/详情、编辑器、DateRangePicker、行程详情三 Tab、添加日程底部面板均可用；截图 8 张在 `Voyage/docs/`。
+- 验证中发现并修复：宽屏内容拉满、DateRangePicker 中文标题在 360dp 对话框折行、筛选 Chip 选中态只靠颜色、添加日程面板打开时底层 FAB 遮挡、日程行静止态四角透出滑动背景红边。
+
+**验证**
+
+- `:app:assembleDebug` ✅；`:app:testDebugUnitTest` **22/22** 通过（DateUtils 7 + TripLogic 7 + SpecCatalog 8）；`:app:lintDebug` 0 error / 3 warning（Gradle 9.9.3 与 Kotlin 插件 2.5.0 可用、`mipmap-anydpi-v26` 可合并；均属刻意保留）。
+- 保留的弃用 API 已在代码注释与 README 记录迁移计划：`rememberModalBottomSheetState`（3 处）、`SwipeToDismissBox.confirmValueChange`（1 处）。
+
+**文档**
+
+- 新增 `09-Sample-Apps/README.md`（三个示例的索引与选型）；根 `README.md` 目录表补 `09-Sample-Apps/` 行，并在「从哪里开始」加「看一个完整产品怎么落地」。
+- `Voyage/README.md` 记录定位、功能、覆盖表、版本来源、构建命令、设计决策映射、验证记录与已知限制。
+
 ## 2026-12-07 — v2.6.2 AI 指令去掉硬编码版本号
 
 - `AI-INSTRUCTIONS.md` 的 `Current snapshot` 版本表替换为 `Version discipline`：不再存具体版本号，改为读 `00-Metadata/version-tracking.md` 的「当前快照」；保留五条不随版本漂移的规则（区分 stable / pre-release 线、artifact 存在 ≠ GA、a2ui 不在稳定 BOM、BOM 升级独立变更、查不到就说明查不到）。
