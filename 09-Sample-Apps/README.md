@@ -4,6 +4,7 @@
 
 | 想研究的问题 | 示例 | 运行方式 |
 |---|---|---|
+| 卡片背景模糊、渐变、颗粒与系统版本回退 | [Mist · 雾镜](Mist/README.md) | Android · Compose UI Alpha，[下载 APK 与独立源码](https://github.com/lwhhz/Android-MD3-Knowledge/releases/tag/sample-mist-v1.0.0)，建议 Android 13+ |
 | 行程列表、表单、返回、状态恢复与窗口适配 | [Voyage · 行迹](Voyage/README.md) | Android · Compose，应用内「规范」页含 37 项组件目录 |
 | 设备照片与视频、访问授权、全屏查看和裁剪 | [PrismGallery · Prism 相册](PrismGallery/README.md) | Android · Compose，验证媒体功能需要相应的测试素材与授权 |
 | 内容排版、主题与多页导航 | [ExpressiveJournal](ExpressiveJournal/README.md) | 静态网页，HTML / CSS / 原生 JS |

@@ -28,6 +28,8 @@
 
 ## 参考实现
 
+- **背景模糊**：[Mist · 雾镜](09-Sample-Apps/Mist/README.md) 用 `Modifier.backdropBlur` 演示均匀模糊、渐变模糊和磨砂颗粒。[下载 APK 与独立源码](https://github.com/lwhhz/Android-MD3-Knowledge/releases/tag/sample-mist-v1.0.0)
+
 - **Android**：[Voyage](09-Sample-Apps/Voyage/README.md) 展示旅行流程与 37 项组件目录，运行后可看「规范」页。[PrismGallery](09-Sample-Apps/PrismGallery/README.md) 展示设备媒体、授权和全屏浏览。
 - **网页**：[ExpressiveJournal](09-Sample-Apps/ExpressiveJournal/README.md) 展示多页阅读体验，[Offbeat](09-Sample-Apps/Offbeat/README.md) 展示演出筛选和票务交互。网页用于观察设计，Android 行为另查 Compose 文档。
 

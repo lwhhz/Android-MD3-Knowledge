@@ -167,6 +167,8 @@ TextField(
 <a id="dec16"></a>
 ## 九、12 月 16 日预发布变化（2026-12-20 核验）
 
+可运行示例：[雾镜 Mist](../09-Sample-Apps/Mist/README.md) 用 `Modifier.backdropBlur` 对比均匀与渐变背景模糊，展示 Android 12 以下的实色回退。
+
 以下内容只适用于对应预发布版本。使用稳定 BOM 的项目无需为此迁移。`compose-bom-alpha:2026.12.01` 对应 Material3 1.6.0-alpha03 和 Compose UI 1.14.0-alpha03，详见[官方 POM](https://dl.google.com/dl/android/maven2/androidx/compose/compose-bom-alpha/2026.12.01/compose-bom-alpha-2026.12.01.pom)。
 
 | 变化 | 试用时检查 |

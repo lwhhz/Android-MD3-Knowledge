@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-20 — 示例应用 Mist v1.0.0
+
+- 新增 [雾镜 Mist](09-Sample-Apps/Mist/README.md)，通过三幅自绘风景与可拖动卡片对比原景、均匀模糊、渐变模糊和磨砂颗粒。
+- 独立工程使用 Compose UI 1.14.0-alpha03，其他示例依赖保持不变。[示例发布页](https://github.com/lwhhz/Android-MD3-Knowledge/releases/tag/sample-mist-v1.0.0)提供调试版 APK、独立源码 ZIP 与 SHA-256 校验文件。
+
 ## 2026-12-20 — v2.8.0 · AI 使用流程、文档勘误与版本复核
 
 本次 GitHub 发布合并了 12 月 10 日、14 日和 20 日的本地更新。源码包包含知识库、设计令牌、官方示例索引和四个本库示例，可从 [README](README.md) 开始阅读。
