@@ -2,7 +2,7 @@
 
 - 指南：https://developer.android.com/develop/ui/compose/designsystems/material3
 - API Reference：https://developer.android.com/reference/kotlin/androidx/compose/material3/package-summary
-- 核验日期：2026-11-14
+- 初核 2026-11-14。2026-12-27 复核工具栏与文本状态。
 
 ## 如何确认一个组件可用
 
@@ -35,7 +35,7 @@
 | Chip | `AssistChip` / `FilterChip` / `InputChip` / `SuggestionChip` |
 | Segmented Button | `SegmentedButton` + `SingleChoiceSegmentedButtonRow` |
 | Divider | `HorizontalDivider` / `VerticalDivider`（`Divider` 已 deprecated） |
-| Toolbar | **不存在**，见 `02-Components/toolbars.md` |
+| Toolbar | [按形态选型](../02-Components/toolbars.md)，悬浮用 `HorizontalFloatingToolbar` / `VerticalFloatingToolbar`，贴底可组合实现 |
 
 ## 参数的通用约定
 
@@ -100,7 +100,7 @@ fun FilterSheet(onDismiss: () -> Unit) { /* ... */ }
 | `ExposedDropdownMenuBox` | `expanded` 布尔 | 需自行管理 |
 | `SwipeToDismissBox` | `SwipeToDismissBoxState` | 需处理方向与撤销 |
 
-State 对象基本都是 `remember` 出来的，**不要把它们放进 ViewModel**（它们绑定 composition 生命周期）。
+按职责决定状态归属。带动效、手势、焦点或宿主交互的状态通常留在 UI 层，ViewModel 提供是否展示、选中 ID 等业务信息。纯数据状态可以由屏幕级 ViewModel 持有。例如 `TextFieldState` 可以放在 ViewModel 中，跨进程恢复需另配保存机制。见[输入状态与恢复](text-input.md)和[官方说明](https://developer.android.com/develop/ui/compose/text/migrate-state-based)。
 
 ## 常见错误
 

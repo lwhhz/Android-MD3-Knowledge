@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026-12-28 — v2.9.0 · Compose 实现与验证专题
+
+- 新增 [Navigation 3](03-Android-Compose/navigation3.md)、[状态式输入](03-Android-Compose/text-input.md)、[性能排查](03-Android-Compose/performance.md)、[自定义组件](03-Android-Compose/custom-components.md)、[UI 测试](03-Android-Compose/ui-testing.md)和 [Figma 到 Compose](06-Figma-Resources/figma-to-compose.md)。表单与测试共用取件码案例。
+- 更新首页、AI 指令、Compose 与 Figma 目录、编码规则及[来源索引](00-Metadata/sources.yaml)。按任务区分两代导航，补充从设计稿到回归检查的入口。
+- 与下列勘误一并在本地检查。部分 Kotlin 片段补齐上下文后编译通过，Navigation 3 未编译，没有在设备上运行测试或读取具体 Figma 文件。详见[验证范围](00-Metadata/version-tracking.md#current)。
+
+### 一并收录的文档勘误（原计划 v2.8.1）
+
+- 统一[组件 API 表](03-Android-Compose/components-api.md)与[工具栏](02-Components/toolbars.md)的形态、公开入口和实验注解说明，移除无依据的贴底调用。明确 ViewModel 持有文本状态时的恢复责任。
+- 修正 [Navigation 2 深链](03-Android-Compose/navigation.md#深链)的 Manifest 配置，用明确的超限策略替换[迁移示例](03-Android-Compose/compose-1-13.md)中已弃用的长度限制，更新[文本框](02-Components/text-fields.md)的单行及多行示例。
+- [官方示例](04-Official-Samples/README.md)文件数改为引用生成区。复核 AndroidX 发布表和本机两份 BOM 映射，未更新上游示例快照或工程依赖。
+
 ## 2026-12-20 — 示例应用 Mist v1.0.0
 
 - 新增 [雾镜 Mist](09-Sample-Apps/Mist/README.md)，通过三幅自绘风景与可拖动卡片对比原景、均匀模糊、渐变模糊和磨砂颗粒。

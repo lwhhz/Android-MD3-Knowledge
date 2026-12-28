@@ -2,7 +2,7 @@
 
 - 官方指南：https://m3.material.io/components/text-fields ｜ 规格页：https://m3.material.io/components/text-fields/specs
 - Compose API：https://developer.android.com/reference/kotlin/androidx/compose/material3/package-summary
-- 核验日期：2026-11-16
+- 设计核验：2026-11-16。Compose 输入片段复核：2026-12-27
 - 核验方式：官方全站文本 dump（overview / specs / guidelines / accessibility 四页）
 - 状态：**56dp 容器高度、8/12/16dp 内边距、4dp 辅助文本间距为官方明示值**；圆角半径官方未给 dp
 
@@ -130,49 +130,41 @@
 
 ## Compose 实现
 
-标准表单项：
+2026-12-27 复核。以下片段面向 Material 3 1.5.0 与 Foundation 1.13.1。新表单优先用状态式重载。旧工程的 Material 3 `value/onValueChange` 在 1.5.0 仍可用，弃用发生在 [1.6.0-alpha01](https://developer.android.com/jetpack/androidx/releases/compose-material3#1.6.0-alpha01)。Foundation 和 Material 2 的时间线见[迁移记录](../03-Android-Compose/compose-1-13.md)。
+
+单行邮箱。调用方提供 `emailError: String?`，错误时用错误文案替换辅助文本。键盘类型只提示输入法，提交前仍需校验。
 
 ```kotlin
+val email = rememberTextFieldState()
 OutlinedTextField(
-    value = email,
-    onValueChange = onEmailChange,
+    state = email,
     label = { Text("邮箱") },
     placeholder = { Text("name@example.com") },
     isError = emailError != null,
-    supportingText = {
-        // 错误时替换辅助文本，而不是追加
-        Text(emailError ?: "用于登录和找回密码")
-    },
-    trailingIcon = if (emailError != null) {
-        { Icon(Icons.Default.Error, contentDescription = "错误") }
-    } else null,
+    supportingText = { Text(emailError ?: "用于登录和找回密码") },
     keyboardOptions = KeyboardOptions(
         keyboardType = KeyboardType.Email,
         imeAction = ImeAction.Next
     ),
-    singleLine = true,
+    lineLimits = TextFieldLineLimits.SingleLine,
     modifier = Modifier.fillMaxWidth()
 )
 ```
 
-多行 + 字数统计：
+多行备注。此例要求超限时整次拒绝，长度按 Kotlin 文本的 UTF-16 单元计。导入 `androidx.compose.foundation.text.input.maxLengthReject`。
 
 ```kotlin
+val note = rememberTextFieldState()
 OutlinedTextField(
-    value = note,
-    onValueChange = { if (it.length <= 200) onNoteChange(it) },
+    state = note,
     label = { Text("备注") },
-    supportingText = { Text("${note.length}/200") },
-    minLines = 3,
-    maxLines = 5,
-    keyboardOptions = KeyboardOptions(imeAction = ImeAction.Done),
-    keyboardActions = KeyboardActions(onDone = { focusManager.clearFocus() })
+    inputTransformation = InputTransformation.maxLengthReject(200),
+    supportingText = { Text("${note.text.length}/200") },
+    lineLimits = TextFieldLineLimits.MultiLine(minHeightInLines = 3, maxHeightInLines = 5)
 )
 ```
 
-尺寸对齐 56dp 时不要自己写死 `height(56.dp)`——内边距由 `TextFieldDefaults.contentPadding(...)` / `OutlinedTextFieldDefaults.contentPadding(...)` 控制，硬写高度会与 8dp 上下内边距冲突。
-
-密码可见性切换：尾部 `IconButton` + `PasswordVisualTransformation` 切换，`contentDescription` 随状态在「显示密码 / 隐藏密码」之间切换（这是官方无障碍原文要求）。
+不要把默认单行高度锁死为 56dp。用对应版本的内容内边距控制留白，验证大字体和多行错误。密码优先查看当前依赖的安全输入组件，切换可见性时给出「显示密码 / 隐藏密码」动作标签，避免将密码写入可恢复草稿。见[输入、校验与恢复](../03-Android-Compose/text-input.md)。
 
 ## 无障碍
 

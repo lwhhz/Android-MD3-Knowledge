@@ -48,6 +48,8 @@ BOM 未覆盖的构件按各自发布说明管理。显式覆盖可能改变传�
 
 ## 性能与交互
 
+实现参考：[性能测量](../03-Android-Compose/performance.md) · [自定义组件](../03-Android-Compose/custom-components.md) · [输入状态](../03-Android-Compose/text-input.md) · [UI 测试](../03-Android-Compose/ui-testing.md)
+
 - **P1** 组合阶段避免 I/O 和大规模计算。`remember` 可缓存纯计算，首次计算仍会执行。耗时任务交给合适的数据层或协程调度器。
 - **P2** 异构列表按布局类型提供 `contentType`，帮助复用。单一布局通常可用默认值。见[列表与网格](https://developer.android.com/develop/ui/compose/lists)。
 - **P3** 先测重组和卡顿。启用 [Strong Skipping](https://developer.android.com/develop/ui/compose/performance/stability/strongskipping) 后编译器会记忆许多 lambda，无需逐个手写 `remember`。

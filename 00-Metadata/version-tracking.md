@@ -1,9 +1,9 @@
 # 版本追踪
 
 <a id="current"></a>
-## 当前快照（2026-12-20 复核）
+## 当前快照（2026-12-27 部分复核）
 
-**稳定线保持不变**。本轮查阅 12 月 16 日 AndroidX 发布说明，并解析 Google Maven 的稳定与 Alpha BOM。下面各列独立，破折号表示本轮所查发布表未列出对应渠道。项目实际解析结果仍需在工程内确认。
+[AndroidX 发布表](https://developer.android.com/jetpack/androidx/versions)中下列渠道与 12 月 20 日记录一致。各列独立，破折号表示发布表未列出对应渠道。版本号不能单独证明某个 API 已稳定，项目实际解析结果仍需在工程内确认。
 
 | 库与核验来源 | Stable | RC | Beta | Alpha |
 |---|---|---|---|---|
@@ -17,16 +17,25 @@
 
 ### BOM 约束与例外
 
+12 月 27 日核对[稳定 BOM 指南](https://developer.android.com/develop/ui/compose/bom)和[官方映射](https://developer.android.com/develop/ui/compose/bom/bom-mapping)，并按 groupId、artifactId 解析本机缓存中下列两个版本的 POM。映射与 12 月 20 日一致。未重新获取远端 Maven 元数据，不能据此认定 Alpha BOM 或 A2UI 仍为最新。
+
 | 官方 POM | UI / Foundation / Runtime / Animation | Material 3 / Adaptive Navigation Suite | Adaptive | A2UI |
 |---|---|---|---|---|
 | [compose-bom 2026.12.00](https://dl.google.com/dl/android/maven2/androidx/compose/compose-bom/2026.12.00/compose-bom-2026.12.00.pom) | 1.13.1 | 1.5.0 | 1.3.0 | 未列入 |
 | [compose-bom-alpha 2026.12.01](https://dl.google.com/dl/android/maven2/androidx/compose/compose-bom-alpha/2026.12.01/compose-bom-alpha-2026.12.01.pom) | 1.14.0-alpha03 | 1.6.0-alpha03 | 1.4.0-alpha03 | 1.0.0-alpha03 |
 
 - 核对最新 BOM 可查[稳定线元数据](https://dl.google.com/dl/android/maven2/androidx/compose/compose-bom/maven-metadata.xml)和 [Alpha 线元数据](https://dl.google.com/dl/android/maven2/androidx/compose/compose-bom-alpha/maven-metadata.xml)。解析 POM 时同时匹配 groupId 和 artifactId，避免误读同名构件。
-- [material3-a2ui](https://dl.google.com/dl/android/maven2/androidx/compose/material3/material3-a2ui/maven-metadata.xml) 仍为 Alpha。BOM 管理版本，模块仍需声明依赖。详见 [A2UI 接入](../03-Android-Compose/a2ui.md) 与 [BOM 指南](https://developer.android.com/develop/ui/compose/bom)。
+- [material3-a2ui](https://dl.google.com/dl/android/maven2/androidx/compose/material3/material3-a2ui/maven-metadata.xml) 在表中所列 Alpha BOM 中为预发布版。BOM 管理版本，模块仍需声明依赖。详见 [A2UI 接入](../03-Android-Compose/a2ui.md) 与 [BOM 指南](https://developer.android.com/develop/ui/compose/bom)。
 - Compose 1.13 系列构建基线沿用[迁移记录](../03-Android-Compose/compose-1-13.md)中的 Kotlin 2.2+、compileSdk 37.1。本轮没有重新构建示例或升级工程。升级单独评估，见[编码规则 V4](../07-Development-Rules/compose-coding-rules.md)。
 
-### 本轮核验记录
+### 2026-12-27 核验范围
+
+- 核对发布表、缓存 POM、Material 3 1.5.0 工具栏和 Foundation 1.13.1 输入 API。处理范围见[工具栏](../02-Components/toolbars.md)、[状态式输入](../03-Android-Compose/text-input.md)及[深链](../03-Android-Compose/navigation.md#深链)。
+- 在临时目录用 Kotlin 2.4.10、同版 Compose 编译器插件、JDK 21、Android SDK 37.1、Compose 1.13.1、Material 3 1.5.0 和 Navigation Compose 2.10.2 检查文档片段。补齐 import、宿主、参数和详情页占位实现，未构建 APK 或执行设备测试。
+- 编译覆盖横向及纵向悬浮调用、贴底布局、邮箱和备注、过滤和格式化、取件码及其 JUnit 测试、筛选项、笔记列表和 Navigation 2 目的地。未验证序列化代码生成和链接实际分发。[Navigation 3](../03-Android-Compose/navigation3.md) 仅核对指南，缺少本地构件，未编译。
+- 未重新核对 Compose Samples 上游 SHA、Material 站点集合与正文、Figma 套件或具体设计稿。下方保留上次核验日期。本次没有变更示例工程依赖。
+
+### 2026-12-20 核验记录
 
 | 复核对象 | 变化和处理 |
 |---|---|

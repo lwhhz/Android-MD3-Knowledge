@@ -22,7 +22,10 @@
 | 写 Compose、修编译错误 | [编码规则](07-Development-Rules/compose-coding-rules.md) | [组件 API](03-Android-Compose/components-api.md)、目标版本的函数签名 |
 | 审查页面或截图 | [评审清单](07-Development-Rules/ui-review-checklist.md) | [无障碍](01-Foundations/accessibility.md)、[交互状态](01-Foundations/interaction-states.md) |
 | 配色、字阶、圆角、间距、动效 | [基础索引](01-Foundations/README.md) | [令牌](05-Design-Tokens/README.md)、[Compose 主题](03-Android-Compose/material-theme.md) |
-| 键盘遮挡、系统栏、返回 | [窗口边衬](03-Android-Compose/window-insets.md) | [导航](03-Android-Compose/navigation.md) |
+| 键盘遮挡、系统栏、返回 | [窗口边衬](03-Android-Compose/window-insets.md) | 按实际依赖选 [Navigation 2](03-Android-Compose/navigation.md) 或 [Navigation 3](03-Android-Compose/navigation3.md) |
+| 表单输入、自定义交互 | [输入与校验](03-Android-Compose/text-input.md)、[自定义组件](03-Android-Compose/custom-components.md) | [组件规范](02-Components/README.md) |
+| Figma 还原、设计变量 | [设计稿到 Compose](06-Figma-Resources/figma-to-compose.md) | [令牌](05-Design-Tokens/README.md)、[实现差异](03-Android-Compose/implementation-deltas.md) |
+| 掉帧、自动化与回归 | [性能排查](03-Android-Compose/performance.md)、[UI 测试](03-Android-Compose/ui-testing.md) | [评审清单](07-Development-Rules/ui-review-checklist.md) |
 | 折叠屏、平板、大窗口 | [自适应布局](03-Android-Compose/adaptive-layout.md) | [断点与窗格](01-Foundations/layout.md) |
 | Wear OS 或 XR | [手表](01-Foundations/watches.md)、[XR](01-Foundations/xr.md) | [平台差异](03-Android-Compose/platforms.md) |
 | Expressive、实验性 API | [表现力组件](02-Components/expressive-components.md) | [版本追踪](00-Metadata/version-tracking.md) |

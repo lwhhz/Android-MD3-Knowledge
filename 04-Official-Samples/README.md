@@ -1,11 +1,11 @@
 # Official Samples / 官方示例
 
-> 核验日期：2026-11-15
+> 说明初核于 2026-11-15。2026-12-27 整理统计引用，快照对应的提交日期见生成区。
 > 上游：https://github.com/android/compose-samples
 
 ## 为什么这里不镜像源码
 
-官方 `android/compose-samples` 当前快照是 **1017 个文件、约 100MB**（大部分是图片资源：Jetsnack 32MB、Jetchat 23MB、Reply 22MB）。
+官方 `android/compose-samples` 包含大量图片资源。文件数、体积与提交日期统一见[当前快照](#当前快照)，数字由同步脚本生成。
 
 把它整体复制进知识库会带来三个问题：
 

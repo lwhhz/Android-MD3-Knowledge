@@ -62,7 +62,7 @@ TextField(
 val state = rememberTextFieldState()
 TextField(
     state = state,
-    inputTransformation = InputTransformation.maxLength(16),
+    inputTransformation = InputTransformation.maxLengthReject(16),
     outputTransformation = OutputTransformation {
         if (length > 4) insert(4, "-")
         if (length > 9) insert(9, "-")
@@ -70,6 +70,8 @@ TextField(
     },
 )
 ```
+
+2026-12-27 勘误。按 [Foundation 1.13 发布记录](https://developer.android.com/jetpack/androidx/releases/compose-foundation#1.13.0-alpha03)，原 `maxLength` 已弃用。上例拒绝整次超限输入，若产品要保留可容纳的部分，改用 `maxLengthTrim(16)`。两者均需导入 `androidx.compose.foundation.text.input` 下对应的扩展。另见[状态式输入](text-input.md)。
 
 官方强调：`OutputTransformation` 自动处理偏移映射，不需要再手写 `OffsetMapping`。
 

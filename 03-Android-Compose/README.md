@@ -13,7 +13,13 @@ Release notes：https://developer.android.com/jetpack/androidx/releases/compose-
 | [material-theme.md](material-theme.md) | `MaterialTheme` / 动态色 / 形状 / 主题落地 |
 | [color-scheme.md](color-scheme.md) | 配色方案与角色映射 |
 | [typography.md](typography.md) | 字阶、行高、字体 |
-| [navigation.md](navigation.md) | Navigation Compose 示例与 Navigation 3 选型 |
+| [navigation.md](navigation.md) | Navigation 2 类型安全路由、外部深链与选型 |
+| [navigation3.md](navigation3.md) | Navigation 3 返回栈、进程恢复与深链处理 |
+| [text-input.md](text-input.md) | 取件码表单、过滤、展示和提交 |
+| [performance.md](performance.md) | 列表卡顿排查、稳定性与帧指标 |
+| [custom-components.md](custom-components.md) | 筛选项、绘制、布局、手势与语义 |
+| [ui-testing.md](ui-testing.md) | 表单测试、无障碍与截图回归 |
+| [Figma 到 Compose](../06-Figma-Resources/figma-to-compose.md) | 节点、变量、项目组件与还原验收 |
 | [animations.md](animations.md) | 弹簧与转场 |
 | [window-insets.md](window-insets.md) | edge-to-edge、IME、系统栏 |
 | [adaptive-layout.md](adaptive-layout.md) | 断点、导航和多窗格适配 |

@@ -2,7 +2,7 @@
 
 - 官方指南：https://m3.material.io/components/toolbars ｜ 规格页：https://m3.material.io/components/toolbars/specs
 - Compose API：https://developer.android.com/reference/kotlin/androidx/compose/material3/package-summary
-- 核验日期：2026-11-16
+- 设计核验：2026-11-16。Compose 基本调用复核：2026-12-27
 - 核验方式：官方全站文本 dump（overview / specs / guidelines / accessibility 四页）
 - 状态：**M3 Expressive 新增组件**；顶部 app bar 见 `02-Components/app-bars.md`
 
@@ -161,27 +161,43 @@ dump 中 toolbars specs 的浮层测量、baseline bottom app bar 测量均以**
 
 ## Compose 对应 API
 
-| 需求 | API | 状态 |
+2026-12-27 核对 [Material 3 包索引](https://developer.android.com/reference/kotlin/androidx/compose/material3/package-summary)与本机缓存的 `material3-android:1.5.0`。下列基本悬浮调用无需 `ExperimentalMaterial3ExpressiveApi`，其他版本复核所用重载。
+
+| 需求 | 实现选择 | 核对重点 |
 |---|---|---|
-| Docked toolbar | `DockedToolbar` | Expressive，需 `@OptIn(ExperimentalMaterial3ExpressiveApi::class)` |
-| 横向悬浮工具栏 | `HorizontalFloatingToolbar` | 同上；与 FAB 组合为官方支持的配置 |
-| 纵向悬浮工具栏 | `VerticalFloatingToolbar` | 同上；大断点使用 |
-| 旧底栏 | `BottomAppBar` | 稳定 API，但设计侧已不推荐 |
+| 贴底 | 在 `Scaffold.bottomBar` 用 `Surface` + `Row` 组合 | 本版未找到公开的 `DockedToolbar()`。内部的 `DockedToolbarTokens` 不能替代组件 |
+| 横向悬浮 | [HorizontalFloatingToolbar](https://developer.android.com/reference/kotlin/androidx/compose/material3/HorizontalFloatingToolbar.composable) | 需传 `expanded`。有 FAB 和无 FAB 是不同重载，见[重载说明](expressive-components.md) |
+| 纵向悬浮 | [VerticalFloatingToolbar](https://developer.android.com/reference/kotlin/androidx/compose/material3/VerticalFloatingToolbar.composable) | 需传 `expanded`，宽窗口复核侧边间距和焦点顺序 |
+| 旧底栏 | `BottomAppBar` | 迁移到贴底工具栏时重新验收高度和动作布局 |
+
+示例中的 `onUndo`、`onRedo` 为 `() -> Unit`，产品中使用本地化资源。两种摆放方式择一使用。
 
 ```kotlin
-@OptIn(ExperimentalMaterial3ExpressiveApi::class)
-DockedToolbar {
-    IconButton(onClick = onUndo) { Icon(Icons.AutoMirrored.Filled.Undo, "撤销") }
-    IconButton(onClick = onRedo) { Icon(Icons.AutoMirrored.Filled.Redo, "重做") }
-    // 可选：嵌入式主操作（替代 FAB）也放在这个容器内
+HorizontalFloatingToolbar(expanded = true) {
+    TextButton(onClick = onUndo) { Text("撤销") }
+    TextButton(onClick = onRedo) { Text("重做") }
 }
 ```
 
-接入前请核对三件事（API 名称与参数随版本演进）：
+贴底示例放在 `bottomBar` 槽内，假设该层负责底部系统栏。将 `Scaffold` 的内容内边距传给正文，避免重复加底距。这里的 64dp 是内容区最小高度，大字体或系统栏可能增加总高度。
 
-1. `DockedToolbar` / `HorizontalFloatingToolbar` / `VerticalFloatingToolbar` 在当前 material3 版本是否存在；
-2. 64dp 高度、16dp 外边距、48dp 触控目标是否由组件默认值提供；
-3. 滚动收缩（collapse to FAB）是否为独立参数，避免与滚出屏幕动效叠加。
+```kotlin
+Surface(color = MaterialTheme.colorScheme.surfaceContainer) {
+    Row(
+        modifier = Modifier.fillMaxWidth()
+            .windowInsetsPadding(WindowInsets.safeDrawing.only(
+                WindowInsetsSides.Horizontal + WindowInsetsSides.Bottom
+            ))
+            .heightIn(min = 64.dp),
+        verticalAlignment = Alignment.CenterVertically
+    ) {
+        TextButton(onClick = onUndo) { Text("撤销") }
+        TextButton(onClick = onRedo) { Text("重做") }
+    }
+}
+```
+
+另测 48dp 触控区域、悬浮外边距、键盘与手势导航。收缩与滚出屏幕选择一种。参考[系统栏与 IME](../03-Android-Compose/window-insets.md)。
 
 ## 常见错误
 
@@ -200,5 +216,5 @@ DockedToolbar {
 - https://m3.material.io/components/toolbars/specs
 - https://m3.material.io/components/toolbars/guidelines
 - https://m3.material.io/components/toolbars/accessibility
-- 核验日期：2026-11-16
+- 设计核验日期：2026-11-16
 - 关联：`02-Components/app-bars.md`（顶部栏）、`02-Components/navigation.md`（导航栏与 rail）、`02-Components/fab.md`

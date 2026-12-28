@@ -12,7 +12,10 @@
 | 用 Compose 实现 | [编码规则](07-Development-Rules/compose-coding-rules.md) | [组件 API](03-Android-Compose/components-api.md) → [主题](03-Android-Compose/material-theme.md) |
 | 审查截图或代码 | [评审清单](07-Development-Rules/ui-review-checklist.md) | [无障碍](01-Foundations/accessibility.md) · [交互状态](01-Foundations/interaction-states.md) |
 | 定配色、字号、圆角、间距 | [颜色角色](01-Foundations/color-system.md) · [字阶](01-Foundations/typography.md) | [形状](01-Foundations/shape-system.md) · [间距](01-Foundations/spacing.md) · [令牌](05-Design-Tokens/README.md) |
-| 处理键盘、系统栏和返回 | [窗口边衬与 IME](03-Android-Compose/window-insets.md) | [导航实现](03-Android-Compose/navigation.md) |
+| 从 Figma 还原页面 | [设计稿到 Compose](06-Figma-Resources/figma-to-compose.md) | [实现差异](03-Android-Compose/implementation-deltas.md) · [视觉回归](03-Android-Compose/ui-testing.md) |
+| 做表单或自定义控件 | [状态式输入](03-Android-Compose/text-input.md) · [自定义组件](03-Android-Compose/custom-components.md) | [自动化测试](03-Android-Compose/ui-testing.md) |
+| 排查列表卡顿 | [性能与测量](03-Android-Compose/performance.md) | [编码规则](07-Development-Rules/compose-coding-rules.md) |
+| 处理键盘、系统栏和返回 | [窗口边衬与 IME](03-Android-Compose/window-insets.md) | [Navigation 2](03-Android-Compose/navigation.md) · [Navigation 3](03-Android-Compose/navigation3.md) |
 | 适配平板或折叠屏 | [布局断点](01-Foundations/layout.md) | [Compose 自适应](03-Android-Compose/adaptive-layout.md) |
 | 选用 Expressive | [表现力组件](02-Components/expressive-components.md) | [动效](01-Foundations/motion.md) · [动画实现](03-Android-Compose/animations.md) |
 | 查文案、手表或 XR | [内容设计](01-Foundations/content-design.md) | [手表](01-Foundations/watches.md) · [XR](01-Foundations/xr.md) |
@@ -45,7 +48,7 @@
 | [03 · Android Compose](03-Android-Compose/README.md) | 主题、API、导航、适配、迁移和实现差异 |
 | [04 · 官方示例](04-Official-Samples/README.md) | 上游版本、目录和关键文件 |
 | [05 · 设计令牌](05-Design-Tokens/README.md) | 颜色角色、字阶、形状、动效及核验范围 |
-| [06 · 设计资源](06-Figma-Resources/README.md) | 官方测量图和资源出处 |
+| [06 · 设计资源](06-Figma-Resources/README.md) | Figma 到 Compose、官方测量图和资源出处 |
 | [07 · 开发规则](07-Development-Rules/) | 设计决策、编码约定与评审清单 |
 | [08 · 原始来源](08-Original-Sources/official-links.md) | 官方链接 |
 | [09 · 示例应用](09-Sample-Apps/README.md) | 本库维护的 Android 和网页示例 |

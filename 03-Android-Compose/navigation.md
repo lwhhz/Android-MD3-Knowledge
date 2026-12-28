@@ -1,6 +1,6 @@
 # Compose Navigation 实现
 
-- 官方指南：https://developer.android.com/develop/ui/compose/navigation
+- [Navigation 2 深链](https://developer.android.com/guide/navigation/design/deep-link) · [Navigation 3 实战](navigation3.md)
 - 核验日期：2026-11-14 ｜ 版本相关：类型安全路由需 navigation-compose 2.8+；Navigation 3 为独立新库，见文末
 
 ## 类型安全路由
@@ -91,12 +91,29 @@ navigation<SettingsGraph>(startDestination = SettingsHome) {
 
 ## 深链
 
-```xml
-<nav-graph android:value="@navigation/nav_graph" />
+2026-12-27 核对[官方深链指南](https://developer.android.com/guide/navigation/design/deep-link)。以下为 Navigation Compose 2.8+ 的编程式导航图。把上面的详情目的地替换为此段，沿用 `NoteDetail(val noteId: String)`，示例链接为 `https://example.com/note/42`。
+
+```kotlin
+composable<NoteDetail>(
+    deepLinks = listOf(navDeepLink<NoteDetail>(basePath = "https://example.com/note"))
+) { entry ->
+    val route = entry.toRoute<NoteDetail>()
+    NoteDetailScreen(noteId = route.noteId)
+}
 ```
 
-配合 `deepLinks = listOf(navDeepLink<NoteDetail>(basePath = "https://example.com/note"))`。
-深链要测：应用未启动、应用在后台、已登录、未登录四种状态。
+要从外部唤起应用，还需在接收链接的 Activity 内声明匹配的过滤器。保留已有的启动过滤器，外部入口 Activity 需允许导出。替换示例域名，并在目的地校验 ID、登录态和访问权限。
+
+```xml
+<intent-filter>
+    <action android:name="android.intent.action.VIEW" />
+    <category android:name="android.intent.category.DEFAULT" />
+    <category android:name="android.intent.category.BROWSABLE" />
+    <data android:scheme="https" android:host="example.com" android:pathPrefix="/note/" />
+</intent-filter>
+```
+
+只有 XML 导航图才通过 `<nav-graph>` 生成过滤器。上面的过滤器不能保证浏览器自动交给应用打开。需要直接打开时按 [Android App Links](https://developer.android.com/training/app-links/verify-applinks) 配置域名验证。分别测冷启动和后台恢复，覆盖未登录、已登录、无权访问、错误路径和目标已删除。
 
 ## 常见错误
 
@@ -109,11 +126,11 @@ navigation<SettingsGraph>(startDestination = SettingsHome) {
 
 ## Navigation 3（已有稳定版）
 
-Navigation 3 改用**开发者持有返回栈**的模型，`SnapshotStateList` 就是返回栈，天然类型安全，并支持类型安全深链（1.2+）。Material Adaptive 库已与其集成处理双栏场景。
+Navigation 3 由开发者持有返回栈，键类型与保存策略由应用定义。1.2+ 支持深链匹配。Material Adaptive 库已与其集成处理双栏场景。
 
 2026-12-14 核对[官方发布说明](https://developer.android.google.cn/jetpack/androidx/releases/navigation3?hl=en)：Navigation 3 已有稳定线，具体版本见[版本追踪](../00-Metadata/version-tracking.md)的「当前快照」。稳定版和 Alpha 并行发布，不要把 Alpha 专属 API 当作稳定版能力。
 
-Navigation 3 与 Navigation 2 的返回栈模型不同。选型时仍需评估迁移成本及深链需求；已有稳定版不代表现有项目必须迁移。本页的代码示例均使用 Navigation 2，不提供 Navigation 3 实现范例。
+Navigation 3 与 Navigation 2 的返回栈模型不同。选型时仍需评估迁移成本及深链需求；已有稳定版不代表现有项目必须迁移。本页示例使用 Navigation 2。新工程参见 [Navigation 3 的返回栈、深链与恢复](navigation3.md)。
 
 ### 试用 Navigation 3 时的兼容性
 
